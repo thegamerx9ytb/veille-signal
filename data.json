@@ -1,6 +1,60 @@
 {
-  "lastUpdate": "2026-11-28T00:20:03.237553+00:00",
+  "lastUpdate": "2026-11-28T15:10:05.570673+00:00",
   "items": [
+    {
+      "titre": "The M5 MacBook Air just got its biggest discount since Apple raised the price",
+      "resume": "If you’ve been holding off on buying a new MacBook Air since Apple raised prices by $200 in June, you’re in luck. The 13-inch M5 MacBook Air is on sale at Amazon and Best Buy with 16GB of RAM and 512GB of storage startin…",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-11-28",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/gadgets/1044771/m5-macbook-air-black-friday-2026-deal-sale"
+    },
+    {
+      "titre": "Here’s how to make that new Black Friday TV look its best",
+      "resume": "It's the season of great deals on TVs. But once you get a new one home and set it up in your living room, it might not meet expectations when you turn it on. Maybe it's overly bright, or things just look… off. Luckily, t…",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-11-28",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/tech/1042700/change-these-tv-settings"
+    },
+    {
+      "titre": "Almost every great Black Friday deal is still happening this weekend",
+      "resume": "Black Friday has passed, but that doesn’t mean you missed out. Far from it. Almost all of the same deals from yesterday are still available, but some retailers plan to end theirs once the clock turns to early Sunday morn…",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-11-28",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/gadgets/1045110/best-black-friday-still-happening-2026-deals-tech-gadgets-gift-ideas"
+    },
+    {
+      "titre": "The Alexa Photo Frame is the Echo Show without the bits you hate",
+      "resume": "I have to face facts: I'm a digital hoarder. My son graduated high school this year, and to mark the occasion, I made him a scrapbook of his 12 years of school. He loved it, but one reaction surprised me: He said he'd ne…",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-11-28",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/tech/1043764/amazon-alexa-photo-frame-review"
+    },
+    {
+      "titre": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+      "resume": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
+      "categorie": "Intelligence Artificielle",
+      "importance": "Moyen",
+      "date": "2026-11-28",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "lien": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/"
+    },
+    {
+      "titre": "pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts",
+      "resume": "Cross-platform password manager pCloud Pass has confirmed it was targeted by a cyber attack after users reported seeing unknown devices being connected to their accounts. \"A cyber attack targeting pCloud Pass occurred, w…",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-11-28",
+      "source": "The Hacker News",
+      "lien": "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html"
+    },
     {
       "titre": "This purple electric Chinese minivan can go up to 559 miles on a charge",
       "resume": "Electric minivans could be the ultimate in utility, with room for passengers, gear, and huge batteries. While VW's ID Buzz only gave us 200 miles on a charge in 2023, China's BYD has just announced a flagship purple peop…",
