@@ -1,6 +1,96 @@
 {
-  "lastUpdate": "2026-11-29T15:12:28.510466+00:00",
+  "lastUpdate": "2026-11-29T18:58:53.181505+00:00",
   "items": [
+    {
+      "titre": "How GoPro built a better action camera at the exact right time",
+      "resume": "The early days of GoPro are a prototypical Silicon Valley tale. One guy - Nick Woodman - gets obsessed with a new technology, and with a combination of smart ideas and sheer force of will builds a generational company. G…",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-11-29",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/podcast/1045768/gopro-action-camera-version-history"
+    },
+    {
+      "titre": "Some of our favorite Sony, LG, and TCL TVs are over 50 percent off for Cyber Monday",
+      "resume": "Most of us spend a lot of time with our TVs, be it watching movies, TV shows, and the news or playing games. It’s part of being a fan of technology. And while they’re big purchases, they can last for years. But eventuall…",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-11-29",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/gadgets/1042744/best-black-friday-tv-deals-2026"
+    },
+    {
+      "titre": "These Cyber Monday deals help take some of the sting out of buying a laptop",
+      "resume": "Laptop prices have been a hot-button topic all year long thanks to RAMageddon. We’ve seen existing models get more expensive and new models arrive at higher prices than last gen — sometimes with lower specs, too. 2026 in…",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-11-29",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/gadgets/1042512/best-black-friday-laptop-notebook-deals-2026"
+    },
+    {
+      "titre": "These early Cyber Monday gaming laptop deals offer the most GPU for the least money",
+      "resume": "Buying a new gaming laptop is tricky right now. Nvidia hasn’t launched new GPUs since 2025, so 2026 models are pretty much all CPU chip bumps, but with higher prices because of RAMageddon. And adding insult to injury, we…",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-11-29",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/gadgets/1045627/black-friday-cyber-monday-gaming-laptop-deals-nvidia-rtx-hp-asus-acer"
+    },
+    {
+      "titre": "TechCrunch Mobility: Uber and Nuro enter Waymo’s turf",
+      "resume": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-11-29",
+      "source": "TechCrunch",
+      "lien": "https://techcrunch.com/2026/11/29/techcrunch-mobility-uber-and-nuro-enter-waymos-turf/"
+    },
+    {
+      "titre": "The Cadillac Vistiq is a luxuriously good deal, but maybe not for long",
+      "resume": "The Cadillac Vistiq is an excellent luxury EV SUV with a surprisingly reasonable price tag. But that advantage may not last.",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-11-29",
+      "source": "TechCrunch",
+      "lien": "https://techcrunch.com/2026/11/29/the-cadillac-vistiq-is-a-luxuriously-good-deal-but-maybe-not-for-long/"
+    },
+    {
+      "titre": "QuietOn 4 noise cancellation buds work well in India’s loud surroundings, but I have one big gripe",
+      "resume": "At over $300, the QuietOn are a pricey purchase.",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-11-29",
+      "source": "TechCrunch",
+      "lien": "https://techcrunch.com/2026/11/29/quieton-4-noise-cancellation-buds-work-well-in-indias-loud-surroundings-but-i-have-one-big-gripe/"
+    },
+    {
+      "titre": "Trump-backed crypto token takes another dive",
+      "resume": "The WLFI token has fallen more than 90% from its all-time high.",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-11-29",
+      "source": "TechCrunch",
+      "lien": "https://techcrunch.com/2026/11/29/trump-backed-crypto-token-takes-another-dive/"
+    },
+    {
+      "titre": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+      "resume": "Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round.",
+      "categorie": "Intelligence Artificielle",
+      "importance": "Moyen",
+      "date": "2026-11-29",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "lien": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/"
+    },
+    {
+      "titre": "New Balance Japan suffers breach exposing 3.7 million customer records",
+      "resume": "New Balance Japan has announced it suffered a third-party data breach that exposed 3.74 million customer records from its online store. [...]",
+      "categorie": "Cybersécurité",
+      "importance": "Critique",
+      "date": "2026-11-29",
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/"
+    },
     {
       "titre": "The AO3 outage that threw the fanfic world into chaos",
       "resume": "This is The Stepback, a weekly newsletter breaking down one essential story from the tech world. For more on internet culture, follow Stevie Bonifield. The Stepback arrives in our subscribers' inboxes at 8AM ET. Opt in f…",
