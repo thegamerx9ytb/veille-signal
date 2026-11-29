@@ -1,6 +1,60 @@
 {
-  "lastUpdate": "2026-11-28T22:39:22.450546+00:00",
+  "lastUpdate": "2026-11-29T15:12:28.510466+00:00",
   "items": [
+    {
+      "titre": "The AO3 outage that threw the fanfic world into chaos",
+      "resume": "This is The Stepback, a weekly newsletter breaking down one essential story from the tech world. For more on internet culture, follow Stevie Bonifield. The Stepback arrives in our subscribers' inboxes at 8AM ET. Opt in f…",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-11-29",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/column/1042107/ao3-outage-fanfic"
+    },
+    {
+      "titre": "GTA VI’s Instagram clone is a time waster that’s worth your time",
+      "resume": "I don't like Instagram. I haven't used my main account in years, and my friends know to text me their cute pet photos directly so I'll actually see them. I watch the Reels they send me using a side account I made in 2021…",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-11-29",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/games/1043287/gta-6-instagram-snapmatic-doomscrolling-memes-quests"
+    },
+    {
+      "titre": "The tech blogger’s portable espresso grinder of choice is on sale",
+      "resume": "After more than a decade of covering tech events fueled by crappy hotel coffee, last year I finally said “Enough of this.” I seriously considered shipping a whole espresso machine to my hotel in Vegas for CES until I cam…",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-11-29",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/gadgets/1045326/outin-fino-portable-espresso-grinder-cyber-monday-2026"
+    },
+    {
+      "titre": "The best Cyber Monday deals on our favorite smart home gear",
+      "resume": "If you were in too much of a post-turkey haze to snap up some of the best smart home deals this weekend, I have good news: most of them are still going through Cyber Monday. Smart home is one of the best categories to sh…",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-11-29",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/gadgets/1043912/best-smart-home-deals-black-friday"
+    },
+    {
+      "titre": "The best gadgets to gift the readers in your life this holiday season",
+      "resume": "When it comes to gift shopping for the reader in your life, you can never go wrong with a book from their wish list. But if you want to think outside the pages, there are plenty of other gifts worth considering.",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-11-29",
+      "source": "TechCrunch",
+      "lien": "https://techcrunch.com/2026/11/29/the-6-best-gifts-for-book-lovers-this-holiday-season/"
+    },
+    {
+      "titre": "Webz.io launches self-service dark web APIs with free monthly credits",
+      "resume": "Webz.io has launched five self-service dark web APIs to help security teams uncover breached accounts, stolen session cookies, exposed API keys, and underground discussions about their organizations. The APIs include $5 …",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-11-29",
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/"
+    },
     {
       "titre": "Birdbuddy’s latest smart feeders are still at their low Black Friday prices",
       "resume": "If you’ve been wondering which winged visitors have been frequenting your backyard, wonder no more as Birdbuddy’s entire lineup of smart feeders is discounted for Black Friday — including the recently released Nook and H…",
