@@ -1,6 +1,78 @@
 {
-  "lastUpdate": "2026-11-29T18:58:53.181505+00:00",
+  "lastUpdate": "2026-11-29T22:57:47.410881+00:00",
   "items": [
+    {
+      "titre": "My Frame TV died on Black Friday, so I bought a Hisense instead",
+      "resume": "It was 4PM on Black Friday. I’d just prepped two towering plates of Thanksgiving leftovers for me and my husband, Brian, and was about to sit down on the couch to watch Florida and Florida State battle it out at the star…",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-11-29",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/gadgets/1045877/why-i-bought-a-hisense-canvastv-over-a-samsung-frame-art-tv-black-friday-cyber-monday"
+    },
+    {
+      "titre": "Lip Critic’s Theft World is a thrilling blast of electro-punk",
+      "resume": "I won't lie, I do feel like this weekend's pick is cheating. I did recommend it when it dropped in May in a Bandcamp Friday thread. But for those who missed it - go listen to Theft World by Lip Critic. Their 2024 album, …",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-11-29",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/entertainment/1045986/lip-critic-theft-world-review"
+    },
+    {
+      "titre": "Jensen Huang scheduled to testify before Congress this week",
+      "resume": "Nvidia's on-again, off-again CEO is scheduled to testify before both houses of Congress this week. Nvidia General Counsel Tim Teter will also face questioning from members of select House committees in a closed-door sess…",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-11-29",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week"
+    },
+    {
+      "titre": "The best Cyber Monday deals you can already shop",
+      "resume": "Cyber Monday is just around the corner, giving you one last chance to save big on our favorite goods and gear before the holidays. We’ve been monitoring the deal landscape since Black Friday kicked off in earnest, and th…",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-11-29",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/gadgets/1045423/best-early-cyber-monday-2026-deals-tech-gadgets-gift-ideas"
+    },
+    {
+      "titre": "SpaceX denies that Starlink was used by Iranian military against U.S.",
+      "resume": "Sounds like SpaceX CEO Elon Musk was not happy when he found out.",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-11-29",
+      "source": "TechCrunch",
+      "lien": "https://techcrunch.com/2026/11/29/iran-reportedly-used-starlink-in-military-operations-against-u-s/"
+    },
+    {
+      "titre": "Is the newsletter business slowing down?",
+      "resume": "Platforms like Substack and Beehiiv are navigating crowded inboxes, a maturing business, and AI.",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-11-29",
+      "source": "TechCrunch",
+      "lien": "https://techcrunch.com/2026/11/29/is-the-newsletter-business-slowing-down/"
+    },
+    {
+      "titre": "Whatever you do with AI, don’t use it to secretly record your dates",
+      "resume": "A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates.",
+      "categorie": "Intelligence Artificielle",
+      "importance": "Moyen",
+      "date": "2026-11-29",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "lien": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/"
+    },
+    {
+      "titre": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
+      "resume": "Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin.",
+      "categorie": "Intelligence Artificielle",
+      "importance": "Moyen",
+      "date": "2026-11-29",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "lien": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/"
+    },
     {
       "titre": "How GoPro built a better action camera at the exact right time",
       "resume": "The early days of GoPro are a prototypical Silicon Valley tale. One guy - Nick Woodman - gets obsessed with a new technology, and with a combination of smart ideas and sheer force of will builds a generational company. G…",
