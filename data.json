@@ -1,6 +1,105 @@
 {
-  "lastUpdate": "2026-11-30T18:33:49.844457+00:00",
+  "lastUpdate": "2026-11-30T23:54:02.427002+00:00",
   "items": [
+    {
+      "titre": "Ugreen’s 240W USB-C cable with a built-in screen is a Cyber Monday bargain at $16",
+      "resume": "If you search for “USB-C cables with display” on Amazon, you’ll get countless results of varying quality. The thing is, these cables rule, and everyone should have at least one to make sure they’re getting the advertised…",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-11-30",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/gadgets/1046974/ugreen-usb-c-cable-with-screen-240w-cyber-monday-2026-deal-sale"
+    },
+    {
+      "titre": "A mystery cybersecurity paper is sowing panic in the AI world",
+      "resume": "Early Sunday morning (or late Saturday night), Anthropic software engineer Steve Weis posted a cryptic message on X: \"Cryptography Incident Review Group,\" followed by a link to a bare-bones website. The site listed \"a gr…",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-11-30",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world"
+    },
+    {
+      "titre": "I love this gaming ‘laptop,’ and now that it’s $500 off for Cyber Monday, you can too",
+      "resume": "I have an unhealthy love for the Asus ROG Flow Z13. I was so intrigued by the chunky “Surface Pro for gamers” tablet / laptop hybrid when I reviewed it that it’s lived rent-free in my head ever since. It’s a pricey Windo…",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-11-30",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/games/1047177/asus-rog-flow-z13-gaming-laptop-tablet-cyber-monday-2026-deal-sale"
+    },
+    {
+      "titre": "Nvidia is reportedly considering ‘sweeping changes’ to its board following the Jensen Huang crisis",
+      "resume": "The chipmaker's reported decision to make big changes to its board takes place in the wake of the scandal involving its CEO and Alice Huang, a woman accused of being a Chinese spy.",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-11-30",
+      "source": "TechCrunch",
+      "lien": "https://techcrunch.com/2026/11/30/nvidia-is-reportedly-considering-sweeping-changes-to-its-board-following-the-jensen-huang-crisis/"
+    },
+    {
+      "titre": "Nine European gadgets worth gifting this holiday season",
+      "resume": "While browsing the aisles of consumer gadgets show IFA Berlin, we found some very cool European gadgets that would make great gifts for the tech lovers in your life.",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-11-30",
+      "source": "TechCrunch",
+      "lien": "https://techcrunch.com/2026/11/30/nine-european-gadgets-worth-gifting-this-holiday-season/"
+    },
+    {
+      "titre": "Allstate’s tech outage enters second week as some systems come back online",
+      "resume": "Employees are turning to Reddit for tech support as the insurer has yet to publicly explain what caused the outage.",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-11-30",
+      "source": "TechCrunch",
+      "lien": "https://techcrunch.com/2026/11/30/allstates-tech-outage-enters-second-week-as-some-systems-come-back-online/"
+    },
+    {
+      "titre": "OpenAI’s latest model cracked a  historical mystery. That’s a warning for the future.",
+      "resume": "OpenAI's latest model found the obscure French nobleman behind an anonymous 1808 sketchbook.",
+      "categorie": "Intelligence Artificielle",
+      "importance": "Moyen",
+      "date": "2026-11-30",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "lien": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/"
+    },
+    {
+      "titre": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
+      "resume": "A few hours after Anthropic's Dario Amodei proposed laws to pace AI, OpenAI's Sam Altman and Greg Brockman called for limits on superintelligence but offered no government role or enforcement.",
+      "categorie": "Intelligence Artificielle",
+      "importance": "Moyen",
+      "date": "2026-11-30",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "lien": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/"
+    },
+    {
+      "titre": "German drugstore dm discloses Bazaarvoice customer data breach",
+      "resume": "German drugstore retailer dm informed customers that their personal information were exposed in a data breach at Bazaarvoice, a third-party service it uses to collect and manage product reviews. [...]",
+      "categorie": "Cybersécurité",
+      "importance": "Critique",
+      "date": "2026-11-30",
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/german-drugstore-dm-discloses-bazaarvoice-customer-data-breach/"
+    },
+    {
+      "titre": "Turnitin confirms student data exposed in education platform breach",
+      "resume": "Education technology company Turnitin has issued an update on last week's cyberattack, confirming that threat actors gained unauthorized access to certain systems between October 1 and November 23. [...]",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-11-30",
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach/"
+    },
+    {
+      "titre": "New Google Authenticator update locks iOS 27 users out of accounts",
+      "resume": "A new Google Authenticator update released today is causing the app to crash immediately upon launch on iPhones running iOS 27, preventing users from accessing their two-factor authentication (2FA) codes and locking some…",
+      "categorie": "Cybersécurité",
+      "importance": "Moyen",
+      "date": "2026-11-30",
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/google-authenticator-app-crashes-on-ios-blocks-access-to-2fa-codes/"
+    },
     {
       "titre": "We found 50-ish Cyber Monday deals you can snag for $30 or less",
       "resume": "What can you get for $30 these days? When it comes to tech, you might be surprised. Even as gadgets get more expensive, $30 can still go a long way, especially on Cyber Monday. For just $8, for instance, TP-Link’s Tapo s…",
