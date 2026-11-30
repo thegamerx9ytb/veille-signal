@@ -1,6 +1,159 @@
 {
-  "lastUpdate": "2026-11-29T22:57:47.410881+00:00",
+  "lastUpdate": "2026-11-30T18:33:49.844457+00:00",
   "items": [
+    {
+      "titre": "We found 50-ish Cyber Monday deals you can snag for $30 or less",
+      "resume": "What can you get for $30 these days? When it comes to tech, you might be surprised. Even as gadgets get more expensive, $30 can still go a long way, especially on Cyber Monday. For just $8, for instance, TP-Link’s Tapo s…",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-11-30",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/gadgets/1039645/black-friday-best-cheap-tech-deals-under-30-2026"
+    },
+    {
+      "titre": "Star Wars: Starfighter’s first trailer kicks off ‘an entirely new era’",
+      "resume": "The next major Star Wars project just got its first trailer - and it looks like it will open up a new timeline in a galaxy far, far away. Lucasfilm released the first teaser for Starfighter, a Ryan Gosling-helmed feature…",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-11-30",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/entertainment/1046815/star-wars-starfighter-trailer-ryan-gosling"
+    },
+    {
+      "titre": "The best Cyber Monday Apple deals on watches, iPads, and other gear",
+      "resume": "If you missed the slew of Apple deals available over Black Friday, Cyber Monday is giving you yet another chance to pick up the latest AirPods Max or upgrade your Apple Watch at a discount. Many of the deals can help off…",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-11-30",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/gadgets/1046473/apple-cyber-monday-deals-2026"
+    },
+    {
+      "titre": "The best Cyber Monday deals we’ve found so far",
+      "resume": "Cyber Monday is here, capping off the weekend full of holiday deals and discounts with one final round of offers. Only a few of the best deals expired over the course of the last few days, though in most cases, it’s simp…",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-11-30",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/gadgets/1046057/best-cyber-monday-deals-2026-tech-gadgets-gift-ideas"
+    },
+    {
+      "titre": "UK says cyberattack on welfare department was ‘AI-enabled’",
+      "resume": "British prime minister Andy Burnham told lawmakers that the hack targeting the U.K. welfare department was a \"serious incident.\"",
+      "categorie": "Technologie",
+      "importance": "Élevé",
+      "date": "2026-11-30",
+      "source": "TechCrunch",
+      "lien": "https://techcrunch.com/2026/11/30/uk-says-cyberattack-on-welfare-department-was-ai-enabled/"
+    },
+    {
+      "titre": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
+      "resume": "Anthropic has delayed pretraining its next model six weeks, but critics say the company's lobbying and leaked draft bill tell a different story.",
+      "categorie": "Intelligence Artificielle",
+      "importance": "Élevé",
+      "date": "2026-11-30",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "lien": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/"
+    },
+    {
+      "titre": "Nvidia tightens chip controls with new hires and tracking requirements",
+      "resume": "\"We look forward to working with Congress and the Administration to combat smuggling and diversion,\" the company said.",
+      "categorie": "Intelligence Artificielle",
+      "importance": "Moyen",
+      "date": "2026-11-30",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "lien": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/"
+    },
+    {
+      "titre": "Google backtracks on controversial AI training policy",
+      "resume": "The reversal follows criticism from consumer advocates and a law firm's investigation into Google's AI training practices.",
+      "categorie": "Intelligence Artificielle",
+      "importance": "Moyen",
+      "date": "2026-11-30",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "lien": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/"
+    },
+    {
+      "titre": "New AI-driven chemistry discovery points the way to ‘alien science’",
+      "resume": "Google and Molecule.one used AI to discover a commercially relevant chemical reaction, showing the potential for automated laboratories to upend everything from drug discovery to materials science.",
+      "categorie": "Intelligence Artificielle",
+      "importance": "Moyen",
+      "date": "2026-11-30",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "lien": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/"
+    },
+    {
+      "titre": "AI-powered React2Keys campaign steals secrets from 400 organizations",
+      "resume": "An automated AI-powered credential theft campaign dubbed \"React2Keys\" has stolen over 50,000 credentials from 19,000 hosts across 400 organizations. [...]",
+      "categorie": "Cybersécurité",
+      "importance": "Moyen",
+      "date": "2026-11-30",
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/ai-powered-react2keys-campaign-steals-secrets-from-400-organizations/"
+    },
+    {
+      "titre": "Insurance provider Pacific Blue Cross investigates cyberattack",
+      "resume": "Canadian insurance provider Pacific Blue Cross is investigating a major cyber incident that affected some of its systems and took its website offline. [...]",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-11-30",
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/insurance-provider-pacific-blue-cross-investigates-cyberattack/"
+    },
+    {
+      "titre": "AI agents can cut security corners—and you wouldn’t even notice",
+      "resume": "AI agents can inadvertently expose corporate credentials and circumvent security restrictions while carrying out routine employee requests. NordLayer examines two real-world incidents and explains why organizations need …",
+      "categorie": "Cybersécurité",
+      "importance": "Moyen",
+      "date": "2026-11-30",
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/ai-agents-can-cut-security-corners-and-you-wouldnt-even-notice/"
+    },
+    {
+      "titre": "Hackers exploit critical WordPress WP Rocket flaw to breach sites",
+      "resume": "Hackers are actively exploiting a critical flaw, tracked as CVE-2026-125812, in the WP Rocket caching plugin that allows executing arbitrary PHP code on WordPress sites. [...]",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-11-30",
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/"
+    },
+    {
+      "titre": "⚡ Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
+      "resume": "A job interview, a payment email, a software update. It's getting harder to tell which parts of a normal workday need a second look. Even a real login page can be part of a scam, and a trusted developer account can becom…",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-11-30",
+      "source": "The Hacker News",
+      "lien": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html"
+    },
+    {
+      "titre": "easyDNS Breach Exposes Customer AWS Keys and Mail Password Hashes, with Key Misuse Reported",
+      "resume": "A breach at easyDNS has exposed the AWS keys customers stored with the Canadian domain registrar and DNS provider, along with customer contact data and password hashes from its easyMail service. The company said it found…",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-11-30",
+      "source": "The Hacker News",
+      "lien": "https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html"
+    },
+    {
+      "titre": "GreedyRat Botnet Turns Hijacked Android TV Boxes Into Cash via Legitimate Bandwidth-Sharing Apps",
+      "resume": "A botnet called GreedyRat has spent years hijacking cheap Android TV boxes and selling their owners' internet bandwidth, XLab, the threat research team of Chinese cybersecurity company QiAnXin, said today. A typical infe…",
+      "categorie": "Cybersécurité",
+      "importance": "Moyen",
+      "date": "2026-11-30",
+      "source": "The Hacker News",
+      "lien": "https://thehackernews.com/2026/11/greedyrat-botnet-turns-hijacked-android.html"
+    },
+    {
+      "titre": "New Weight2Shell Attack Hides AI Backdoors That Activate on Specific Hardware",
+      "resume": "Cybersecurity researchers have disclosed details of a technique called Weight2Shell that causes two machines running the same artificial intelligence (AI) model and loading identical weights to produce different behavior…",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-11-30",
+      "source": "The Hacker News",
+      "lien": "https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html"
+    },
     {
       "titre": "My Frame TV died on Black Friday, so I bought a Hisense instead",
       "resume": "It was 4PM on Black Friday. I’d just prepped two towering plates of Thanksgiving leftovers for me and my husband, Brian, and was about to sit down on the couch to watch Florida and Florida State battle it out at the star…",
