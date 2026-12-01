@@ -1,6 +1,105 @@
 {
-  "lastUpdate": "2026-11-30T23:54:02.427002+00:00",
+  "lastUpdate": "2026-12-01T07:28:24.695026+00:00",
   "items": [
+    {
+      "titre": "These are the Switch 2 deals we’d pick up before Cyber Monday closes out",
+      "resume": "Cyber Monday is in its final hours, but you still have time to save on a selection of great gaming gear, especially if you’re a Nintendo fan. Right now, for example, you can pick up a Switch 2 with a copy of Mario Kart W…",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-01",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/gadgets/1047327/nintendo-switch-2-cyber-monday-2026-accessory-console-deals-sale"
+    },
+    {
+      "titre": "Bose’s latest QuietComfort Headphones are still nearly half off for Cyber Monday",
+      "resume": "Cyber Monday is almost over, but there’s still time to save on an excellent set of headphones. The Bose QC Headphones Gen 2 are on sale in select colors at multiple retailers and directly from Bose, which offers several …",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-01",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/gadgets/1047576/bose-quietcomfort-headphones-gen-2-cyber-monday-2026-deal-sale"
+    },
+    {
+      "titre": "The best last-minute deals to grab for Cyber Monday",
+      "resume": "Editor’s note: That’s a wrap on our Cyber Monday 2026 coverage! We will no longer be updating this post; however, if you’d like to peruse all our shopping coverage — including the discounts you may have missed — be sure …",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-01",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/gadgets/1046057/best-cyber-monday-deals-2026-tech-gadgets-gift-ideas"
+    },
+    {
+      "titre": "Some of the best Sony, LG, and TCL TVs are still over 50 percent off for Cyber Monday",
+      "resume": "Most of us spend a lot of time with our TVs, be it watching movies, TV shows, and the news or playing games. It’s part of being a fan of technology. And while they’re big purchases, they can last for years. But eventuall…",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-01",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/gadgets/1042744/best-black-friday-tv-deals-2026"
+    },
+    {
+      "titre": "Africa’s Loftyinc Capital closes $60M fund to back early-stage startups",
+      "resume": "Loftyinc Capital announced Tuesday the close of a $60 million fund called “Alpha.”",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-01",
+      "source": "TechCrunch",
+      "lien": "https://techcrunch.com/2026/11/30/africas-loftyinc-capital-announces-60m-fund-to-back-companies-across-the-continent/"
+    },
+    {
+      "titre": "Eight Sleep offers free replacements after update disables some of its older devices",
+      "resume": "Multiple Eight Sleep users reported this month that their devices have been bricked.",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-01",
+      "source": "TechCrunch",
+      "lien": "https://techcrunch.com/2026/11/30/eight-sleep-offers-free-replacements-after-update-disables-some-of-its-older-devices/"
+    },
+    {
+      "titre": "Xerox replacing UK printer QR labels after old domain serves porn",
+      "resume": "Xerox is replacing printer service labels in the UK after QR codes linked to an expired legacy domain now displaying adult content. The company says certain devices are affected and is advising customers not to use the Q…",
+      "categorie": "Cybersécurité",
+      "importance": "Moyen",
+      "date": "2026-12-01",
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/xerox-replacing-uk-printer-qr-labels-after-old-domain-serves-porn/"
+    },
+    {
+      "titre": "Hackers Exploit Rejetto HFS to Target Check Point Servers as CISA Flags Two Flaws",
+      "resume": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added two security flaws impacting Rejetto HTTP File Server (HFS) and TYPO3 to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence…",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-01",
+      "source": "The Hacker News",
+      "lien": "https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html"
+    },
+    {
+      "titre": "Google to Let Users Stop AI Training on Their Data Without Losing Search History",
+      "resume": "Google on Monday said it's introducing a new granular setting that gives users more control of their data, allowing them to opt out of their data being used to train artificial intelligence (AI) models while keeping thei…",
+      "categorie": "Cybersécurité",
+      "importance": "Moyen",
+      "date": "2026-12-01",
+      "source": "The Hacker News",
+      "lien": "https://thehackernews.com/2026/12/google-to-let-users-stop-ai-training-on.html"
+    },
+    {
+      "titre": "Hackers Target Critical WP Rocket Flaw Allowing Unauthenticated Remote Code Execution",
+      "resume": "Threat actors are actively exploiting a newly patched critical security flaw in the WP Rocket caching plugin for WordPress. The vulnerability, tracked as CVE-2026-125812, is rated 9.8 on the CVSS scoring system. It affec…",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-01",
+      "source": "The Hacker News",
+      "lien": "https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html"
+    },
+    {
+      "titre": "Hackers Breach Canada's Military Export Permit System in Suspected AI-Assisted Attack",
+      "resume": "A breach of Canada's online system for military and strategic export permits was uncovered last Wednesday, during weeks of unauthorized activity on federal networks that the government suspects involved AI-enabled tools.…",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-01",
+      "source": "The Hacker News",
+      "lien": "https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html"
+    },
     {
       "titre": "Ugreen’s 240W USB-C cable with a built-in screen is a Cyber Monday bargain at $16",
       "resume": "If you search for “USB-C cables with display” on Amazon, you’ll get countless results of varying quality. The thing is, these cables rule, and everyone should have at least one to make sure they’re getting the advertised…",
