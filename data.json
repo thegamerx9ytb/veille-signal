@@ -1,6 +1,141 @@
 {
-  "lastUpdate": "2026-12-02T08:26:50.351549+00:00",
+  "lastUpdate": "2026-12-02T14:16:07.211610+00:00",
   "items": [
+    {
+      "titre": "Google makes it easier to find your favorite websites in Search, Discover, and AI Mode",
+      "resume": "Google is rolling out Search updates that aim to surface more of your preferred websites and help publishers see how often they're appearing in AI Search features. One of the changes is a unified \"Favorites\" feature, whi…",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-02",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/tech/1048580/google-favorites-search-news-discover-ai-summaries"
+    },
+    {
+      "titre": "Lego will soon let you buy a single Smart Brick for $30",
+      "resume": "Lego is fixing a longstanding complaint about its Smart Play sets by announcing it will soon be possible to buy a single Smart Brick by itself. It's also announced a new All-in-One Activator set, the first in the range t…",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-02",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/gadgets/1048578/lego-smart-brick-standalone-all-in-one-activator"
+    },
+    {
+      "titre": "Spotify Wrapped 2026 ships you with your favorite artists",
+      "resume": "Spotify has gone all in on AI with Wrapped, turned it into a competition, and this year decided to get really weird. For Wrapped 2026, Spotify is launching nine new features, plus refreshing a number of classics, as it t…",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-02",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/entertainment/1048520/spotify-wrapped-2026"
+    },
+    {
+      "titre": "The Kindle Scribe will clean up your handwriting with a new update",
+      "resume": "Amazon announced a major update for the 11-inch Kindle Scribe devices the company introduced last year that includes new ways to navigate features and documents, notetaking upgrades that will appeal to those with sloppy …",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-02",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/tech/1048444/amazon-kindle-scribe-update-2025-clean-up-handwriting-voice-dictation"
+    },
+    {
+      "titre": "Spotify Wrapped 2026 introduces Audio Twins, artist trading cards, and a Time Machine",
+      "resume": "This year's Wrapped adds artist trading cards, musical matchmaking, a look back at your listening history, and more ways to compare tastes.",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-02",
+      "source": "TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/02/spotify-wrapped-2026-introduces-audio-twins-artist-trading-cards-and-a-time-machine/"
+    },
+    {
+      "titre": "AWS is making Anthropic Claude available on-premises for the first time",
+      "resume": "By becoming an option in AWS's fully managed AI Factories infrastructure, Anthropic is putting Claude into its customer's data centers for the first time.",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-02",
+      "source": "TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/"
+    },
+    {
+      "titre": "Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents",
+      "resume": "Ora, valued at $435M just six months after its founding, is working with Google, Anthropic and OpenAI on AI agent research.",
+      "categorie": "Intelligence Artificielle",
+      "importance": "Moyen",
+      "date": "2026-12-02",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/"
+    },
+    {
+      "titre": "Motional goes driverless in Las Vegas",
+      "resume": "Motional, the autonomous vehicle company majority-owned by Hyundai Motor Group, has launched a fully driverless robotaxi service in Las Vegas through Uber.",
+      "categorie": "Intelligence Artificielle",
+      "importance": "Moyen",
+      "date": "2026-12-02",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/"
+    },
+    {
+      "titre": "Ambani’s Jio takes aim at the U.S. enterprise AI market in $480M venture with Accenture",
+      "resume": "The venture will use Reliance's businesses to develop and test AI products and tap Accenture's global customer base to sell them.",
+      "categorie": "Intelligence Artificielle",
+      "importance": "Moyen",
+      "date": "2026-12-02",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/"
+    },
+    {
+      "titre": "Google upgrades Android security and scam protection features",
+      "resume": "Google has announced new Android security and privacy improvements to protect users against online scams, suspicious calls, and social engineering attacks. [...]",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-02",
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/google/google-upgrades-android-security-and-scam-protection-features/"
+    },
+    {
+      "titre": "FBI warns of scammers impersonating European venture capitalists",
+      "resume": "The FBI warned technology startups across the United States that criminals are targeting them by posing as European venture capitalists. [...]",
+      "categorie": "Cybersécurité",
+      "importance": "Moyen",
+      "date": "2026-12-02",
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/fbi-warns-us-startups-of-scammers-impersonating-european-venture-capitalists/"
+    },
+    {
+      "titre": "HPE warns of hardcoded credentials in Networking COP platform",
+      "resume": "Hewlett Packard Enterprise (HPE) released security updates to patch 21 vulnerabilities in its Networking Central On-Premises (COP) management platform, including two maximum-severity hardcoded credentials flaws. [...]",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-02",
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/hpe-warns-admins-of-networking-cop-hardcoded-credentials/"
+    },
+    {
+      "titre": "WhatsApp blocks logins on iPhones running older iOS versions",
+      "resume": "WhatsApp is logging out all users on outdated iPhones to protect them from malware attacks that could compromise their devices [...]",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-02",
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/whatsapp-blocks-logins-on-iphones-running-older-ios-versions/"
+    },
+    {
+      "titre": "New TZRat Android Malware Silently Hijacks Phones and Streams Victims' Screens",
+      "resume": "Cybersecurity researchers have disclosed details of a new Android malware family called TZRat that's capable of taking control of infected devices and streaming the victim's screen to a remote server. Campaigns distribut…",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-02",
+      "source": "The Hacker News",
+      "lien": "https://thehackernews.com/2026/12/new-tzrat-android-malware-silently.html"
+    },
+    {
+      "titre": "Foundational Doesn't Mean Easy: The Security Questions Business Leaders Should Ask About AI",
+      "resume": "Almost every time I talk with people about AI, it's being pushed from the top down. Leadership decides the company needs it, and people in HR, finance, legal, and business development are expected to start using new tool…",
+      "categorie": "Cybersécurité",
+      "importance": "Moyen",
+      "date": "2026-12-02",
+      "source": "The Hacker News",
+      "lien": "https://thehackernews.com/2026/12/foundational-doesnt-mean-easy-security.html"
+    },
     {
       "titre": "Europe’s Planet A looks beyond climate tech with new $215M fund",
       "resume": "Planet A is no longer a climate-specific fund. With a new, bigger fund, it now plans to invest in early stage European startups working on tech that are good for society as well as the planet.",
