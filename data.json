@@ -1,6 +1,168 @@
 {
-  "lastUpdate": "2026-12-03T13:04:38.920657+00:00",
+  "lastUpdate": "2026-12-03T18:35:18.423657+00:00",
   "items": [
+    {
+      "titre": "Aura’s best digital photo frame is cheaper than ever ahead of the holidays",
+      "resume": "If you and your siblings are struggling to figure out what to get mom or dad for the holidays, the Aura Carver is a gift you can all help make special. The 10.1-inch digital photo frame lets multiple people remotely uplo…",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-03",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/gadgets/1049415/aura-carver-digital-photo-frame-deal-sale"
+    },
+    {
+      "titre": "LinkedIn still has a ton of AI posts",
+      "resume": "The AI content detection company GPTZero says its results show the percentage of LinkedIn posts it detected as written entirely with AI jumped from about 30 percent in March to 42 percent in July, reports Bloomberg. That…",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-03",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/ai-artificial-intelligence/1049640/linkedin-ai-generated-posts-increase"
+    },
+    {
+      "titre": "My AI shopping agent failed me on Black Friday",
+      "resume": "Leading up to the holiday shopping season, tech companies have introduced consumer-facing bots that can read a person's email, browse the web, and supposedly make purchases on their behalf. The promise is that AI could s…",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-03",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test"
+    },
+    {
+      "titre": "Google tapped the studio behind Monument Valley for its new AI game-making tool",
+      "resume": "Google is announcing a new experimental AI game-making tool, and Monument Valley developer Ustwo has already started using it. The new Google Labs web tool, called Pillowfort, is designed to let people build, iterate on,…",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-03",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming"
+    },
+    {
+      "titre": "Backbone expands into PC gaming and debuts its new PlayStation-style controller",
+      "resume": "The company adds PC gaming and a $99.99 Backbone Neo, designed with Sony, to bring familiar PlayStation controls to its device.",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-03",
+      "source": "TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/03/backbone-expands-into-pc-gaming-and-debuts-its-new-playstation-style-controller/"
+    },
+    {
+      "titre": "Sorry, folks, you might not be your Spotify Wrapped Audio Twin’s twin",
+      "resume": "This might come as a heartbreak to anyone who thought their long-lost musical soulmate was out there looking for them, too. Turns out, they might be looking for someone else.",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-03",
+      "source": "TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/03/sorry-folks-you-might-not-be-your-spotify-wrapped-audio-twins-twin/"
+    },
+    {
+      "titre": "Google’s newest app is a collaborative game builder, Pillowfort",
+      "resume": "Pillowfort will be available users aged 18 and above at launch",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-03",
+      "source": "TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/03/googles-newest-app-is-a-collaborative-game-builder-pillowfort/"
+    },
+    {
+      "titre": "Warren tears into Nvidia’s Huang over China chip sales and Trump ties",
+      "resume": "Sen. Elizabeth Warren (D-MA)slammed Nvidia CEO Jensen Huang over China chip sales, alleged deception, and ties to the Trump administration, framing the controversy as a national security and political corruption scandal.",
+      "categorie": "Intelligence Artificielle",
+      "importance": "Moyen",
+      "date": "2026-12-03",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/"
+    },
+    {
+      "titre": "Aikido quadruples its valuation to $4B, becoming Europe’s most valuable cybersecurity startup",
+      "resume": "Aikido's revenue has grown 400% in 10 months to about $100 million.",
+      "categorie": "Intelligence Artificielle",
+      "importance": "Moyen",
+      "date": "2026-12-03",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/"
+    },
+    {
+      "titre": "Huang explains why Nvidia banned Megaspeed in June 2025",
+      "resume": "Nvidia stopped supplying Malaysian data center operator Megaspeed with AI chips in June 2025 after the company resisted efforts to inspect its equipment amid concerns about chip smuggling to China, Nvidia CEO Jensen Huan…",
+      "categorie": "Intelligence Artificielle",
+      "importance": "Moyen",
+      "date": "2026-12-03",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/"
+    },
+    {
+      "titre": "‘The board did not ask me to leave,’ Jensen Huang says",
+      "resume": "Nvidia CEO Jensen Huang testified that he resigned from Nvidia because he broke the company's code of conduct when he had an affair with a senior employee.",
+      "categorie": "Intelligence Artificielle",
+      "importance": "Moyen",
+      "date": "2026-12-03",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/"
+    },
+    {
+      "titre": "Zero-Click attacks in Microsoft 365 Copilot enabled data theft",
+      "resume": "Three zero-click attacks, collectively called ReLeak, bypass prompt injection protections in Microsoft 365 Copilot and could let an attacker extract confidential information from internal emails without any interaction f…",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-03",
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/"
+    },
+    {
+      "titre": "Device-code phishing campaign plants rogue devices in 305 Entra tenants",
+      "resume": "Hackers in an ongoing device code phishing campaign registered more than 400 rogue Windows devices in Microsoft Entra ID environments across 305 organizations. [...]",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-03",
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants/"
+    },
+    {
+      "titre": "How Attackers Are Adapting ClickFix Into Longer Attack Chains",
+      "resume": "ClickFix is no longer just a script download. See how attackers use it for malvertising lures, lateral movement, and RATS, and how to break the chain. [...]",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-03",
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/how-attackers-are-adapting-clickfix-into-longer-attack-chains/"
+    },
+    {
+      "titre": "Lunex Stealer Targets European Hospitality Firms With Fake Google Translate Extension",
+      "resume": "Cybersecurity researchers have disclosed details of a new delivery chain that has been used to deliver an information stealer and malware-as-a-service (MaaS) platform known as Lunex in attacks targeting the hospitality s…",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-03",
+      "source": "The Hacker News",
+      "lien": "https://thehackernews.com/2026/12/lunex-stealer-targets-european.html"
+    },
+    {
+      "titre": "Fake MCP Servers on GitHub Target Claude and Cursor Users with Crypto-Stealing Malware",
+      "resume": "Malicious MCP servers on GitHub run a stealer and a clipboard hijacker on Windows the moment an AI coding agent starts them, the application-security firm Apiiro reported last week. The servers pose as tools for the Ligh…",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-03",
+      "source": "The Hacker News",
+      "lien": "https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html"
+    },
+    {
+      "titre": "8 Malicious PyPI Packages Use Python Dependencies as Keys to Unlock Hidden Malware",
+      "resume": "An \"active and evolving\" campaign targeting the Python Package Index (PyPI) repository has been found to employ a novel technique dubbed DevGating that uses the victim's Python dependencies as a key to unlock the payload…",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-03",
+      "source": "The Hacker News",
+      "lien": "https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html"
+    },
+    {
+      "titre": "Critical CODESYS Flaw Lets Hackers Take Over Industrial Controllers Without a Password",
+      "resume": "A critical flaw in CODESYS Control, the runtime software used in programmable logic controllers (PLCs) from many manufacturers, allows an attacker to run code on a controller without a password and without user action. T…",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-03",
+      "source": "The Hacker News",
+      "lien": "https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html"
+    },
     {
       "titre": "Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption",
       "resume": "An alliance of major US tech giants is calling for organizations to swiftly adopt advanced encryption standards across their systems, backing US government &#8204;guidance for bolstering protections in light of evolving …",
