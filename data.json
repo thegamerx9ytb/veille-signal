@@ -1,6 +1,114 @@
 {
-  "lastUpdate": "2026-12-03T06:27:02.311263+00:00",
+  "lastUpdate": "2026-12-03T13:04:38.920657+00:00",
   "items": [
+    {
+      "titre": "Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption",
+      "resume": "An alliance of major US tech giants is calling for organizations to swiftly adopt advanced encryption standards across their systems, backing US government &#8204;guidance for bolstering protections in light of evolving …",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-03",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement"
+    },
+    {
+      "titre": "2026 showed that Windows cannot be Xbox",
+      "resume": "One year ago, Microsoft said it would make Windows \"the best place to play.\" The company had just recently released its first \"Xbox\" handhelds, marketing the new Ally portables as the way to \"#playALLYourgames.\" While th…",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-03",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/games/1048947/windows-is-not-future-of-xbox-editorial-2026-helix-ally"
+    },
+    {
+      "titre": "This geothermal startup is betting lasers can slash drilling costs 95%",
+      "resume": "Superhot rock geothermal could end debates about data center power, and TerraWave says its lasers could cut drilling costs by 20x.",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-03",
+      "source": "TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/03/this-geothermal-startup-is-betting-lasers-can-slash-drilling-costs-95/"
+    },
+    {
+      "titre": "Inertia Enterprises needs 100M laser diodes for a single fusion power plant. Here’s how it will build one.",
+      "resume": "Inertia Enterprises wants to build a power plant with 1,000 lasers, but first it needs to build one. Here's how that will happen.",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-03",
+      "source": "TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/03/inertia-enterprises-needs-100m-laser-diodes-for-a-single-fusion-power-plant-heres-how-it-will-build-one/"
+    },
+    {
+      "titre": "Microsoft: Recent Windows updates cause boot issues on some PCs",
+      "resume": "Microsoft has confirmed that Windows 11 updates released since October 2026 are causing boot issues on systems with outdated PxHlpa64.sys drivers. [...]",
+      "categorie": "Cybersécurité",
+      "importance": "Moyen",
+      "date": "2026-12-03",
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/microsoft/microsoft-recent-windows-updates-cause-boot-issues-on-some-pcs/"
+    },
+    {
+      "titre": "Port of Rotterdam Authority discloses data breach after cyberattack",
+      "resume": "The Port of Rotterdam Authority says that threat actors have gained access to employees' personal information in a recent cyberattack. [...]",
+      "categorie": "Cybersécurité",
+      "importance": "Critique",
+      "date": "2026-12-03",
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/port-of-rotterdam-authority-investigates-data-breach-exposing-employee-info/"
+    },
+    {
+      "titre": "Microsoft: November Windows updates break Autodesk cloud sync",
+      "resume": "Microsoft says Autodesk users are experiencing cloud sync errors after installing the November 2026 Windows 11 security update (KB5132061) or hotpatch (KB5132043). [...]",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-03",
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/microsoft/microsoft-november-windows-11-updates-break-autodesk-cloud-sync/"
+    },
+    {
+      "titre": "UK announces ransomware payment ban for public sector orgs",
+      "resume": "The United Kingdom has announced that public sector organizations and critical national infrastructure providers will be banned from paying ransoms following ransomware attacks. [...]",
+      "categorie": "Cybersécurité",
+      "importance": "Critique",
+      "date": "2026-12-03",
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/"
+    },
+    {
+      "titre": "NSA Urges Immediate Post-Quantum Migration After Undisclosed AI Cryptography Discoveries",
+      "resume": "The U.S. National Security Agency yesterday told the owners, operators, and vendors of National Security Systems (NSS) to accelerate their transition to post-quantum cryptography immediately. Frontier AI companies have p…",
+      "categorie": "Cybersécurité",
+      "importance": "Moyen",
+      "date": "2026-12-03",
+      "source": "The Hacker News",
+      "lien": "https://thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html"
+    },
+    {
+      "titre": "Autonomous AI Hacker Targets Perplexity, Reportedly Breaches Two Other Companies",
+      "resume": "Artificial intelligence (AI) company Perplexity has disclosed that its infrastructure was the target of an unsuccessful attack conducted by an autonomous large language model (LLM)-driven agent in late October and early …",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-03",
+      "source": "The Hacker News",
+      "lien": "https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html"
+    },
+    {
+      "titre": "Critical vBulletin Flaw Gets Public Exploit for Unauthenticated Remote Code Execution",
+      "resume": "A proof-of-concept exploit is now public for a critical flaw in vBulletin that allows anyone without an account to run operating system commands on a self-hosted forum server. The flaw, tracked as CVE-2026-137330 and nam…",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-03",
+      "source": "The Hacker News",
+      "lien": "https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html"
+    },
+    {
+      "titre": "Patches Take Weeks, Here's What to Do Until Then",
+      "resume": "When a new vulnerability comes out, most teams wait for the patch. The problem is that’s usually still weeks away, and exposure starts long before then. Today, that waiting time matters more and more, because attackers a…",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-03",
+      "source": "The Hacker News",
+      "lien": "https://thehackernews.com/2026/12/patches-take-weeks-heres-what-to-do.html"
+    },
     {
       "titre": "Nvidia’s head lawyer just made Jensen Huang look even worse",
       "resume": "Compared to Nvidia CEO Jensen Huang's frustrating 11-hour interview, House committee leaders seemed to get far more answers from general counsel Tim Teter on Wednesday. But the answers they got only seemed to raise more …",
