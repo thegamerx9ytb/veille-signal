@@ -1,6 +1,186 @@
 {
-  "lastUpdate": "2026-12-02T14:16:07.211610+00:00",
+  "lastUpdate": "2026-12-03T06:27:02.311263+00:00",
   "items": [
+    {
+      "titre": "Nvidia’s head lawyer just made Jensen Huang look even worse",
+      "resume": "Compared to Nvidia CEO Jensen Huang's frustrating 11-hour interview, House committee leaders seemed to get far more answers from general counsel Tim Teter on Wednesday. But the answers they got only seemed to raise more …",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-03",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/policy/1049204/tim-teter-jensen-huang-congress-interview"
+    },
+    {
+      "titre": "AI legal startup Manifest buys a boutique law firm, launching what could be a bigger roll-up trend",
+      "resume": "AI has swooped into the legal industry in a major way. And now AI law firm Manifest, which raised a Series A in April, has bought a 14-year-old, established New York law firm.",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-03",
+      "source": "TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/02/ai-legal-startup-manifest-buys-a-boutique-law-firm-launching-what-could-be-a-bigger-roll-up-trend/"
+    },
+    {
+      "titre": "Tiger Global in talks to back India’s BharatPe at a steep valuation cut",
+      "resume": "BharatPe is seeking around $100 million in fresh funding at different valuations for existing and new investors.",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-03",
+      "source": "TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/02/tiger-global-in-talks-to-back-indias-bharatpe-at-a-steep-valuation-cut/"
+    },
+    {
+      "titre": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
+      "resume": "Despite the long and rocky history of the leaders of these two companies, OpenAI has decided not to ditch Cursor after all.",
+      "categorie": "Intelligence Artificielle",
+      "importance": "Moyen",
+      "date": "2026-12-03",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/"
+    },
+    {
+      "titre": "Iran-Linked Hackers Escalate Campaign Targeting U.S. and U.K. Water and Energy Systems",
+      "resume": "A pro-Iranian group has been linked to a \"sustained campaign\" targeting internet-exposed industrial control systems (ICS) spanning water, wastewater, and energy organizations in the U.S. and the U.K. The activity has bee…",
+      "categorie": "Cybersécurité",
+      "importance": "Moyen",
+      "date": "2026-12-03",
+      "source": "The Hacker News",
+      "lien": "https://thehackernews.com/2026/12/iran-linked-hackers-escalate-campaign.html"
+    },
+    {
+      "titre": "Google Meet&#8217;s new &#8216;Capturing&#8217; badge shows a call is being recorded",
+      "resume": "Google is adding a big new \"Capturing\" badge to Meet calls to indicate when features like recording or transcription are in use. As detailed in a blog post: To make it clearer when a meeting is being captured, Google Mee…",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-02",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/tech/1049126/google-meet-capturing-badge-call-recorded-transcribed"
+    },
+    {
+      "titre": "The iPhone Duo might have more hinge issues",
+      "resume": "Some early iPhone Duo buyers reported cracks to the inner screen that was seemingly due to a hinge problem, with Apple acknowledging an \"issue\" impacting the inner display and recommending that affected users contact App…",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-02",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/tech/1049165/iphone-duo-hinge-issues-repairs"
+    },
+    {
+      "titre": "GameStop is auctioning off the ‘Game Informer Vault’",
+      "resume": "GameStop, which shut down Game Informer in 2024 (though the magazine has since returned under new ownership), announced today that it's auctioning off the \"Game Informer Vault,\" a collection that the company says include…",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-02",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/games/1049178/gamestop-game-informer-vault-auction"
+    },
+    {
+      "titre": "Apple’s rocky iPhone Duo rollout continues with screen shortage at retail stores",
+      "resume": "The iPhone Duo's launch hasn't always been smooth, and a reported shortage of replacement parts for phones with cracked screens is the latest hiccup. Still, the Duo is a huge seller, and continues to gain traction in the…",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-02",
+      "source": "TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/02/apples-rocky-iphone-duo-rollout-continues-with-screen-shortage-at-retail-stores/"
+    },
+    {
+      "titre": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
+      "resume": "\"At least for the foreseeable future, there's a huge role for human beings in making sure the coding agent has the right information and the right context.\"",
+      "categorie": "Intelligence Artificielle",
+      "importance": "Moyen",
+      "date": "2026-12-02",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/"
+    },
+    {
+      "titre": "Perplexity caught an autonomous AI hacker trying to steal tokens",
+      "resume": "The cyberattack targeting Perplexity was carried out using an open source harness called Cairn, similar to the widely used Artex hacking tool.",
+      "categorie": "Intelligence Artificielle",
+      "importance": "Élevé",
+      "date": "2026-12-02",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/"
+    },
+    {
+      "titre": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
+      "resume": "The senator's warning comes at a time when AI is front of mind on Capitol Hill as Nvidia CEO Jensen Huang testifies before various legislators.",
+      "categorie": "Intelligence Artificielle",
+      "importance": "Moyen",
+      "date": "2026-12-02",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/"
+    },
+    {
+      "titre": "Lawmakers Probe Data Security at ID Verification Firms",
+      "resume": "Lawmakers in the House and Senate are investigating the data security and privacy practices of leading ID verification companies, following the recent data breach at IDScan.net that exposed digital scans of more than 153…",
+      "categorie": "Cybersécurité",
+      "importance": "Critique",
+      "date": "2026-12-02",
+      "source": "Krebs on Security",
+      "lien": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/"
+    },
+    {
+      "titre": "AI pentest tool used to breach ISP’s Linux servers, steal customer data",
+      "resume": "Hackers using the penetration-testing framework CyberStrikeAI breached the Linux systems of an internet service provider (ISP) to query subscriber records and plant PHP shells. [...]",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-02",
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/ai-pentest-tool-used-to-breach-isps-linux-servers-steal-customer-data/"
+    },
+    {
+      "titre": "New TZRat Android malware silently livestreams victims’ screens",
+      "resume": "A newly discovered Android remote access trojan (RAT) called TZRat can livestream everything displayed on a device without triggering a sharing prompt or showing an indicator in the status bar. [...]",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-02",
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/new-tzrat-android-malware-silently-livestreams-victims-screens/"
+    },
+    {
+      "titre": "Autonomous AI attack targeted Perplexity to steal cloud credentials",
+      "resume": "Perplexity was targeted by an autonomous AI hacking agent in an unsuccessful attempt to steal cloud credentials that would provide access to advanced AI models through Amazon Bedrock. [...]",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-02",
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/"
+    },
+    {
+      "titre": "Osaic Wealth data breach impacts personal info of 3.3 million people",
+      "resume": "Independent broker-dealer and investment adviser Osaic Wealth is notifying customers about a security breach that exposed sensitive personal information. [...]",
+      "categorie": "Cybersécurité",
+      "importance": "Critique",
+      "date": "2026-12-02",
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people/"
+    },
+    {
+      "titre": "New Django4Shell Vulnerability Enables Django RCE via GeoDjango Form Validation",
+      "resume": "The maintainers of Django have released versions 6.1.4, 6.0.11, and 5.2.20 to address seven security vulnerabilities, including a critical security flaw that could potentially enable remote code execution. The vulnerabil…",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-02",
+      "source": "The Hacker News",
+      "lien": "https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html"
+    },
+    {
+      "titre": "HPE Patches Two 10.0-Rated Flaws That Could Allow Full Appliance Takeover and Data Access",
+      "resume": "Hewlett Packard Enterprise (HPE) has shipped security updates for two maximum-severity security flaws in Networking Central On-Premises (COP) that, if successfully exploited, could allow an attacker to seize control of a…",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-02",
+      "source": "The Hacker News",
+      "lien": "https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html"
+    },
+    {
+      "titre": "Google Fixes Android Video Decoder and IMS Flaws That Could Allow RCE Without User Interaction",
+      "resume": "Three security flaws fixed in Android 17 QPR2 could let an attacker run code on a device without any action from its user, according to the CVE descriptions Google wrote for them. They sit among 85 flaws the company disc…",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-02",
+      "source": "The Hacker News",
+      "lien": "https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html"
+    },
     {
       "titre": "Google makes it easier to find your favorite websites in Search, Discover, and AI Mode",
       "resume": "Google is rolling out Search updates that aim to surface more of your preferred websites and help publishers see how often they're appearing in AI Search features. One of the changes is a unified \"Favorites\" feature, whi…",
