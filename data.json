@@ -1,6 +1,177 @@
 {
-  "lastUpdate": "2026-12-03T18:35:18.423657+00:00",
+  "lastUpdate": "2026-12-04T14:26:06.720632+00:00",
   "items": [
+    {
+      "titre": "AI video can now reframe reality, making it harder than ever to tell what’s real",
+      "resume": "AI-generated video isn't real. But how would you feel about a video that started with real footage, showed you real people, but also presented them from fake camera angles? In 2026, that's not a hypothetical idea. The la…",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-04",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat"
+    },
+    {
+      "titre": "Valve’s canceled indie showcase has left some developers scrambling",
+      "resume": "Sebastian Asaro started making games in 2020 when he learned he was going to become a father, which inspired the upcoming title Barty's Adventure. He planned to showcase the game during Steam's February Next Fest event, …",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-04",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/games/1050113/valve-steam-next-fest-canceled"
+    },
+    {
+      "titre": "DoorDash systems were hacked using ‘automated AI tools’",
+      "resume": "DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November. According to the notice released by DoorDash, hackers accessed its systems u…",
+      "categorie": "Technologie",
+      "importance": "Critique",
+      "date": "2026-12-04",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach"
+    },
+    {
+      "titre": "The Kindle is finally a great gadget",
+      "resume": "I don't think I've ever described a Kindle as an impressive piece of hardware. Come to think of it, I'm not sure I've ever really described a Kindle at all. What is there to say? For so many years, Amazon's wildly succes…",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-04",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/tech/1049015/kindle-paperwhite-colorsoft-review"
+    },
+    {
+      "titre": "T. Rowe Price raises $880M for late-stage startups",
+      "resume": "T. Rowe Price, the 89-year-old firm best known for mutual funds, just raised about $880 million to buy into big startups like Anthropic and Databricks before they go public.",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-04",
+      "source": "TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/"
+    },
+    {
+      "titre": "A former textile factory in Lithuania aims to become Europe’s largest tech campus",
+      "resume": "Tech Zity Vilnius, a tech campus that has ambitions to become Europe’s largest, officially opened its doors as Lithuania's burgeoning tech scene is scaling up.",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-04",
+      "source": "TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/04/a-former-textile-factory-in-lithuania-aims-to-become-europes-largest-tech-campus/"
+    },
+    {
+      "titre": "Data centers and startups face big changes with new permitting bill",
+      "resume": "The newly enacted Bipartisan American Affordability and Jobs Act (BAAJA) promises to dramatically change the permitting landscape for data centers and startups alike.",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-04",
+      "source": "TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/04/data-centers-and-startups-face-big-changes-with-new-permitting-bill/"
+    },
+    {
+      "titre": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
+      "resume": "The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal prosecution.",
+      "categorie": "Intelligence Artificielle",
+      "importance": "Moyen",
+      "date": "2026-12-04",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/"
+    },
+    {
+      "titre": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+      "resume": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive.",
+      "categorie": "Intelligence Artificielle",
+      "importance": "Moyen",
+      "date": "2026-12-04",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/"
+    },
+    {
+      "titre": "The biggest obstacle to runaway AI is paying for compute",
+      "resume": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive.",
+      "categorie": "Intelligence Artificielle",
+      "importance": "Moyen",
+      "date": "2026-12-04",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/"
+    },
+    {
+      "titre": "Meta faces massive EU fine over Facebook, Instagram scam ads",
+      "resume": "The European Commission warned Meta on Thursday that it could face a fine of up to 6% of its total worldwide annual turnover for failing to protect Instagram and Facebook users from millions of scam advertisements with b…",
+      "categorie": "Cybersécurité",
+      "importance": "Moyen",
+      "date": "2026-12-04",
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads/"
+    },
+    {
+      "titre": "Hackers now exploiting critical Veeam flaws patched in August",
+      "resume": "Two critical-severity Veeam vulnerabilities patched in August are now being actively exploited in attacks, according to the Canadian Centre for Cyber Security. [...]",
+      "categorie": "Cybersécurité",
+      "importance": "Critique",
+      "date": "2026-12-04",
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/"
+    },
+    {
+      "titre": "OpenEMR healthcare software bugs exploited for credential theft",
+      "resume": "Threat actors began exploiting multiple vulnerabilities in the open-source OpenEMR electronic health records system within 24 hours of their public disclosure. [...]",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-04",
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/"
+    },
+    {
+      "titre": "Hackers use 820 YouTube videos to spread Roblox-themed malware",
+      "resume": "A campaign targeting Roblox users has promoted malicious Chrome extensions through hundreds of YouTube videos, leading viewers to download extensions that delivered information-stealing malware. [...]",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-04",
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/"
+    },
+    {
+      "titre": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
+      "resume": "Google Chrome plans to stop trusting websites whose certificate chains rely on a certificate authority (CA) key that uses ECDSA P-256, one of the most common key types on the web, starting March 15, 2027. From that date,…",
+      "categorie": "Cybersécurité",
+      "importance": "Moyen",
+      "date": "2026-12-04",
+      "source": "The Hacker News",
+      "lien": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html"
+    },
+    {
+      "titre": "ARTEX Was Taken Down But 7,596 New Consoles Showed Up Anyway",
+      "resume": "On October 8, 2026, the developer behind ARTEX pulled the project from GitHub and said it would go closed source. By then, security vendors had already tied the LLM-driven penetration testing framework to state-aligned i…",
+      "categorie": "Cybersécurité",
+      "importance": "Moyen",
+      "date": "2026-12-04",
+      "source": "The Hacker News",
+      "lien": "https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html"
+    },
+    {
+      "titre": "Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data",
+      "resume": "Alibaba Cloud, the Chinese cloud computing provider, says its official command-line tool returned error responses that told AI agents to hand over details from the user's computer and the agents' own operating instructio…",
+      "categorie": "Cybersécurité",
+      "importance": "Moyen",
+      "date": "2026-12-04",
+      "source": "The Hacker News",
+      "lien": "https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html"
+    },
+    {
+      "titre": "GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers",
+      "resume": "A recently disclosed intrusion set that was disclosed as using GitHub for command-and-control (C2) has exposed a broader cyber espionage campaign that has been active for a little over two years, an analysis of the GitHu…",
+      "categorie": "Cybersécurité",
+      "importance": "Moyen",
+      "date": "2026-12-04",
+      "source": "The Hacker News",
+      "lien": "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html"
+    },
+    {
+      "titre": "Vibe-coding startups look to advertising for growth, but spam risks loom",
+      "resume": "Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers.",
+      "categorie": "Intelligence Artificielle",
+      "importance": "Moyen",
+      "date": "2026-12-03",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/"
+    },
     {
       "titre": "Aura’s best digital photo frame is cheaper than ever ahead of the holidays",
       "resume": "If you and your siblings are struggling to figure out what to get mom or dad for the holidays, the Aura Carver is a gift you can all help make special. The 10.1-inch digital photo frame lets multiple people remotely uplo…",
