@@ -1,6 +1,87 @@
 {
-  "lastUpdate": "2026-12-04T19:34:45.225785+00:00",
+  "lastUpdate": "2026-12-04T23:37:42.743452+00:00",
   "items": [
+    {
+      "titre": "Ex-NASA contractor admits he tried to sell a stolen rover wheel on Facebook",
+      "resume": "Former NASA contractor Christopher Garcia pleaded guilty to theft of government property on Wednesday after stealing a rover wheel worth over $40,000, according to the US Attorney's Office for the Southern District of Te…",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-04",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/science/1050754/nasa-viper-moon-rover-stolen-wheel-facebook"
+    },
+    {
+      "titre": "Drugs aren’t good for everyone",
+      "resume": "You know, I had been hoping that someone else would write this, but it's been long enough and the field of journalism has contracted enough that it has occurred to me that I may be one of the few fuck-up party girls left…",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-04",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/tldr/1050779/dare-for-adults"
+    },
+    {
+      "titre": "TSMC breaks ground on fifth Arizona chipmaking plant",
+      "resume": "Taiwan Semiconductor Manufacturing Company (TSMC) broke ground on its fifth chipmaking facility in Arizona on Friday, CNBC and the Associated Press report. President Donald Trump joined major tech leaders, including form…",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-04",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm"
+    },
+    {
+      "titre": "Chamberlain is giving itself a permanent license to your data and may use it to train AI",
+      "resume": "Chamberlain Group, the company behind the vast majority of garage door openers in the United States through its LiftMaster, MyQ, and Chamberlain brands, seems to be giving itself the right to reach into your home and do …",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-04",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license"
+    },
+    {
+      "titre": "India gives global startup investors a clearer tax playbook after Tiger Global setback",
+      "resume": "Months of industry lobbying have led to clarity on how overseas investors claim tax treaty benefits in India.",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-04",
+      "source": "TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/04/india-gives-global-startup-investors-a-clearer-tax-playbook-after-tiger-global-setback/"
+    },
+    {
+      "titre": "Yo is back to remind us of a time when the internet was fun",
+      "resume": "Yo, the once-viral one-word messenger from 2014 gets a modern reboot with end-to-end encryption, widgets, and more.",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-04",
+      "source": "TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/04/yo-is-back-to-remind-us-of-a-time-when-the-internet-was-fun/"
+    },
+    {
+      "titre": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+      "resume": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
+      "categorie": "Intelligence Artificielle",
+      "importance": "Moyen",
+      "date": "2026-12-04",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/"
+    },
+    {
+      "titre": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+      "resume": "You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory.",
+      "categorie": "Intelligence Artificielle",
+      "importance": "Moyen",
+      "date": "2026-12-04",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/"
+    },
+    {
+      "titre": "G.SKILL website hacked to distribute malware in software downloads",
+      "resume": "The official website of computer accessory manufacturer G.SKILL has been hacked, and threat actors have modified software download links to distribute malware that acts as a backdoor on Windows devices. [...]",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-04",
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/"
+    },
     {
       "titre": "Sonos adds iPhone home screen widgets to its iOS app",
       "resume": "After adding support for iOS' Live Activities in August, an update to the Sonos iPhone app earlier this week introduced three home screen widgets providing quick access to playback controls and favorites without having t…",
