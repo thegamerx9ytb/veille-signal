@@ -1,6 +1,105 @@
 {
-  "lastUpdate": "2026-12-04T23:37:42.743452+00:00",
+  "lastUpdate": "2026-12-05T15:17:41.242684+00:00",
   "items": [
+    {
+      "titre": "A great new app for saving almost anything",
+      "resume": "Hi, friends! Welcome to Installer No. 154, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, happy Wrapped Week, and also you can read all the old editions at the Installer homepage.…",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-05",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/tech/1050578/basicclips-bookmarking-ray-gunn-installer"
+    },
+    {
+      "titre": "Solitaire is having a moment",
+      "resume": "At the same time that I've been immersed in the most realistic virtual world ever created, I've also been spending a lot of time with a much simpler game: humble old solitaire. The card game is ubiquitous, which makes it…",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-05",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/entertainment/1050453/solitaire-games-2026"
+    },
+    {
+      "titre": "How to train your robot, with Odyssey CEO Oliver Cameron",
+      "resume": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots an…",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-05",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation"
+    },
+    {
+      "titre": "OpenAI’s annualized revenue reportedly hovers at $50B",
+      "resume": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
+      "categorie": "Intelligence Artificielle",
+      "importance": "Moyen",
+      "date": "2026-12-05",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/"
+    },
+    {
+      "titre": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+      "resume": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
+      "categorie": "Intelligence Artificielle",
+      "importance": "Moyen",
+      "date": "2026-12-05",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/"
+    },
+    {
+      "titre": "CTM360: Fake Google Play and App Store pages push casino scams",
+      "resume": "[...]",
+      "categorie": "Cybersécurité",
+      "importance": "Moyen",
+      "date": "2026-12-05",
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/"
+    },
+    {
+      "titre": "GL.iNet admits using reverse shells on routers during breach response",
+      "resume": "GL.iNet has confirmed it initiated reverse-shell connections to customer routers while responding to a November security breach, using an IP address security researchers had previously flagged as suspicious. [...]",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-05",
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/"
+    },
+    {
+      "titre": "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months",
+      "resume": "A previously unknown Italian spyware vendor named Robco SpA managed to sneak a spyware app into the Apple App Store, where it managed to stay undetected for six months, according to new findings from Italian digital righ…",
+      "categorie": "Cybersécurité",
+      "importance": "Moyen",
+      "date": "2026-12-05",
+      "source": "The Hacker News",
+      "lien": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html"
+    },
+    {
+      "titre": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
+      "resume": "The Canadian Centre for Cyber Security has warned that two now-patched security flaws impacting the Service Provider Console have come under active exploitation in the wild. The vulnerabilities, which were patched by Vee…",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-05",
+      "source": "The Hacker News",
+      "lien": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html"
+    },
+    {
+      "titre": "The State of Cybersecurity in the Age of AI",
+      "resume": "Insights and innovations from the companies shaping what comes next Featuring: Cybersecurity is entering a period of rapid change. Cloud environments, interconnected applications, digital assets, and AI systems are expan…",
+      "categorie": "Cybersécurité",
+      "importance": "Moyen",
+      "date": "2026-12-05",
+      "source": "The Hacker News",
+      "lien": "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html"
+    },
+    {
+      "titre": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
+      "resume": "Google Chrome plans to stop trusting websites whose certificate chains rely on a certificate authority (CA) key that uses ECDSA P-256, one of the most common key types on the web, starting March 15, 2027. From that date,…",
+      "categorie": "Cybersécurité",
+      "importance": "Moyen",
+      "date": "2026-12-05",
+      "source": "The Hacker News",
+      "lien": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html"
+    },
     {
       "titre": "Ex-NASA contractor admits he tried to sell a stolen rover wheel on Facebook",
       "resume": "Former NASA contractor Christopher Garcia pleaded guilty to theft of government property on Wednesday after stealing a rover wheel worth over $40,000, according to the US Attorney's Office for the Southern District of Te…",
