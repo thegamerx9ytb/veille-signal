@@ -1,6 +1,78 @@
 {
-  "lastUpdate": "2026-12-05T15:17:41.242684+00:00",
+  "lastUpdate": "2026-12-05T19:02:43.120572+00:00",
   "items": [
+    {
+      "titre": "Hallmark’s PlayStation ornament is a great console replica for just $20",
+      "resume": "As a child of the ’90s, I admittedly have a soft spot for Sony’s original PlayStation console, which hit store shelves in the halcyon days of &#8217;95. That’s probably why Hallmark’s new-ish Keepsake ornament hits me as…",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-05",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/gadgets/1050844/hallmark-keepsake-sony-playstation-console-ornament-deal-sale"
+    },
+    {
+      "titre": "Telepathic Instruments co-founder Charl Laubscher feels ‘gross’ about how much he relies on Google",
+      "resume": "Charl Laubscher doesn't have the name recognition of Tame Impala's Kevin Parker. But without him, the viral sensation that is the Orchid synth would not exist. Fourteen years ago, Laubscher founded the design firm Love a…",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-05",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/tech/1050315/telepathic-instruments-charl-laubscher-interview"
+    },
+    {
+      "titre": "Pebble’s $75 ring puts AI agents at your fingertips",
+      "resume": "Pebble's Index 01 can take good notes and reminders, even if you don't use AI.",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-05",
+      "source": "TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/05/pebbles-75-ring-puts-ai-agents-at-your-fingertips/"
+    },
+    {
+      "titre": "XGIMI Elfin Flip 4K projector review: Impressive  picture quality in a compact package",
+      "resume": "The Elfin Flip 4K is cheaper than most 4K triple-laser projectors, which I think makes it a great option for those just getting started with laser projectors.",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-05",
+      "source": "TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/05/xgimi-elfin-flip-4k-projector-review-impressive-picture-quality-in-a-compact-package/"
+    },
+    {
+      "titre": "Jensen Huang does not recall",
+      "resume": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
+      "categorie": "Intelligence Artificielle",
+      "importance": "Moyen",
+      "date": "2026-12-05",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/"
+    },
+    {
+      "titre": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+      "resume": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
+      "categorie": "Intelligence Artificielle",
+      "importance": "Moyen",
+      "date": "2026-12-05",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/"
+    },
+    {
+      "titre": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
+      "resume": "Hackers are using autonomous artificial intelligence (AI) frameworks to attack government, law enforcement, and critical infrastructure organizations around the world, the U.S. Federal Bureau of Investigation (FBI) warne…",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-05",
+      "source": "The Hacker News",
+      "lien": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html"
+    },
+    {
+      "titre": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
+      "resume": "Researchers at OpenAI and Anthropic separately found the cryptography weaknesses behind this week's U.S. government warning, the two companies said today. The flaws, uncovered in recent months during tests of unreleased …",
+      "categorie": "Cybersécurité",
+      "importance": "Moyen",
+      "date": "2026-12-05",
+      "source": "The Hacker News",
+      "lien": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html"
+    },
     {
       "titre": "A great new app for saving almost anything",
       "resume": "Hi, friends! Welcome to Installer No. 154, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, happy Wrapped Week, and also you can read all the old editions at the Installer homepage.…",
