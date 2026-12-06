@@ -1,6 +1,69 @@
 {
-  "lastUpdate": "2026-12-06T15:20:21.931788+00:00",
+  "lastUpdate": "2026-12-06T19:01:05.729038+00:00",
   "items": [
+    {
+      "titre": "YouTube is demonetizing AI music",
+      "resume": "YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully AI-generated music from their royalty pools…",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-06",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music"
+    },
+    {
+      "titre": "The uncredited father of the CD has died",
+      "resume": "James T. Russell conceived the idea of replacing the phonograph needle with a beam of light and storing music digitally as far back as 1964. He even developed an error correction process that could go back over digitally…",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-06",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/tech/1051076/the-uncredited-father-of-the-cd-has-died"
+    },
+    {
+      "titre": "Done obsessing over Spotify Wrapped? Meet the copycats",
+      "resume": "Once you're done obsessing over Spotify Wrapped 2026, and that mysterious audio twin of yours, here are other copycats to check out.",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-06",
+      "source": "TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/06/done-obsessing-over-spotify-wrapped-meet-the-copycats/"
+    },
+    {
+      "titre": "TechCrunch Mobility: Motional CEO on Zoox, AI, and Hyundai’s role in scaling robotaxis",
+      "resume": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-06",
+      "source": "TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/06/techcrunch-mobility-motional-ceo-on-zoox-ai-and-hyundais-role-in-scaling-robotaxis/"
+    },
+    {
+      "titre": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+      "resume": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”",
+      "categorie": "Intelligence Artificielle",
+      "importance": "Moyen",
+      "date": "2026-12-06",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/"
+    },
+    {
+      "titre": "FBI urges automated defenses against AI-powered cyberattacks",
+      "resume": "The FBI is warning that hackers are using artificial intelligence to automate cyberattacks against government agencies and private sector organizations worldwide, urging defenders to automate incident response to counter…",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-06",
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/"
+    },
+    {
+      "titre": "Principal Financial Group hit by cyberattack, takes systems offline",
+      "resume": "Principal Financial Group suffered a security breach that prompted the company to take all its systems offline, causing service disruptions for customers over the past several days. [...]",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-06",
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/"
+    },
     {
       "titre": "There are too many yearly app recaps",
       "resume": "This is The Stepback, a weekly newsletter breaking down one essential story from the tech world. For more on tech trends, follow Emma Roth. The Stepback arrives in our subscribers' inboxes at 8AM ET. Opt in for The Stepb…",
