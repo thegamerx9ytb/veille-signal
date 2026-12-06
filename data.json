@@ -1,6 +1,33 @@
 {
-  "lastUpdate": "2026-12-05T22:54:13.096608+00:00",
+  "lastUpdate": "2026-12-06T15:20:21.931788+00:00",
   "items": [
+    {
+      "titre": "There are too many yearly app recaps",
+      "resume": "This is The Stepback, a weekly newsletter breaking down one essential story from the tech world. For more on tech trends, follow Emma Roth. The Stepback arrives in our subscribers' inboxes at 8AM ET. Opt in for The Stepb…",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-06",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/column/1050556/year-recaps-spotify-apple-dunkin-too-many"
+    },
+    {
+      "titre": "Framework’s Laptop 12 is still flawed but it’s more fun with Linux",
+      "resume": "From the modular ports to the easy repairs and upgradeability, using a Framework laptop always feels a little special. But that sense of empowerment you feel can be offset a bit by Windows 11. Windows is fine, and still …",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-06",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/tech/1050996/framework-laptop-12-fedora-linux-intel-wildcat-lake-8gb-review"
+    },
+    {
+      "titre": "Monash IVF data breach exposes fertility, patient data",
+      "resume": "Australian healthcare company Monash IVF Group said hackers breached its network and stole health and fertility treatment information about some of its patients. [...]",
+      "categorie": "Cybersécurité",
+      "importance": "Critique",
+      "date": "2026-12-06",
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/"
+    },
     {
       "titre": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
       "resume": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptograph…",
