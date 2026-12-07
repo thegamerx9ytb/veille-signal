@@ -1,6 +1,186 @@
 {
-  "lastUpdate": "2026-12-06T23:02:42.346440+00:00",
+  "lastUpdate": "2026-12-07T18:39:19.949684+00:00",
   "items": [
+    {
+      "titre": "Xbox now lets you sign in with a Google or Apple account",
+      "resume": "Xbox is making it easier to create a profile without having to register and use a Microsoft account. Starting this week, a new option to use an existing Apple or Google account is being enabled, letting you create and si…",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-07",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/news/1051349/xbox-account-google-apple-support-sign-in"
+    },
+    {
+      "titre": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
+      "resume": "OpenAI, Nvidia, Microsoft, and Notion are backing a new initiative that aims to connect AI agents across platforms, as reported earlier by Bloomberg. In an announcement on Monday, the companies commit to adopting new and…",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-07",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect"
+    },
+    {
+      "titre": "Analogue’s gorgeous DAC finally puts Game Boy on your CRT",
+      "resume": "Analogue is typically known for bringing old video games to the modern era, giving you an incredible HDMI signal to play, say, Nintendo 64 on your 4K OLED TV. But it also has one little-known product that kinda sorta wor…",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-07",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/games/1051347/analogue-dac-retro-gaming-hdmi-to-rgb-bnc-component-composite-s-video"
+    },
+    {
+      "titre": "The PlayStation 5 is back in stock",
+      "resume": "The monumental release of GTA VI has diminished the supply of consoles available at MSRP. Plenty of stores are happy to sell you one for hundreds more than they should cost. Thankfully, the digital edition console is bac…",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-07",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/games/1048488/playstation-5-restock-where-to-buy"
+    },
+    {
+      "titre": "Reddit tightens teens’ access to chat, mature content, and more",
+      "resume": "The social platform is disabling teens' access to public profiles and followers, and will now only allow teens to initiate chat requests and prevent them from receiving requests from other users.",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-07",
+      "source": "TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/07/reddit-tightens-teens-access-to-certain-features-and-mature-content/"
+    },
+    {
+      "titre": "The plummeting price of bitcoin has put Trump Media in a difficult spot",
+      "resume": "TMTG borrowed $450 million from Coinbase and Blockchain.com earlier this year, backed by the company's bitcoin stockpile. Now, the price of Bitcoin has fallen far enough to trigger a margin call — essentially forcing TMT…",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-07",
+      "source": "TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/07/the-plummeting-price-of-bitcoin-has-put-trump-media-in-a-difficult-spot/"
+    },
+    {
+      "titre": "Bezos’ Blue Origin raises $10B from a who’s who of Silicon Valley and Wall Street",
+      "resume": "This is the first external round for Blue Origin that included lead backers Jeff Bezos and Coatue and included Nvidia, OpenAI, and major investment banks and venture firms.",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-07",
+      "source": "TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/07/bezos-blue-origin-raises-10b-from-a-whos-who-of-silicon-valley-and-wall-street/"
+    },
+    {
+      "titre": "Wing and DoorDash ramp up as drone delivery goes mainstream",
+      "resume": "Alphabet-owned Wing and DoorDash are expanding their drone delivery partnership once again — this time announcing plans to launch in 50 communities across 10 major U.S. metropolitan areas in 2027.",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-07",
+      "source": "TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/07/wing-and-doordash-ramp-up-as-drone-delivery-goes-mainstream/"
+    },
+    {
+      "titre": "QIZ Security raises $19 million Series A, promising better encryption in a time of cyber anxiety",
+      "resume": "QIZ Security is honing in on an omnipresent but often overlooked part of online security: encryption.",
+      "categorie": "Intelligence Artificielle",
+      "importance": "Moyen",
+      "date": "2026-12-07",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/"
+    },
+    {
+      "titre": "Cohere updates its open source transcription model, launches a nano version",
+      "resume": "Cohere's Transcription model has a mode to clean speech, which is suitable for dictation.",
+      "categorie": "Intelligence Artificielle",
+      "importance": "Moyen",
+      "date": "2026-12-07",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/"
+    },
+    {
+      "titre": "Tesla, SpaceX call off merger over disagreements on valuation",
+      "resume": "Tesla said it is also dissolving its special committee that was formed to handle the merger.",
+      "categorie": "Intelligence Artificielle",
+      "importance": "Moyen",
+      "date": "2026-12-07",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/"
+    },
+    {
+      "titre": "OpenAI moves to dismiss school shooting lawsuits after judge rejects bid to seal ChatGPT conversations",
+      "resume": "OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversations under seal.",
+      "categorie": "Intelligence Artificielle",
+      "importance": "Moyen",
+      "date": "2026-12-07",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/"
+    },
+    {
+      "titre": "TeamViewer urges customers to patch max severity RCE chain",
+      "resume": "Remote access software company TeamViewer warned customers on Monday to immediately patch a chain of vulnerabilities that can let attackers execute code remotely on unpatched systems. [...]",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-07",
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/"
+    },
+    {
+      "titre": "DoorDash hack allegedly exposed 274 million email addresses",
+      "resume": "Breach notification service Have I Been Pwned (HIBP) received 274 million unique email addresses allegedly obtained from the DoorDash hack disclosed last week. [...]",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-07",
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses/"
+    },
+    {
+      "titre": "Grand Theft Access: How GTA VI Became a Lure in a Cybercrime Ecosystem",
+      "resume": "Cybercriminals are exploiting interest in GTA VI to distribute infostealers, steal payment information, and deploy remote access malware. Flare examines the cybercrime ecosystem surrounding the game's launch and how comp…",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-07",
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/grand-theft-access-how-gta-vi-became-a-lure-in-a-cybercrime-ecosystem/"
+    },
+    {
+      "titre": "HashiCorp GitHub breach exposes keys used to publish software",
+      "resume": "Hackers compromised two HashiCorp bot accounts to run credential-stealing workflows across 12 repositories, including Vault and major Terraform providers, likely stealing release-signing credentials. [...]",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-07",
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/"
+    },
+    {
+      "titre": "TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution",
+      "resume": "TeamViewer on Monday released security updates for all supported platforms, including a fix for a critical vulnerability chain that could allow an attacker to execute code over a network. The vulnerability, tracked as CV…",
+      "categorie": "Cybersécurité",
+      "importance": "Critique",
+      "date": "2026-12-07",
+      "source": "The Hacker News",
+      "lien": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html"
+    },
+    {
+      "titre": "The Detection Gap AI-driven Attackers Are Exploiting—And How to Close It",
+      "resume": "Attackers using AI only have to change one thing to beat a single-stage detection. An AI SOC is only as effective as the detections that feed it. When those detections focus on isolated indicators, attackers can change t…",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-07",
+      "source": "The Hacker News",
+      "lien": "https://thehackernews.com/2026/12/the-detection-gap-ai-driven-attackers.html"
+    },
+    {
+      "titre": "⚡ Recap: Exchange 0-Day, iPhone Exploit Kits, AI-Powered Attacks, Fake MCP Servers and More",
+      "resume": "How much can go wrong while you're doing everything you're supposed to? Reading your work email, installing a tool with good reviews, visiting a familiar website, or paying for a newspaper subscription. All fairly boring…",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-07",
+      "source": "The Hacker News",
+      "lien": "https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html"
+    },
+    {
+      "titre": "AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets",
+      "resume": "An unknown threat actor has been observed leveraging a large language model (LLM)-assisted workflow to target three different entities, with each attack \"faster and more technically complex than the last.\" According to C…",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-07",
+      "source": "The Hacker News",
+      "lien": "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html"
+    },
     {
       "titre": "Apple could build an App Store for AI agents",
       "resume": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of t…",
