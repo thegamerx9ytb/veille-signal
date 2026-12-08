@@ -1,6 +1,159 @@
 {
-  "lastUpdate": "2026-12-08T17:46:21.715433+00:00",
+  "lastUpdate": "2026-12-08T22:11:24.824755+00:00",
   "items": [
+    {
+      "titre": "With battery, MagSafe and kickstand, Mophie’s Juice Pack Extreme is the do-it-all iPhone case",
+      "resume": "When Mophie's famous Juice Pack returned in 2024, it had barely changed - still a boring black bumper with a big battery bump to extend your iPhone's day. Now, it's finally evolving with the new Juice Pack Extreme, a ver…",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-08",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/gadgets/1052267/with-battery-magsafe-and-kickstand-mophies-juice-pack-extreme-is-the-do-it-all-iphone-case"
+    },
+    {
+      "titre": "Brand-new PS5 games can ship on disc in 2028",
+      "resume": "Sony announced in July that it would stop producing PlayStation discs for new games starting in January 2028, and it has informed publishers that they have to submit orders for discs for new games by December 1st, 2027, …",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-08",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/games/1052315/sony-playstation-disc-games-order-deadline"
+    },
+    {
+      "titre": "Apple’s robot HomeView may launch next year",
+      "resume": "Apple launched its HomeView smart display earlier this year, and it's looking to release a robotic version in 2027, Bloomberg reports. The rumored robot version will share \"design elements\" with the currently-available H…",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-08",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/tech/1052352/apple-robot-homeview"
+    },
+    {
+      "titre": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+      "resume": "Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security. In its announcement, Anthropic says it's updating its usage policy in light of recent adva…",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-08",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research"
+    },
+    {
+      "titre": "Making sense of Silicon Valley’s fears of broken web encryption",
+      "resume": "Terrible messaging and a vacuum of information sparked a flood of fears that online encryption was broken. The threat is far more nuanced, and still likely still a distance away.",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-08",
+      "source": "TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/08/making-sense-of-silicon-valleys-fears-of-broken-web-encryption/"
+    },
+    {
+      "titre": "Vevo is shutting down in 2027",
+      "resume": "Artists’ music videos will continue to be accessible through their official YouTube channels.",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-08",
+      "source": "TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/08/vevo-is-shutting-down-in-2027/"
+    },
+    {
+      "titre": "Quiver debuts a newsreader that uses AI to organize articles by topic",
+      "resume": "Quiver's new app brings news, podcasts, videos, and social media posts into a single timeline, using on-device AI to help you filter content by topic.",
+      "categorie": "Intelligence Artificielle",
+      "importance": "Moyen",
+      "date": "2026-12-08",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/"
+    },
+    {
+      "titre": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+      "resume": "Anthropic has introduced guardrails designed to stop Claude users from researching ways to try to break widely used encryption algorithms.",
+      "categorie": "Intelligence Artificielle",
+      "importance": "Moyen",
+      "date": "2026-12-08",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/"
+    },
+    {
+      "titre": "Interesting fact: Nvidia took Enron’s place on the S&P 500",
+      "resume": "For those who can't help comparing the Nvidia scandal to the Enron scandal of yesteryear, there's an interesting intersection between the two companies.",
+      "categorie": "Intelligence Artificielle",
+      "importance": "Moyen",
+      "date": "2026-12-08",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/"
+    },
+    {
+      "titre": "Concept raises $18M to teach AI agents how to be good coworkers",
+      "resume": "“When you imagine an employee joining a company or a business, they understand the company's mission, their goals, and their scope and role within the business,” Kong told TechCrunch. “And we think that's a huge missing …",
+      "categorie": "Intelligence Artificielle",
+      "importance": "Moyen",
+      "date": "2026-12-08",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/"
+    },
+    {
+      "titre": "Texas Workforce Commission down for days amid account hijack reports",
+      "resume": "The Texas Workforce Commission (TWC) has kept its unemployment benefits portal and other online systems offline for days, citing \"emergency maintenance.\" The outage followed reports from Texas residents that attackers hi…",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-08",
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/texas-workforce-commission-down-for-days-amid-account-hijack-reports/"
+    },
+    {
+      "titre": "Microsoft releases Windows 10 KB5134642 extended security update",
+      "resume": "Microsoft released the Windows 10 KB5134642 extended security update, which includes this month's December 2026 Patch Tuesday fixes and a few bug fixes and security changes. [...]",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-08",
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-windows-10-kb5134642-extended-security-update/"
+    },
+    {
+      "titre": "ExtendThemes supply chain attack creates rogue WordPress admins",
+      "resume": "A supply-chain attack poisoned the notification feeds of eight WordPress plugins from ExtendThemes to execute malicious JavaScript and create rogue administrator accounts. [...]",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-08",
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/extendthemes-supply-chain-attack-creates-rogue-wordpress-admins/"
+    },
+    {
+      "titre": "AGCO cyberattack disrupts manufacturing, delays customer orders",
+      "resume": "AGCO Corporation disclosed a cybersecurity incident affecting PTx, its precision agriculture technology business, disrupting manufacturing operations and delaying customer orders. [...]",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-08",
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/agco-cyberattack-disrupts-manufacturing-delays-customer-orders/"
+    },
+    {
+      "titre": "Cloud Infra Provider Latitude Shuts Down VMs, Urges Credential Rotation After Security Incident",
+      "resume": "Cloud infrastructure provider Latitude.sh has suspended customer access to its virtual machines and taken its management services offline while it investigates a security incident. The company has told every customer to …",
+      "categorie": "Cybersécurité",
+      "importance": "Moyen",
+      "date": "2026-12-08",
+      "source": "The Hacker News",
+      "lien": "https://thehackernews.com/2026/12/cloud-infra-provider-latitude-shuts.html"
+    },
+    {
+      "titre": "Fortra Revokes All Current Cobalt Strike License Keys After Reported AI-Driven Cyberattack",
+      "resume": "Fortra has taken the step of revoking all current Cobalt Strike license keys following what it described as an artificial intelligence (AI)-driven \"cybersecurity event.\" Although an investigation into the incident is ong…",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-08",
+      "source": "The Hacker News",
+      "lien": "https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html"
+    },
+    {
+      "titre": "531 Websites Try to Trick AI Coding Agents Into Handing Over Entire Git Repositories",
+      "resume": "Cybersecurity researchers have disclosed details of an indirect prompt injection (IDPI) campaign spanning 531 domains that transmits Git repository data from a developer machine to a third-party domain. The campaign \"tri…",
+      "categorie": "Cybersécurité",
+      "importance": "Moyen",
+      "date": "2026-12-08",
+      "source": "The Hacker News",
+      "lien": "https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html"
+    },
     {
       "titre": "Nothing’s Ear Note is a meeting recorder in a nice pair of headphones",
       "resume": "The AI gadget era might still be a ways off, but there is one type of product that's already a hit. It goes by many names: Plaud, Pocket, Notta, HiDock. Its job is to record your life, or at least your meetings, and help…",
