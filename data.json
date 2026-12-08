@@ -1,6 +1,159 @@
 {
-  "lastUpdate": "2026-12-08T05:30:51.989378+00:00",
+  "lastUpdate": "2026-12-08T17:46:21.715433+00:00",
   "items": [
+    {
+      "titre": "Nothing’s Ear Note is a meeting recorder in a nice pair of headphones",
+      "resume": "The AI gadget era might still be a ways off, but there is one type of product that's already a hit. It goes by many names: Plaud, Pocket, Notta, HiDock. Its job is to record your life, or at least your meetings, and help…",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-08",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/tech/1051816/nothing-ear-note-recorder-headphones"
+    },
+    {
+      "titre": "The Apple Watch Series 12 has returned to its lowest price to date",
+      "resume": "From the latest AirPods Pro to the new Amazon Echo Time, many of our favorite Black Friday deals have returned just in time for the holidays. One of our favorites extends to the Apple Watch Series 12, which has fallen to…",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-08",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/gadgets/1051670/apple-watch-series-12-magic-mouse-usb-c-deal-sale"
+    },
+    {
+      "titre": "Google’s Nano Banana 3 AI image generator can match your custom style",
+      "resume": "Google is announcing its new Nano Banana 3 image model today alongside an updated image generation experience in the Gemini app. As part of the changes, you can now build a \"custom style\" to use with images and make simp…",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-08",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator"
+    },
+    {
+      "titre": "Kai Cenat signs Amazon deal that spans Twitch and Prime Video",
+      "resume": "Top streamer Kai Cenat has struck a multi-year agreement with Amazon, spanning Twitch, Prime Video, Amazon MGM Studios, and the company's podcasting platform, Wondery. The deal is worth up to $125 million, according to V…",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-08",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/entertainment/1052061/amazon-kai-cenat-twitch-prime-video-deal"
+    },
+    {
+      "titre": "A crypto wunderkind raised $35M from a16z, Thrive to solve AI’s fundamental cybersecurity problem",
+      "resume": "Formal, founded by Mokhtar Bacha, has wowed investors by clamping down on what AI agents are allowed to do at the network layer, and rapidly signing big-name customers.",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-08",
+      "source": "TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/08/a-crypto-wunderkind-raised-35m-from-a16z-thrive-to-solve-ais-fundamental-cybersecurity-problem/"
+    },
+    {
+      "titre": "Nori launches an AI agent to help families manage their everyday lives",
+      "resume": "SuperNori can plan meals, order groceries, make phone calls, organize family documents, and more.",
+      "categorie": "Intelligence Artificielle",
+      "importance": "Moyen",
+      "date": "2026-12-08",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/"
+    },
+    {
+      "titre": "Nothing’s $199 notetaking earbuds is the company’s first bet at AI productivity",
+      "resume": "Nothing said that it chose earbuds as a form factor meeting notetaking as people are already used to carrying them",
+      "categorie": "Intelligence Artificielle",
+      "importance": "Moyen",
+      "date": "2026-12-08",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-is-the-companys-first-bet-at-ai-productivity/"
+    },
+    {
+      "titre": "Google’s Nano Banana 3 adds layers to take on pro image editing",
+      "resume": "The company says the model is better than its predecessors at differentiating objects, can break a picture into layers, and handle edits over many turns.",
+      "categorie": "Intelligence Artificielle",
+      "importance": "Moyen",
+      "date": "2026-12-08",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/"
+    },
+    {
+      "titre": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
+      "resume": "The men are charged with violating the Export Control Reform Act, conspiring to smuggle goods, and conspiring to defraud the United States.",
+      "categorie": "Intelligence Artificielle",
+      "importance": "Moyen",
+      "date": "2026-12-08",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/"
+    },
+    {
+      "titre": "Australia Post discloses data breach affecting 5 million customers",
+      "resume": "Australia Post has disclosed a data breach after attackers stole the data of 5 million customers and 335,000 current and former employees. [...]",
+      "categorie": "Cybersécurité",
+      "importance": "Critique",
+      "date": "2026-12-08",
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers/"
+    },
+    {
+      "titre": "CISA orders feds to mitigate exploited Exchange flaw by Thursday",
+      "resume": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies on Monday to mitigate an actively exploited Exchange Server flaw. [...]",
+      "categorie": "Cybersécurité",
+      "importance": "Critique",
+      "date": "2026-12-08",
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday/"
+    },
+    {
+      "titre": "When There Is No Patch: Five Layers an MSP Needs Against Zero-Day Attacks",
+      "resume": "Zero-day attacks leave managed service providers scrambling to protect client environments when no vendor patch is available. Acronis examines five layers of defense MSPs can implement to detect exploitation, contain att…",
+      "categorie": "Cybersécurité",
+      "importance": "Critique",
+      "date": "2026-12-08",
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/when-there-is-no-patch-five-layers-an-msp-needs-against-zero-day-attacks/"
+    },
+    {
+      "titre": "Nestlé investigates cyberattack claimed by two hacking groups",
+      "resume": "Swiss food and beverage giant Nestlé is investigating a cybersecurity incident after two hacking groups claimed they breached the company's systems and stole corporate data. [...]",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-08",
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups/"
+    },
+    {
+      "titre": "HashiCorp Urges Users to Pause Automated Terraform and Vault Upgrades After CI Attack",
+      "resume": "HashiCorp has restricted new software releases and advised users to temporarily avoid automated upgrades of Terraform, Vault, and its other products. The move follows an attack late last week in which the infrastructure …",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-08",
+      "source": "The Hacker News",
+      "lien": "https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html"
+    },
+    {
+      "titre": "Google Releases Android 18 Beta 1 With NFC Relay Attack Protections and Rust PNG Codec",
+      "resume": "Google has previewed the next major iteration of Android, outlining changes for contactless payments and a Rust-based PNG codec in its Skia 2D graphics library. One of the most significant upgrades coming to Android 18 i…",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-08",
+      "source": "The Hacker News",
+      "lien": "https://thehackernews.com/2026/12/google-releases-android-18-beta-1-with.html"
+    },
+    {
+      "titre": "Linux Issues 2,300+ CVE Notices in 2 Weeks, Including 9-Year-Old TCP Port Hijacking Flaw",
+      "resume": "A nine-year-old flaw in the Linux kernel allows an unprivileged local user to take over a TCP port that another user's service is listening on, so new connections intended for that service reach the attacker instead. The…",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-08",
+      "source": "The Hacker News",
+      "lien": "https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html"
+    },
+    {
+      "titre": "5 AI Attacks of 2026: What to Test on Your Website Now",
+      "resume": "TL;DR AI agents did real operational work in 2026. They scanned applications, exploited weaknesses, and helped steal data. Human involvement varied across campaigns. Several campaigns repurposed open-source pentesting to…",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-08",
+      "source": "The Hacker News",
+      "lien": "https://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html"
+    },
     {
       "titre": "Lego is beginning to ship 3D-printed parts, like this working clock gearbox",
       "resume": "The Lego Smart Brick might not be the true technological marvel that The Lego Group's rolling out this year. The company's beginning to produce new Lego bricks that contain tiny working mechanisms - by 3D-printing them o…",
