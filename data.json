@@ -1,6 +1,24 @@
 {
-  "lastUpdate": "2026-12-08T00:17:49.587706+00:00",
+  "lastUpdate": "2026-12-08T05:30:51.989378+00:00",
   "items": [
+    {
+      "titre": "Lego is beginning to ship 3D-printed parts, like this working clock gearbox",
+      "resume": "The Lego Smart Brick might not be the true technological marvel that The Lego Group's rolling out this year. The company's beginning to produce new Lego bricks that contain tiny working mechanisms - by 3D-printing them o…",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-08",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/gadgets/1051747/lego-is-beginning-to-ship-3d-printed-parts-like-this-working-clock-gearbox"
+    },
+    {
+      "titre": "AARP takes systems offline over AI-related security concerns",
+      "resume": "AARP has taken some of its online systems offline to strengthen security safeguards amid what it describes as rapid changes in artificial intelligence, disrupting access to member accounts and services. [...]",
+      "categorie": "Cybersécurité",
+      "importance": "Moyen",
+      "date": "2026-12-08",
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/aarp-takes-systems-offline-over-ai-related-security-concerns/"
+    },
     {
       "titre": "The Verge’s favorite holiday gifts that cost $50 or less",
       "resume": "You've got $50 to spend on a friend or loved one this shopping season, and you're not sure what to spend it on. First off, that's actually really generous of you. While this price tier can sometimes be challenging to sho…",
