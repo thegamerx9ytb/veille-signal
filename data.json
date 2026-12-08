@@ -1,6 +1,114 @@
 {
-  "lastUpdate": "2026-12-07T18:39:19.949684+00:00",
+  "lastUpdate": "2026-12-08T00:17:49.587706+00:00",
   "items": [
+    {
+      "titre": "The Verge’s favorite holiday gifts that cost $50 or less",
+      "resume": "You've got $50 to spend on a friend or loved one this shopping season, and you're not sure what to spend it on. First off, that's actually really generous of you. While this price tier can sometimes be challenging to sho…",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-07",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/gadgets/1023471/best-gifts-under-50-2026"
+    },
+    {
+      "titre": "The Verge’s 2026 fitness and wellness gift guide",
+      "resume": "We could all use a hand when it comes to being more mindful about our health and fitness. The holidays provide plenty of reasons to focus on wellness in body and mind, and a good gift can be just the thing to spur a new …",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-07",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/gadgets/1021241/best-fitness-wellness-gifts-2026"
+    },
+    {
+      "titre": "Here are the first photos from NASA’s new Roman Space Telescope",
+      "resume": "NASA released the first seven images from the Nancy Grace Roman Space Telescope that launched in August to study exoplanets, dark matter, and dark energy. They include a 10-gigapixel image of the center of the Milky Way,…",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-07",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/science/1051726/nasa-roman-space-telescope-photos"
+    },
+    {
+      "titre": "Confirmed: Acer and Best Buy’s $1,300 gaming handheld price was too good to be true",
+      "resume": "Were you excited by the possibility of getting today's best handheld gaming processor for $1,300 from Acer, instead of the $1,800 you'd pay for an Intel G3 Extreme-equipped MSI? I'm afraid that's not in the cards - turns…",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-07",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/games/1051715/acer-best-buy-atlas-8-handheld-price-hike"
+    },
+    {
+      "titre": "Allstate CEO says widespread tech outage was ‘necessary’ and done ‘intentionally’",
+      "resume": "In an internal video obtained by TechCrunch, Allstate’s leadership discussed security threats but stopped short of confirming a cyberattack.",
+      "categorie": "Technologie",
+      "importance": "Élevé",
+      "date": "2026-12-07",
+      "source": "TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/"
+    },
+    {
+      "titre": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
+      "resume": "OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversations under seal.",
+      "categorie": "Intelligence Artificielle",
+      "importance": "Moyen",
+      "date": "2026-12-07",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/"
+    },
+    {
+      "titre": "Suno wants to redefine what counts as AI-generated music with new label",
+      "resume": "The new label doesn't indicate that there was no or minimal use of AI in the creation process.",
+      "categorie": "Intelligence Artificielle",
+      "importance": "Moyen",
+      "date": "2026-12-07",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/"
+    },
+    {
+      "titre": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+      "resume": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.",
+      "categorie": "Intelligence Artificielle",
+      "importance": "Moyen",
+      "date": "2026-12-07",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/"
+    },
+    {
+      "titre": "Instinct and DoorDash team up for agent-led deliveries",
+      "resume": "Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery.",
+      "categorie": "Intelligence Artificielle",
+      "importance": "Moyen",
+      "date": "2026-12-07",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/"
+    },
+    {
+      "titre": "LG Energy Solution cyberattack disrupts global production",
+      "resume": "LG Energy Solution Co. suspended production at all its global facilities as a precaution after detecting a cyberattack over the weekend. [...]",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-07",
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production/"
+    },
+    {
+      "titre": "Hackers exploit NVIDIA driver flaws in NHN Cloud hypervisor breach",
+      "resume": "Cloud computing company NHN Cloud has confirmed that hackers compromised its infrastructure by exploiting vulnerabilities in NVIDIA GPU drivers. [...]",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-07",
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/"
+    },
+    {
+      "titre": "Hackers flood GitHub with fake Windows apps to spread infostealers",
+      "resume": "Threat actors are flooding GitHub with hundreds of fake repositories impersonating popular Windows applications to distribute information-stealing malware in ClickFix attacks. [...]",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-07",
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/"
+    },
     {
       "titre": "Xbox now lets you sign in with a Google or Apple account",
       "resume": "Xbox is making it easier to create a profile without having to register and use a Microsoft account. Starting this week, a new option to use an existing Apple or Google account is being enabled, letting you create and si…",
