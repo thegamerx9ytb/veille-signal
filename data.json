@@ -1,6 +1,159 @@
 {
-  "lastUpdate": "2026-12-09T02:14:40.237328+00:00",
+  "lastUpdate": "2026-12-09T20:05:51.810952+00:00",
   "items": [
+    {
+      "titre": "SteelSeries’ lightweight gaming headset is on sale for under $70 for the first time",
+      "resume": "If heavy gaming headsets are giving you neck pain, the lightweight SteelSeries Arctis Nova 3 Wireless is on sale at Best Buy for an all-time low of $69.99 ($40 off) until 1AM ET tomorrow, December 10th. It’s an impressiv…",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-09",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/gadgets/1052959/steelseries-arctis-nova-3-headset-macbook-neo-deal-sale"
+    },
+    {
+      "titre": "Anker’s 140W charger can power four gadgets at once, and it’s down to $60",
+      "resume": "If you’re traveling for the holidays and want to pack light, Anker’s 140W four-port charger can save you from having to lug around multiple power adapters. And right now, you can pick it up at Amazon and directly from An…",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-09",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/gadgets/1053041/anker-charger-140w-4-port-pd-3-1-with-usb-c-cable-deal-sale"
+    },
+    {
+      "titre": "YouTube now shows different thumbnails to different people",
+      "resume": "The YouTube thumbnail you see might now be different than what the platform shows to somebody else thanks to dynamic thumbnails, which are rolling out now. Creators can upload up to three thumbnails for one video and \"Yo…",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-09",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/streaming/1053263/youtube-dynamic-different-thumbnails"
+    },
+    {
+      "titre": "Here are the shipping deadlines to send your holiday gifts on time",
+      "resume": "Let’s face it, the same thing happens year after year. Things get busy with work, school, and life in general until you’re suddenly up against the clock, racing your gifts to your local post office, FedEx store, or UPS l…",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-09",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/gadgets/1053233/holiday-christmas-shipping-deadlines-2026-usps-ups-fedex"
+    },
+    {
+      "titre": "AI search startup Exa raises $500M at $7B valuation, a 3x bump in 7 months",
+      "resume": "After raising $750 million in seven months, Exa, the search engine for AI agents, now says it's new mission is \"to organize all of the world’s information\" much like Google's mission in its early days.",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-09",
+      "source": "TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/"
+    },
+    {
+      "titre": "ChatGPT is once again Apple’s most downloaded free iPhone app in the US",
+      "resume": "ChatGPT was followed by Google Gemini, TikTok, WhatsApp, Google, Threads, YouTube, Instagram, Gmail, and CapCut.",
+      "categorie": "Intelligence Artificielle",
+      "importance": "Moyen",
+      "date": "2026-12-09",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/"
+    },
+    {
+      "titre": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
+      "resume": "The expansion will put Muse in front of more people in a format that already feels familiar to them — a messaging app — rather than requiring them to download a separate application just to run the AI assistant.",
+      "categorie": "Intelligence Artificielle",
+      "importance": "Moyen",
+      "date": "2026-12-09",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/"
+    },
+    {
+      "titre": "Claude’s new explore page will let you find artifacts created by your colleagues",
+      "resume": "Anthropic is also releasing a curated page of public artifacts.",
+      "categorie": "Intelligence Artificielle",
+      "importance": "Moyen",
+      "date": "2026-12-09",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/"
+    },
+    {
+      "titre": "AI’s Jevons paradox may be losing steam",
+      "resume": "New research from Citadel Securities and corporate spending platform Ramp suggests AI's Jevons paradox, which has justified the AI infrastructure spending boom, is starting to show cracks.",
+      "categorie": "Intelligence Artificielle",
+      "importance": "Moyen",
+      "date": "2026-12-09",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/"
+    },
+    {
+      "titre": "Emperador ransomware uses new SystemKiller tool to disable security",
+      "resume": "A relatively new ransomware group called Emperador is using a Microsoft-signed, custom tool called SystemKiller that can disable security products from 30 vendors before encrypting files. [...]",
+      "categorie": "Cybersécurité",
+      "importance": "Critique",
+      "date": "2026-12-09",
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security/"
+    },
+    {
+      "titre": "Microsoft resolves SQL Server issues caused by Windows updates",
+      "resume": "Microsoft has fixed a known issue that triggers SQL Server performance and stability problems after installing Windows updates released since the October 2026 Patch Tuesday. [...]",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-09",
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/microsoft/microsoft-resolves-sql-server-issues-caused-by-windows-updates/"
+    },
+    {
+      "titre": "What Social Engineering Attacks in 2026 Taught Us About Identity Security",
+      "resume": "Social engineering attacks in 2026 exposed weaknesses in employee identity verification, from IT support impersonation to fraudulent recruitment. Specops Software examines lessons from these attacks and how organizations…",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-09",
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/what-social-engineering-attacks-in-2026-taught-us-about-identity-security/"
+    },
+    {
+      "titre": "Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE",
+      "resume": "A new vulnerability dubbed IIS2Bleed (CVE-2026-145705) in Microsoft Windows allows unauthenticated remote attackers to read server memory and steal sensitive data, potentially leading to remote code execution (RCE) under…",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-09",
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/"
+    },
+    {
+      "titre": "Researchers Chain Four gVisor Flaws to Escape Container Sandbox and Gain Host Root",
+      "resume": "Four vulnerabilities in gVisor, the open-source sandbox created by Google to run untrusted code, let a malicious container image break out and run code as root on the host machine, researchers at the vulnerability discov…",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-09",
+      "source": "The Hacker News",
+      "lien": "https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html"
+    },
+    {
+      "titre": "New TURNTAG Malware Alters Alarm and Safety Settings on Internet-Exposed Rockwell PLCs",
+      "resume": "Cybersecurity researchers have disclosed details of the tenth Industrial Control Systems (ICS)-focused malware that has been used to target internet-exposed Rockwell Automation programmable logic controllers (PLCs) at wa…",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-09",
+      "source": "The Hacker News",
+      "lien": "https://thehackernews.com/2026/12/new-turntag-malware-alters-alarm-and.html"
+    },
+    {
+      "titre": "26-Year-Old glibc Flaw Could Let Local Attackers Escalate Privileges on Ubuntu and Debian",
+      "resume": "A flaw in the GNU C Library (glibc) that has existed since November 2000 could allow a local attacker to gain elevated privileges through setuid programs, the library's maintainers disclosed yesterday. glibc ships with m…",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-09",
+      "source": "The Hacker News",
+      "lien": "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html"
+    },
+    {
+      "titre": "Russia-Linked Caspian Raven Hackers Target 36 Entities in Cyber Espionage Campaign",
+      "resume": "Cybersecurity researchers have disclosed details of a cyber espionage campaign targeting energy, defense, government, and aviation organizations across Central Asia and the Caucasus. The activity, tracked by Check Point …",
+      "categorie": "Cybersécurité",
+      "importance": "Moyen",
+      "date": "2026-12-09",
+      "source": "The Hacker News",
+      "lien": "https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html"
+    },
     {
       "titre": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
       "resume": "Microsoft today released updates to plug more than 1,300 security holes in Windows and related software, the second-largest Patch Tuesday ever for Redmond. The software giant also warned that attackers are exploiting a c…",
