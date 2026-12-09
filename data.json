@@ -1,6 +1,69 @@
 {
-  "lastUpdate": "2026-12-08T22:11:24.824755+00:00",
+  "lastUpdate": "2026-12-09T02:14:40.237328+00:00",
   "items": [
+    {
+      "titre": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
+      "resume": "Microsoft today released updates to plug more than 1,300 security holes in Windows and related software, the second-largest Patch Tuesday ever for Redmond. The software giant also warned that attackers are exploiting a c…",
+      "categorie": "Cybersécurité",
+      "importance": "Critique",
+      "date": "2026-12-09",
+      "source": "Krebs on Security",
+      "lien": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/"
+    },
+    {
+      "titre": "Skydance&#8217;s co-CEO thinks it could be as big as YouTube",
+      "resume": "Skydance co-CEO Ynon Kreiz says he believes the newly merged company will be able to keep up with YouTube's viewership. During the UBS Global Media and Communications Conference on Tuesday, Kreiz said, \"We believe we can…",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-08",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/streaming/1052429/skydance-viewership-compete-with-youtube"
+    },
+    {
+      "titre": "Robotics startup Mecka raises $126M at $1.4B valuation just 2 months after last round",
+      "resume": "Mecka, which sells data to AI labs that helps them better design models that run robots, is on a fundraising tear.",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-08",
+      "source": "TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/"
+    },
+    {
+      "titre": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
+      "resume": "Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand. It is calling for immediate regulation of AI labs building …",
+      "categorie": "Intelligence Artificielle",
+      "importance": "Moyen",
+      "date": "2026-12-08",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/"
+    },
+    {
+      "titre": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
+      "resume": "A whole list of reasons killed the merger. Even so, these companies will continue to get closer.",
+      "categorie": "Intelligence Artificielle",
+      "importance": "Moyen",
+      "date": "2026-12-08",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/"
+    },
+    {
+      "titre": "AI-assisted hackers stole auth secrets in Apereo CAS attacks",
+      "resume": "A threat actor using an LLM-assisted attack framework compromised three organizations running Apereo Central Authentication Service (CAS), an open-source single sign-on (SSO) solution. [...]",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-08",
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks/"
+    },
+    {
+      "titre": "Anthropic blocks AI-assisted cryptanalysis amid fears of ECC weakness",
+      "resume": "Anthropic has introduced new safeguards and updated its usage policy to prevent its Claude AI models from developing new methods to break widely used cryptography, amid growing concerns over a reported weakness in ellipt…",
+      "categorie": "Cybersécurité",
+      "importance": "Moyen",
+      "date": "2026-12-08",
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/"
+    },
     {
       "titre": "With battery, MagSafe and kickstand, Mophie’s Juice Pack Extreme is the do-it-all iPhone case",
       "resume": "When Mophie's famous Juice Pack returned in 2024, it had barely changed - still a boring black bumper with a big battery bump to extend your iPhone's day. Now, it's finally evolving with the new Juice Pack Extreme, a ver…",
