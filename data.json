@@ -1,6 +1,105 @@
 {
-  "lastUpdate": "2026-12-09T20:05:51.810952+00:00",
+  "lastUpdate": "2026-12-10T01:15:48.355566+00:00",
   "items": [
+    {
+      "titre": "House House confirms it pulled Untitled Goose Game from Xbox",
+      "resume": "Untitled Goose Game developer House House has delisted the game from the Xbox Store in line with the Palestinian-led BDS (Boycott, Divestment, Sanctions) movement, it confirms to The Verge. The BDS movement designated Mi…",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-10",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/games/1053497/untitled-goose-game-house-house-xbox-store-pulled-boycott"
+    },
+    {
+      "titre": "Nvidia just issued a slew of new warnings about problems with its business",
+      "resume": "Nvidia's official 10-Q was overflowing with warnings and admissions of its business issues, ranging from export compliance to China sales to neocloud troubles.",
+      "categorie": "Intelligence Artificielle",
+      "importance": "Moyen",
+      "date": "2026-12-10",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/"
+    },
+    {
+      "titre": "Just how shady is Trump’s Nvidia stock?",
+      "resume": "In late November, the stock market rallied immediately after Jensen Huang was reappointed as CEO of Nvidia - and so, likely, did President Donald Trump's portfolio. Trump reportedly faced up to $104 million in losses fro…",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-09",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/report/1053267/trump-grift-huang-market-manipulation-nvidia"
+    },
+    {
+      "titre": "Dune: Part Three ends the trilogy in breathtaking form",
+      "resume": "With each of his previous Dune films, Denis Villeneuve managed to realize Frank Herbert's fantastical world of spice-fueled palace intrigue with a beauty and narrative clarity that felt almost supernatural. Dune: Part On…",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-09",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/entertainment/1052942/dune-part-three-review"
+    },
+    {
+      "titre": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
+      "resume": "OpenAI detailed new safeguards in ChatGPT to intervene in conversations that \"show persistent and concerning interest in violence,\" including automated in-chat warnings, ending conversations, and pausing users' account a…",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-09",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations"
+    },
+    {
+      "titre": "Nvidia has reduced CEO Jensen Huang’s salary to $1",
+      "resume": "In an 8-K notice filed after the closing bell on Wednesday, the company announced that CEO Jensen Huang's salary would be reduced to $1 through the end of the fiscal year.",
+      "categorie": "Intelligence Artificielle",
+      "importance": "Moyen",
+      "date": "2026-12-09",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/"
+    },
+    {
+      "titre": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
+      "resume": "Valkai, a startup run by 29-year-old Vignesh Rajendran, announced a Series B round of funding on Wednesday that values the nearly two-year-old company at $1.5 billion.",
+      "categorie": "Intelligence Artificielle",
+      "importance": "Moyen",
+      "date": "2026-12-09",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/"
+    },
+    {
+      "titre": "Former product chief at X launches trust infrastructure startup called Foil",
+      "resume": "A new startup seeks to help companies tell the difference between good bots and bad bots, as agents increasingly become integrated into the flow of digital life.",
+      "categorie": "Intelligence Artificielle",
+      "importance": "Moyen",
+      "date": "2026-12-09",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/"
+    },
+    {
+      "titre": "ClickFix attacks install OpenCode AI agent to steal victim’s data",
+      "resume": "A ClickFix campaign targeting cryptocurrency users abuses the legitimate OpenCode app to deliver malicious instructions to AI agents through scripts installed on compromised Windows systems. [...]",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-09",
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/clickfix-attacks-install-opencode-ai-agent-to-steal-victims-data/"
+    },
+    {
+      "titre": "Bare metal host Latitude.sh breach led to customer server hacks",
+      "resume": "Cloud infrastructure provider Latitude.sh was hit by a cyberattack that caused service disruption to the management platform and virtual machines. [...]",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-09",
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks/"
+    },
+    {
+      "titre": "HashiCorp confirms Terraform cloud breach, suspends services",
+      "resume": "IBM subsidiary HashiCorp has suspended its HCP Terraform cloud services after discovering that attackers gained unauthorized access to the environment, as the company continues to investigate a security breach disclosed …",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-09",
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/"
+    },
     {
       "titre": "SteelSeries’ lightweight gaming headset is on sale for under $70 for the first time",
       "resume": "If heavy gaming headsets are giving you neck pain, the lightweight SteelSeries Arctis Nova 3 Wireless is on sale at Best Buy for an all-time low of $69.99 ($40 off) until 1AM ET tomorrow, December 10th. It’s an impressiv…",
