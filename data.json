@@ -1,6 +1,168 @@
 {
-  "lastUpdate": "2026-12-10T06:31:33.588990+00:00",
+  "lastUpdate": "2026-12-10T22:03:36.124340+00:00",
   "items": [
+    {
+      "titre": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
+      "resume": "Nvidia CEO Jensen Huang says the company will adopt a new compliance policy in response to concerns about chip smuggling. In remarks prepared for a closed-door hearing before the US House Intelligence Committee, Huang sa…",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-10",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing"
+    },
+    {
+      "titre": "The PlayStation 5 is back in stock, likely for a very limited time",
+      "resume": "Sony’s PlayStation 5 has been very difficult to find in stock this season. You can blame RAMageddon, which was a factor in the consoles’ March price increases, or the continued hype surrounding Grand Theft Auto VI, a gam…",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-10",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/gadgets/1053926/sony-playstation-5-digital-edition-pro-restock-holiday-2026"
+    },
+    {
+      "titre": "The HomeView&#8217;s first big update lets you chat with AI assistants like ChatGPT and Claude",
+      "resume": "Apple now lets HomeView users talk with third-party AI chatbots like ChatGPT, Gemini, and Claude thanks to HomeView Software Version 27.3, which launched today as the first major software update for the recently-released…",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-10",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants"
+    },
+    {
+      "titre": "The Odyssey 4K Blu-ray is supposed to look that way",
+      "resume": "Christopher Nolan isn't a stranger to criticism when it comes to the choices made for the disc releases of his films. Even some theatrical decisions have sent the internet into rage: Tenet's dialogue was criticized for b…",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-10",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/tech/1053988/odyssey-4k-blu-ray-look-is-deliberate-choice"
+    },
+    {
+      "titre": "AI fintech Rogo hits $3.75B valuation 8 months after its last mega raise",
+      "resume": "Rogo, which offers AI powered financial analysis tools for investment banks and other money managers, has raised a $400 million Series E at a $3.75 billion valuation, co-led by Bessemer Venture Partners and General Catal…",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-10",
+      "source": "TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise/"
+    },
+    {
+      "titre": "Rocket Money promised subscription savings. Now it’s paying $27.5M to settle FTC claims",
+      "resume": "The app that helps consumers cancel unwanted subscriptions allegedly required users to navigate as many as 15 screens to cancel its own.",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-10",
+      "source": "TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/10/rocket-money-promised-subscription-savings-now-its-paying-27-5m-to-settle-ftc-claims/"
+    },
+    {
+      "titre": "Instinct brings its AI agent to Google Messages with RCS support",
+      "resume": "The AI assistant is expanding its reach through a Google partnership that lets users interact with it via RCS, with no new app to download.",
+      "categorie": "Intelligence Artificielle",
+      "importance": "Moyen",
+      "date": "2026-12-10",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/"
+    },
+    {
+      "titre": "Gemini in Chrome can now automatically apply saved AI skills",
+      "resume": "You can now have Chrome automatically apply skills, chat with Gemini to create a skill, and add reference files alongside your instructions.",
+      "categorie": "Intelligence Artificielle",
+      "importance": "Moyen",
+      "date": "2026-12-10",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/"
+    },
+    {
+      "titre": "Google engineer resigns over ‘reckless pace of AI development’",
+      "resume": "After 14 years at Google, engineer Jeff Klinger has publicly resigned over the firm's break with its stance on building AI weapons and its \"reckless pace of AI development.\"",
+      "categorie": "Intelligence Artificielle",
+      "importance": "Moyen",
+      "date": "2026-12-10",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/"
+    },
+    {
+      "titre": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
+      "resume": "The embattled Nvidia CEO testified in Congress for the third time this month.",
+      "categorie": "Intelligence Artificielle",
+      "importance": "Moyen",
+      "date": "2026-12-10",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/"
+    },
+    {
+      "titre": "Threat hunting with Wazuh: Finding threats that evade detection",
+      "resume": "Attackers increasingly use stolen credentials, legitimate system tools, and cloud services to evade automated security detection. Wazuh explains how proactive threat hunting can uncover compromised AWS access keys, eBPF-…",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-10",
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/threat-hunting-with-wazuh-finding-threats-that-evade-detection/"
+    },
+    {
+      "titre": "ShinyHunters FBI breach exposed sensitive data of at least 100,000 people",
+      "resume": "The FBI informed Congress that the personal information of at least 100,000 people was compromised in a September cyberattack by the ShinyHunters extortion gang, warning that the total number of affected individuals will…",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-10",
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/shinyhunters-fbi-breach-exposed-sensitive-data-of-at-least-100-000-people/"
+    },
+    {
+      "titre": "Microsoft releases emergency patch for new IIS zero-day exploited in attacks",
+      "resume": "Microsoft has released emergency out-of-band security updates to patch a new critical Internet Information Services (IIS) vulnerability that attackers exploited in zero-day attacks. [...]",
+      "categorie": "Cybersécurité",
+      "importance": "Critique",
+      "date": "2026-12-10",
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/"
+    },
+    {
+      "titre": "New TurnTag ICS malware changed settings in attacks on water utilities",
+      "resume": "A new industrial control systems (ICS) malware called TurnTag has been used in attacks targeting the U.S. water sector, where it manipulates values in Rockwell Automation CompactLogix and ControlLogix controllers. [...]",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-10",
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/new-turntag-ics-malware-changed-settings-in-attacks-on-water-utilities/"
+    },
+    {
+      "titre": "Python Library With 238 Million Monthly Downloads Has Unpatched Code Execution Flaws",
+      "resume": "Unpatched flaws in orjson, a widely used JSON library for Python, can let attackers run their own code and change what applications read from the JSON they parse, the security firm Trail of Bits and OpenAI said today. Th…",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-10",
+      "source": "The Hacker News",
+      "lien": "https://thehackernews.com/2026/12/python-library-with-238-million-monthly.html"
+    },
+    {
+      "titre": "ThreatsDay: NVIDIA Zero-Click RCE, Linux Backdoor Returns, Antivirus-Killing Driver + 18 More Stories",
+      "resume": "How much of a cyber attack can happen without anything looking out of place? Quite a bit, judging by this week's stories. Even a genuine website, a routine software update, or a tool meant to stop malware can end up help…",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-10",
+      "source": "The Hacker News",
+      "lien": "https://thehackernews.com/2026/12/threatsday-nvidia-zero-click-rce-linux.html"
+    },
+    {
+      "titre": "Palo Alto Networks Warns of Exploited PAN-OS SAML Flaw That Can Disrupt Firewalls",
+      "resume": "Palo Alto Networks has disclosed details of a critical security flaw in PAN-OS software that has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-0342 (CVSS score: 8.3), has been describ…",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-10",
+      "source": "The Hacker News",
+      "lien": "https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html"
+    },
+    {
+      "titre": "Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation",
+      "resume": "A critical vulnerability impacting Fortinet FortiManager and FortiAnalyzer has come under active exploitation in the wild, the company has disclosed. Tracked as CVE-2026-147577 (CVSS score: 9.6), the flaw refers to a cas…",
+      "categorie": "Cybersécurité",
+      "importance": "Critique",
+      "date": "2026-12-10",
+      "source": "The Hacker News",
+      "lien": "https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html"
+    },
     {
       "titre": "Baseus’ solar-powered dash cam watches your parked car for two weeks, inside and out",
       "resume": "Last year, Baseus introduced a dash cam designed to record incidents outside your vehicle while it was left parked and unattended for an extended period of time. The new Baseus Security V2 Pro Dash Cam 4K the company ann…",
