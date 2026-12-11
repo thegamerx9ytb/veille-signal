@@ -1,6 +1,96 @@
 {
-  "lastUpdate": "2026-12-10T22:03:36.124340+00:00",
+  "lastUpdate": "2026-12-11T04:06:23.877561+00:00",
   "items": [
+    {
+      "titre": "The Game Awards 2026: All the biggest news and trailers",
+      "resume": "The beginning of December is a time for holiday shopping, prepping for some well-earned time off, and a multihour show full of video game reveals. That&#8217;s right, it&#8217;s The Game Awards. Geoff Keighley&#8217;s an…",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-11",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/entertainment/1053900/the-game-awards-2026-news-trailers-announcements"
+    },
+    {
+      "titre": "The next BioShock is a new shooter called Memento Mori",
+      "resume": "BioShock is back in a big way. At The Game Awards, 2K announced details about two upcoming BioShock titles: a new game called BioShock Memento Mori and a remake of the original that kicked off the franchise. Memento Mori…",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-11",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/games/1054313/bioshock-memento-mori-remake"
+    },
+    {
+      "titre": "Fallout season 3 streams in the summer",
+      "resume": "It's looking like a post-apocalyptic summer in 2027. Amazon revealed that season 3 of its live-action Fallout series will debut next summer, and we also got a very brief teaser trailer hinting at what's in store. It's le…",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-11",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/entertainment/1054431/fallout-season-3-trailer-amazon-prime-video"
+    },
+    {
+      "titre": "Big Walk developer says ‘Free Palestine’ and calls for Xbox boycott at The Game Awards",
+      "resume": "Big Walk games studio House House just won the Games for Impact award at The Game Awards, and developer Jake Strasser had a message for the crowd that received 25 seconds of applause: \"Free Palestine.\" After giving the a…",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-11",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/news/1054482/big-walk-developer-says-free-palestine-and-calls-for-xbox-boycott-at-the-game-awards"
+    },
+    {
+      "titre": "Nvidia’s stock gives back its Huang bump entirely",
+      "resume": "Jensen Huang received a hero's welcome on Nov. 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it.",
+      "categorie": "Intelligence Artificielle",
+      "importance": "Moyen",
+      "date": "2026-12-11",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/"
+    },
+    {
+      "titre": "Runlayer nabs $90M from Iconiq, Satya Nadella, and Mustafa Suleyman",
+      "resume": "This was a preemptive round that came together in under a week, according to Runlayer. It's the startup's third round in a year, bringing its total funding to $132 million.",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-10",
+      "source": "TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/10/runlayer-nabs-90m-from-iconiq-satya-nadella-and-mustafa-suleyman/"
+    },
+    {
+      "titre": "StrictlyVC’s going to the Googleplex: Join Astro Teller and Gideon Yu February 4",
+      "resume": "On February 4, our StrictlyVC event series returns with Astro Teller and Gideon Yu at the Googleplex.",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-10",
+      "source": "TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/10/strictlyvcs-going-to-the-googleplex-join-astro-teller-and-gideon-yu-february-4/"
+    },
+    {
+      "titre": "It shouldn’t be this easy to launch an online smear campaign",
+      "resume": "The weird beef between Bitcoiners and Cloudflare on X has had some real-world consequences. It really should not be so easy to fabricate a panic like this.",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-10",
+      "source": "TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/10/it-shouldnt-be-this-easy-to-launch-an-online-smear-campaign/"
+    },
+    {
+      "titre": "New Palo Alto Networks PAN-OS flaw actively targeted in attacks",
+      "resume": "Palo Alto Networks is warning that threat actors are trying to exploit a high-severity vulnerability in its PAN-OS software for firewall appliances. [...]",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-10",
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/new-palo-alto-networks-pan-os-flaw-actively-targeted-in-attacks/"
+    },
+    {
+      "titre": "Exposed ransomware server reveals 238 compromised FortiGate firewalls",
+      "resume": "An exposed ransomware staging server has revealed a threat actor's compromise of 238 Fortinet FortiGate firewalls across 27 countries as part of a campaign to steal credentials and breach corporate networks in ransomware…",
+      "categorie": "Cybersécurité",
+      "importance": "Critique",
+      "date": "2026-12-10",
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/"
+    },
     {
       "titre": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
       "resume": "Nvidia CEO Jensen Huang says the company will adopt a new compliance policy in response to concerns about chip smuggling. In remarks prepared for a closed-door hearing before the US House Intelligence Committee, Huang sa…",
