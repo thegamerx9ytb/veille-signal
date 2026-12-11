@@ -1,6 +1,69 @@
 {
-  "lastUpdate": "2026-12-11T04:06:23.877561+00:00",
+  "lastUpdate": "2026-12-11T08:18:35.270591+00:00",
   "items": [
+    {
+      "titre": "Ex-special forces founders raise $24.5M to bring military tactics to disasters",
+      "resume": "Prime Minute, a startup run partly by military veterans, wants to knock out wildfires while they're still small by dropping self-steering canisters of water or foam from high up.",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-11",
+      "source": "TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/10/ex-special-forces-founders-raise-24-5m-to-bring-military-tactics-to-disasters/"
+    },
+    {
+      "titre": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+      "resume": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too.",
+      "categorie": "Intelligence Artificielle",
+      "importance": "Moyen",
+      "date": "2026-12-11",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/"
+    },
+    {
+      "titre": "Hackers reportedly breach US Cyber Command, target Pentagon",
+      "resume": "Unknown attackers recently breached the US Cyber Command (USCYBERCOM), which coordinates US military cyberspace operations and defends Department of Defense networks. [...]",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-11",
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/hackers-reportedly-breach-us-cyber-command-target-pentagon/"
+    },
+    {
+      "titre": "Microsoft Issues Emergency Patch for Another Actively Exploited IIS RCE Vulnerability",
+      "resume": "Microsoft has released an out-of-band security update for a critical vulnerability affecting Internet Information Services (IIS) that has been exploited in the wild. The vulnerability, CVE-2026-105519 (CVSS score: 8.1), …",
+      "categorie": "Cybersécurité",
+      "importance": "Critique",
+      "date": "2026-12-11",
+      "source": "The Hacker News",
+      "lien": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html"
+    },
+    {
+      "titre": "Hackers Use Malicious Chrome Extension to Hijack Bank Transfers and Hide Payment Fraud",
+      "resume": "Attackers are using a malicious Chrome extension to take over online banking sessions and quietly reroute victims' money, the Milan-based fraud-prevention company Cleafy said this week. The kit, which the company calls W…",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-11",
+      "source": "The Hacker News",
+      "lien": "https://thehackernews.com/2026/12/hackers-use-malicious-chrome-extension.html"
+    },
+    {
+      "titre": "Citrix Patches Six Critical NetScaler Flaws That Could Allow RCE and Authentication Bypass",
+      "resume": "Citrix has published security updates to address multiple security flaws in customer-managed NetScaler ADC, NetScaler Gateway, and NetScaler Console products. \"As part of our commitment to continuously improving product …",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-11",
+      "source": "The Hacker News",
+      "lien": "https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html"
+    },
+    {
+      "titre": "Thai Opposition Leader's iPhone Hacked With Spyware Built to Survive Reboots and iOS Updates",
+      "resume": "The iPhone of Thai opposition leader Natthaphong Ruengpanyawut was hacked at least 5 times between February and June with spyware made by Paragon, the University of Toronto's Citizen Lab said in a report published yester…",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-11",
+      "source": "The Hacker News",
+      "lien": "https://thehackernews.com/2026/12/thai-opposition-leaders-iphone-hacked.html"
+    },
     {
       "titre": "The Game Awards 2026: All the biggest news and trailers",
       "resume": "The beginning of December is a time for holiday shopping, prepping for some well-earned time off, and a multihour show full of video game reveals. That&#8217;s right, it&#8217;s The Game Awards. Geoff Keighley&#8217;s an…",
