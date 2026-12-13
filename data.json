@@ -1,6 +1,15 @@
 {
-  "lastUpdate": "2026-12-12T21:41:53.170230+00:00",
+  "lastUpdate": "2026-12-13T02:32:10.099192+00:00",
   "items": [
+    {
+      "titre": "Brooklyn’s Pioneer Works says it’s ‘deeply sorry’ for hosting Palantir party",
+      "resume": "Pioneer Works continues to deal with the fallout from hosting a holiday party for Palantir.",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-12",
+      "source": "TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/12/brooklyns-pioneer-works-says-its-deeply-sorry-for-hosting-palantir-party/"
+    },
     {
       "titre": "Ledger tells Taproot users to move funds",
       "resume": "Crypto wallet maker Ledger has confirmed a flaw in older versions of its Bitcoin app that left users with Taproot addresses vulnerable. In a post on X, the company said: If you use Bitcoin Taproot (bc1p) and have sent bi…",
