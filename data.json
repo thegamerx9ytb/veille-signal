@@ -1,6 +1,114 @@
 {
-  "lastUpdate": "2026-12-13T06:42:26.878935+00:00",
+  "lastUpdate": "2026-12-13T20:59:25.482034+00:00",
   "items": [
+    {
+      "titre": "Sega wants players to vote on what franchise to bring back in 2027",
+      "resume": "Alex Kidd? Space Harrier? D? Ecco? Sega is asking the public which classic franchise it should bring back. The company is running a poll on the Sega Universe site giving people the opportunity to vote on their favorites.…",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-13",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/games/1055481/sega-wants-players-to-vote-on-what-franchise-to-bring-back-in-2027"
+    },
+    {
+      "titre": "My favorite albums of 2026",
+      "resume": "Every year I sit down and put together a list of my personal favorite albums. It's a thing I've done pretty regularly since high school (I can't help that I love a list). So, please indulge me for my final weekend media …",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-13",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/entertainment/1055235/best-albums-of-2026"
+    },
+    {
+      "titre": "Nintendo’s Switch 2 Sports Resort bundle is $30 off for the holidays",
+      "resume": "If you’re looking for last-minute deals on Nintendo games and consoles ahead of the holidays, you’re in luck. Now through December 19th, the Nintendo Switch 2 and Switch Sports Resort Bundle, which includes a three-month…",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-13",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/gadgets/1051710/nintendo-switch-2-sports-resort-bundle-holiday-game-sale-2026"
+    },
+    {
+      "titre": "Justice made more music for GTA VI than the rest of their albums combined",
+      "resume": "Justice have already had a storied career, but now the French electronic duo can add scoring the biggest video game ever to their resume. Xavier de Rosnay and Gaspard Aug&#233; created the score for Grand Theft Auto VI, …",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-13",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/entertainment/1055558/justice-gta-vi-bbc-interview"
+    },
+    {
+      "titre": "TechCrunch Mobility: Rivian’s big autonomy bet is starting to pay off",
+      "resume": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-13",
+      "source": "TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/13/techcrunch-mobility-rivians-big-autonomy-bet-is-starting-to-pay-off/"
+    },
+    {
+      "titre": "The quiet DC outfit that helped crack open Megaspeed says it’s ‘just the tip of the iceberg’",
+      "resume": "A 60-person DC group helped crack open Megaspeed, and its leader, who runs it like a startup, says the chip-smuggling problem is much bigger than people appreciate.",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-13",
+      "source": "TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/13/the-quiet-dc-outfit-that-helped-crack-open-megaspeed-says-its-just-the-tip-of-the-iceberg/"
+    },
+    {
+      "titre": "The best apps to make new friends right now",
+      "resume": "We've compiled a list of friendship apps, from friend discovery platforms like BFF to event-focused ones like Timeleft.",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-13",
+      "source": "TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/13/as-people-look-for-ways-to-make-new-friends-here-are-the-apps-promising-to-help/"
+    },
+    {
+      "titre": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+      "resume": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.",
+      "categorie": "Intelligence Artificielle",
+      "importance": "Élevé",
+      "date": "2026-12-13",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/"
+    },
+    {
+      "titre": "There’s more to the AI viking slop that’s circulating the internet",
+      "resume": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
+      "categorie": "Intelligence Artificielle",
+      "importance": "Moyen",
+      "date": "2026-12-13",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/"
+    },
+    {
+      "titre": "Claude users’ biggest request is AI safety",
+      "resume": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
+      "categorie": "Intelligence Artificielle",
+      "importance": "Moyen",
+      "date": "2026-12-13",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/"
+    },
+    {
+      "titre": "Cloudflare to stop its 1.1.1.1 DNS service in Belgium on January 2",
+      "resume": "Cloudflare will withdraw its 1.1.1.1 public DNS resolver from Belgium on January 2, 2027, following a court order requiring it to block access to copyright-infringing websites. [...]",
+      "categorie": "Cybersécurité",
+      "importance": "Moyen",
+      "date": "2026-12-13",
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/"
+    },
+    {
+      "titre": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
+      "resume": "A China-nexus threat actor has been observed leveraging lures related to the August 2026 Nepal-Tibet floods to target&nbsp; Tibetan organizations with an aim to deliver the Sliver implant. The targeted spear-phishing cam…",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-13",
+      "source": "The Hacker News",
+      "lien": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html"
+    },
     {
       "titre": "Brooklyn’s Pioneer Works says it’s ‘deeply sorry’ for hosting Palantir party",
       "resume": "Pioneer Works continues to deal with the fallout from hosting a holiday party for Palantir.",
