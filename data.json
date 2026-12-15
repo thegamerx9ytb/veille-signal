@@ -1,6 +1,159 @@
 {
-  "lastUpdate": "2026-12-14T06:53:49.047884+00:00",
+  "lastUpdate": "2026-12-15T00:47:29.968786+00:00",
   "items": [
+    {
+      "titre": "Oracle thumbs its nose at AI bears, says its ‘fully funded’ through 2030 for its AI build out",
+      "resume": "Still, Oracle's remaining performance obligations illustrate the gap between capital expenditures and revenue.",
+      "categorie": "Intelligence Artificielle",
+      "importance": "Moyen",
+      "date": "2026-12-15",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/"
+    },
+    {
+      "titre": "One label is about to change how you shop online",
+      "resume": "People know that online marketplaces sell gadgets they probably shouldn't. Banned, hackable, misleading, unsafe, and copyright-infringing items keep popping up like sore thumbs, despite laws that should rein them in. Now…",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-14",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/policy/1055178/fcc-id-required-online-marketplaces-amazon-ebay-aliexpress-temu-etsy-tiktok"
+    },
+    {
+      "titre": "The EPA is about to pull the plug on 30 years of environmental records",
+      "resume": "The Environmental Protection Agency (EPA) is preparing to shutter its searchable web archive on December 31st - jeopardizing tens of thousands of historical records, according to researchers and public health advocates p…",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-14",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/policy/1055987/epa-archive-deadline-protest-letters"
+    },
+    {
+      "titre": "Kodiak launches daily driverless freight runs in Texas",
+      "resume": "Kodiak AI has officially pulled the human safety driver out of its long-haul semitrucks on public highways, launching daily driverless freight operations for Ikea between Dallas and Houston. The inaugural run took place …",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-14",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/transportation/1055949/kodiak-ai-driverless-trucks-ikea-freight-texas"
+    },
+    {
+      "titre": "State AGs sue to block federal rule governing sports betting on prediction markets",
+      "resume": "A group of 24 state attorneys general is suing to block a federal rule that would allow prediction markets, like Kalshi and Polymarket, to offer sports gambling, as reported earlier by Reuters. In a lawsuit filed on Mond…",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-14",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/policy/1056094/states-sue-cftc-block-federal-rule"
+    },
+    {
+      "titre": "Kodiak AI makes the leap to commercial driverless trucking on public highways",
+      "resume": "A driverless big rig is carrying goods daily for Ikea on a stretch of highway in Texas without a human safety operator behind the wheel.",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-14",
+      "source": "TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/14/kodiak-ai-makes-the-leap-to-commercial-driverless-trucking-on-public-highways/"
+    },
+    {
+      "titre": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
+      "resume": "Apple says it’s continuing to refine its Audio Intelligence features while rolling out new Siri AI tools across its apps and devices.",
+      "categorie": "Intelligence Artificielle",
+      "importance": "Moyen",
+      "date": "2026-12-14",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/"
+    },
+    {
+      "titre": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
+      "resume": "Skydive allows you to control your computer by speaking to OpenAI's models directly.",
+      "categorie": "Intelligence Artificielle",
+      "importance": "Moyen",
+      "date": "2026-12-14",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/"
+    },
+    {
+      "titre": "Perplexity raises at $35B valuation with participation from Nvidia",
+      "resume": "Perplexity's pivot to enterprise AI is working.",
+      "categorie": "Intelligence Artificielle",
+      "importance": "Moyen",
+      "date": "2026-12-14",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/"
+    },
+    {
+      "titre": "Akira ransomware disrupted in global takedown of 300 servers, domains",
+      "resume": "An international law enforcement operation targeting the Akira ransomware gang has led to the arrest of a suspected member in Romania, the seizure or disruption of more than 300 servers and domains, and the seizure of mo…",
+      "categorie": "Cybersécurité",
+      "importance": "Critique",
+      "date": "2026-12-14",
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/"
+    },
+    {
+      "titre": "Critical Python fastcore flaw unpatched 5 months after disclosure",
+      "resume": "A critical vulnerability in the widely used Python library fastcore remains unpatched months after it was responsibly disclosed to the maintainer and proof-of-concept exploit code became available. [...]",
+      "categorie": "Cybersécurité",
+      "importance": "Critique",
+      "date": "2026-12-14",
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/critical-python-fastcore-flaw-unpatched-5-months-after-disclosure/"
+    },
+    {
+      "titre": "Official Windows Mailbird installer compromised to push malware",
+      "resume": "An official installer and update packages for the Mailbird email client were modified in a supply-chain attack to deliver malware that provided attackers with access to Windows systems. [...]",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-14",
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/"
+    },
+    {
+      "titre": "Hackers poison Popup Maker plugin feed to backdoor WordPress websites",
+      "resume": "Hackers abused the official notification feed for the Popup Maker WordPress plugin in a supply-chain attack to distribute malicious JavaScript. [...]",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-14",
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/"
+    },
+    {
+      "titre": "Researchers Identify Kryptos Logic as Supplier of Zero-Days Used in Predator Spyware Attacks",
+      "resume": "Kryptos Logic, a U.S. security company, supplied the zero-day exploits that Intellexa's Predator spyware used to break into phones from at least 2021 to 2024, Amnesty International's Security Lab and the investigative ne…",
+      "categorie": "Cybersécurité",
+      "importance": "Critique",
+      "date": "2026-12-14",
+      "source": "The Hacker News",
+      "lien": "https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html"
+    },
+    {
+      "titre": "⚡ Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+      "resume": "A lot of security advice boils down to checking who sent you something. This week, that wouldn't have helped much. Attackers used a plugin’s own notice board to spread malicious code. A cloud service asked an AI assistan…",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-14",
+      "source": "The Hacker News",
+      "lien": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html"
+    },
+    {
+      "titre": "Police Seize Over 300 Servers and Domains, €3 Million in Akira Ransomware Takedown",
+      "resume": "An international law enforcement operation dubbed Dystopia has announced the takedown of infrastructure operated by Akira, a notorious ransomware group responsible for hundreds of victims globally and hundreds of million…",
+      "categorie": "Cybersécurité",
+      "importance": "Critique",
+      "date": "2026-12-14",
+      "source": "The Hacker News",
+      "lien": "https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html"
+    },
+    {
+      "titre": "Microsoft 365 Flaw Let Attackers Spoof Over 100 Brands and Bypass Email Authentication",
+      "resume": "Attackers impersonated over 100 trusted brands, including GitHub, Cisco, Accenture, Hilton, American Airlines, and UBS, in an active malicious campaign that abused Microsoft 365 to bypass email authentication checks and …",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-14",
+      "source": "The Hacker News",
+      "lien": "https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html"
+    },
     {
       "titre": "In 2027, Apple could launch smart glasses and so many iPhones",
       "resume": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.",
