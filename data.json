@@ -1,6 +1,33 @@
 {
-  "lastUpdate": "2026-12-15T00:47:29.968786+00:00",
+  "lastUpdate": "2026-12-15T08:15:14.842320+00:00",
   "items": [
+    {
+      "titre": "Oracle said it immediately sold Microsoft’s abandoned GPUs",
+      "resume": "Oracle confirmed on Monday that Microsoft wound down a large contract to use Oracle's cloud. But the database giant says it had the last, profitable laugh.",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-15",
+      "source": "TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/14/oracle-said-it-immediately-sold-microsofts-abandoned-gpus/"
+    },
+    {
+      "titre": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out",
+      "resume": "Still, Oracle's remaining performance obligations illustrate the gap between capital expenditures and revenue.",
+      "categorie": "Intelligence Artificielle",
+      "importance": "Moyen",
+      "date": "2026-12-15",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/"
+    },
+    {
+      "titre": "Barnes & Noble discloses data breach exposing customer info",
+      "resume": "US retail bookstore chain giant Barnes & Noble has warned customers that their data was exposed after hackers breached one of its service providers. [...]",
+      "categorie": "Cybersécurité",
+      "importance": "Critique",
+      "date": "2026-12-15",
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info/"
+    },
     {
       "titre": "Oracle thumbs its nose at AI bears, says its ‘fully funded’ through 2030 for its AI build out",
       "resume": "Still, Oracle's remaining performance obligations illustrate the gap between capital expenditures and revenue.",
