@@ -1,6 +1,132 @@
 {
-  "lastUpdate": "2026-12-15T08:15:14.842320+00:00",
+  "lastUpdate": "2026-12-15T13:07:58.064788+00:00",
   "items": [
+    {
+      "titre": "Fujifilm issues warning as vibe-coded firmware goes viral",
+      "resume": "Custom camera firmware has exploded in popularity with the advent of accessible AI coding tools, but Fujifilm is dissuading photographers from jumping on the trend. In a statement released on Monday, Fujifilm warns that …",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-15",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/gadgets/1056214/fujifilm-warning-vibe-code-camera-software"
+    },
+    {
+      "titre": "In 2026, AI entertainment was still too sloppy for its own good",
+      "resume": "Last year, there was far more discussion about how generative AI could transform Hollywood than there were actual films or series created with the technology. But in 2026, a number of different studios and tech companies…",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-15",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/ai-artificial-intelligence/1049455/2026-ai-films-movies-david-fincher-interpositive-ash-koosha-darren-aronofsky"
+    },
+    {
+      "titre": "Insta360’s Toast is a pocket-sized color E Ink photo frame",
+      "resume": "Previously only available to consumers on pricey tablets and big digital posters, E Ink's Spectra 6 display technology, which is better at reproducing colors than the screens used in e-readers like the Amazon Kindle Colo…",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-15",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/tech/1046993/insta360-toast-color-e-ink-spectra-6-digital-photo-frame"
+    },
+    {
+      "titre": "Shine Fusion raises over $300M for its unorthodox path to fusion power",
+      "resume": "Shine Fusion isn't building a demonstration power plant, and it doesn't plan to anytime soon. But investors like its approach to fusion power anyway.",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-15",
+      "source": "TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/15/shine-fusion-raises-over-300m-for-its-unorthodox-path-to-fusion-power/"
+    },
+    {
+      "titre": "Neuralwatt says it can double inference capacity without new power plants — here’s how",
+      "resume": "Neuralwatt has built software that it says can let today's data centers handle twice as much inference without needing additional power.",
+      "categorie": "Intelligence Artificielle",
+      "importance": "Moyen",
+      "date": "2026-12-15",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/"
+    },
+    {
+      "titre": "Claude now lets you create widgets on iOS and Android",
+      "resume": "Claude now lets you create custom widgets for your iOS and Android devices — essentially mini-apps that run on your device that you don't have to submit to an app store.",
+      "categorie": "Intelligence Artificielle",
+      "importance": "Moyen",
+      "date": "2026-12-15",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/"
+    },
+    {
+      "titre": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
+      "resume": "CMA said that Meta has to allow rival agents on WhatsApp while its investigation continues",
+      "categorie": "Intelligence Artificielle",
+      "importance": "Moyen",
+      "date": "2026-12-15",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/"
+    },
+    {
+      "titre": "Microsoft pushes emergency hotpatch for Windows startup issues",
+      "resume": "Microsoft is rolling out emergency hotpatch updates to address Windows startup failures on devices with KB5135659, KB5143587, or KB5143900 December 2026 hotpatch updates installed. [...]",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-15",
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-out-of-band-hotpatch-to-fix-windows-startup-issues/"
+    },
+    {
+      "titre": "Hackers automate NemesIIS exploitation with self-spreading malware",
+      "resume": "New attacks are using self-spreading malware to scan for and exploit Microsoft IIS and ASP.NET systems vulnerable to the critical NemesIIS vulnerability tracked as CVE-2026-142748. [...]",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-15",
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/"
+    },
+    {
+      "titre": "Microsoft warns of freezes, performance issues on PCs without TPM",
+      "resume": "Microsoft warned customers on Monday that systems without a Trusted Platform Module (TPM) 2.0 may experience performance issues and freezes after installing the November 2026 security updates. [...]",
+      "categorie": "Cybersécurité",
+      "importance": "Moyen",
+      "date": "2026-12-15",
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-of-performance-issues-after-november-windows-updates/"
+    },
+    {
+      "titre": "Woolworths reports $180 million sales loss after cyberattacks",
+      "resume": "Australian retail giant Woolworths reported $180 million in sales losses after a cyberattack forced it to shut down online shopping last week. [...]",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-15",
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks/"
+    },
+    {
+      "titre": "19 Malicious Firefox Extensions Target Corporate Banking Passwords, Cookies, and One-Time Codes",
+      "resume": "Cybersecurity researchers have discovered a set of 19 malicious add-ons for Mozilla Firefox that's designed to steal banking credentials from Banco do Brasil corporate customers. The add-ons, available on the official ad…",
+      "categorie": "Cybersécurité",
+      "importance": "Moyen",
+      "date": "2026-12-15",
+      "source": "The Hacker News",
+      "lien": "https://thehackernews.com/2026/12/19-malicious-firefox-extensions-target.html"
+    },
+    {
+      "titre": "Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers",
+      "resume": "Cybersecurity researchers have disclosed details of a self-spreading worm that exploits the newly patched critical Microsoft ASP.NET flaw to breach vulnerable servers. The worm, according to ESET, exploits CVE-2026-14274…",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-15",
+      "source": "The Hacker News",
+      "lien": "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html"
+    },
+    {
+      "titre": "Citizen Developer Security: Why Every Developer Needs Guardrails as the Credential Layer Expands",
+      "resume": "TL;DR: The cheapest credential incident never happens: Rotation is slow and risky because nobody is sure what breaks. Catching a credential as it is typed or pasted takes seconds and spares everyone the cleanup. Your ris…",
+      "categorie": "Cybersécurité",
+      "importance": "Moyen",
+      "date": "2026-12-15",
+      "source": "The Hacker News",
+      "lien": "https://thehackernews.com/2026/12/citizen-developer-security-why-every.html"
+    },
     {
       "titre": "Oracle said it immediately sold Microsoft’s abandoned GPUs",
       "resume": "Oracle confirmed on Monday that Microsoft wound down a large contract to use Oracle's cloud. But the database giant says it had the last, profitable laugh.",
