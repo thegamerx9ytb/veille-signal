@@ -1,6 +1,141 @@
 {
-  "lastUpdate": "2026-12-16T16:47:02.667713+00:00",
+  "lastUpdate": "2026-12-16T20:08:02.874263+00:00",
   "items": [
+    {
+      "titre": "You can talk to Muse on Meta’s AI smart glasses now",
+      "resume": "Meta is starting to roll out Muse on its AI smart glasses in the US as a beta feature that lets users wake up their glasses with their Muse's name. Meta says you can use it on compatible glasses for things like setting a…",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-16",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse"
+    },
+    {
+      "titre": "I tested several cases for the Switch 2 and these are the best",
+      "resume": "You might find it kind of sad to put your hard-earned Switch 2 into a protective case. To me, it’s freeing. Sure, it can take away from the slick design. But using a case relieves me of worrying that the console will acc…",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-16",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/reviews/691319/best-switch-2-cases"
+    },
+    {
+      "titre": "Avengers: Doomsday is the quintessential Marvel disappointment",
+      "resume": "One of the more frustrating things about modern superhero comics is the way they can get stuck in repetitive patterns. Characters seldom change in ways that really matter, and they usually wind up fighting the same kinds…",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-16",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/entertainment/1057402/avengers-doomsday-review"
+    },
+    {
+      "titre": "Alexa is coming to the Amazon Photos app",
+      "resume": "One of the most useful features of Amazon's recently-launched Alexa Photo Frame is coming to the Amazon Photos mobile app. Alexa is being added to the app so instead of having to manually hunt and sort through potentiall…",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-16",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/tech/1057600/amazon-alexa-smart-assistant-photos-mobile-app-search"
+    },
+    {
+      "titre": "Fervo Energy gets $4.8B DOE loan to expand its geothermal power plant for Google",
+      "resume": "Geothermal startup Fervo Energy will get a $4.3 billion loan to complete a massive power plant it's building for Google. It could eventually grow to 1 GW of capacity.",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-16",
+      "source": "TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/16/fervo-energy-gets-4-8b-doe-loan-to-expand-its-geothermal-power-plant-for-google/"
+    },
+    {
+      "titre": "Ramp’s valuation nearly doubles in 6 months with $3B raise",
+      "resume": "Ramp is raising $3 billion at a $78 billion valuation, its third fundraise this year, to expand its financial operations platform and growing suite of AI tools.",
+      "categorie": "Intelligence Artificielle",
+      "importance": "Moyen",
+      "date": "2026-12-16",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/"
+    },
+    {
+      "titre": "Google will let schools switch off AI in Search after $1B FTC settlement",
+      "resume": "Google previously claimed that AI and Search were too deeply integrated to allow schools to disable AI features without losing access to Search.",
+      "categorie": "Intelligence Artificielle",
+      "importance": "Moyen",
+      "date": "2026-12-16",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/"
+    },
+    {
+      "titre": "Cognition acquires Zellic, its second cyber acquisition in as many months",
+      "resume": "The maker of the AI coding agent Devin has acquired another startup as it builds out its cybersecurity offerings.",
+      "categorie": "Intelligence Artificielle",
+      "importance": "Moyen",
+      "date": "2026-12-16",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/"
+    },
+    {
+      "titre": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
+      "resume": "Cyera, which sells a software platform designed to help companies monitor and approve agent behavior, is now valued at $20 billion.",
+      "categorie": "Intelligence Artificielle",
+      "importance": "Moyen",
+      "date": "2026-12-16",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/"
+    },
+    {
+      "titre": "24-year-old Oracle24Shell database flaw lets remote hackers run commands",
+      "resume": "A critical pre-authentication remote code execution (RCE) vulnerability hidden for 24 years in Oracle Database's default configuration could allow attackers to execute commands with system privileges. [...]",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-16",
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/"
+    },
+    {
+      "titre": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
+      "resume": "Cisco is warning of a maximum-severity remote code execution vulnerability in its Secure Firewall ASA and FTD software that is being actively exploited and could allow hackers to take complete control of affected devices…",
+      "categorie": "Cybersécurité",
+      "importance": "Critique",
+      "date": "2026-12-16",
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/"
+    },
+    {
+      "titre": "Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens",
+      "resume": "Attackers stole live secrets from the continuous integration (CI) systems that build and ship the Julia programming language, including 4 AWS access keys and 2 PyPI publishing tokens, the project's maintainers disclosed …",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-16",
+      "source": "The Hacker News",
+      "lien": "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html"
+    },
+    {
+      "titre": "Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself",
+      "resume": "Germany's Federal Office for Information Security (BSI) has begun displaying a warning on the screens of Android devices infected with Keenadu, a backdoor that ships from the factory in the firmware and preinstalled apps…",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-16",
+      "source": "The Hacker News",
+      "lien": "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html"
+    },
+    {
+      "titre": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
+      "resume": "A critical flaw in Cisco Secure Firewall ASA and FTD software has been exploited in the wild, Cisco warned yesterday. Tracked as CVE-2026-131524 (CVSS score: 10.0), the bug could allow a remote attacker with no login acc…",
+      "categorie": "Cybersécurité",
+      "importance": "Critique",
+      "date": "2026-12-16",
+      "source": "The Hacker News",
+      "lien": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html"
+    },
+    {
+      "titre": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
+      "resume": "A newly disclosed flaw in the Linux kernel, called Dirty Wrap, lets an unprivileged local user gain root on affected systems. A security researcher also reported using it to escape from Docker containers to the host unde…",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-16",
+      "source": "The Hacker News",
+      "lien": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html"
+    },
     {
       "titre": "The Legend of Zelda: Ocarina of Time remake is 10 percent off",
       "resume": "Nintendo’s remake of The Ocarina of Time is stellar, and likely to be one of the most popular video game gifts during the holidays behind Grand Theft Auto VI. If you haven’t purchased it yet because you were waiting on a…",
