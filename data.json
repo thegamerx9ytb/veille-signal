@@ -1,6 +1,42 @@
 {
-  "lastUpdate": "2026-12-16T04:55:29.323941+00:00",
+  "lastUpdate": "2026-12-16T07:50:42.569894+00:00",
   "items": [
+    {
+      "titre": "Vanta lays off 16% of staff, CEO says company got more sluggish as it grew",
+      "resume": "Vanta said that as the company doubled headcount, it didn't see the revenue growth it expected.",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-16",
+      "source": "TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/15/vanta-lays-off-%16-of-staff-ceo-says-company-got-more-sluggish-as-it-grew/"
+    },
+    {
+      "titre": "Insurance giant MetLife discloses breach of groups benefits portals",
+      "resume": "MetLife, one of the world's largest financial services companies, confirmed Tuesday that it was forced to take some of its systems offline after a breach of its US group benefits portals. [...]",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-16",
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals/"
+    },
+    {
+      "titre": "CISA Flags Critical VMware vCenter and ONLYOFFICE Flaws Exploited in Real-World Attacks",
+      "resume": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday added two critical security flaws impacting VMware vCenter and ONLYOFFICE Workspace to its Known Exploited Vulnerabilities (KEV) catalog, citing…",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-16",
+      "source": "The Hacker News",
+      "lien": "https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html"
+    },
+    {
+      "titre": "24-Year-Old Oracle24Shell Database Flaw Lets Attackers Run Server Commands Without a Login",
+      "resume": "A flaw in Oracle Database allows an attacker to run operating-system commands on the server that hosts it, with network access to the database but no account on the database. Oracle fixed the flaw yesterday in its monthl…",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-16",
+      "source": "The Hacker News",
+      "lien": "https://thehackernews.com/2026/12/24-year-old-oracle24shell-database-flaw.html"
+    },
     {
       "titre": "Meta brings Muse to India after forcing Instinct off WhatsApp",
       "resume": "Muse app will be available only on iOS in India at launch",
