@@ -1,6 +1,24 @@
 {
-  "lastUpdate": "2026-12-16T01:58:22.303956+00:00",
+  "lastUpdate": "2026-12-16T04:55:29.323941+00:00",
   "items": [
+    {
+      "titre": "Meta brings Muse to India after forcing Instinct off WhatsApp",
+      "resume": "Muse app will be available only on iOS in India at launch",
+      "categorie": "Intelligence Artificielle",
+      "importance": "Moyen",
+      "date": "2026-12-16",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/"
+    },
+    {
+      "titre": "AI Attack Tools are Making Margin Calls on Tech Debt",
+      "resume": "The recent proliferation of easy to use AI-based cyberattack platforms has unleashed a torrent of data breaches and tech outages across corporate America and the U.S. government in recent weeks. Security experts warn the…",
+      "categorie": "Cybersécurité",
+      "importance": "Critique",
+      "date": "2026-12-16",
+      "source": "Krebs on Security",
+      "lien": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/"
+    },
     {
       "titre": "Sky blue is the future of LG’s RGB LED TVs",
       "resume": "LG will show the next evolution of its RGB LED TVs at CES 2027, and it's sky blue. The 116-inch Quad Color Micro RGB AI MRGB99 TV (that's a mouthful) will include a cyan light source as part of its backlight, expanding o…",
