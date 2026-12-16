@@ -1,6 +1,168 @@
 {
-  "lastUpdate": "2026-12-15T13:07:58.064788+00:00",
+  "lastUpdate": "2026-12-16T01:58:22.303956+00:00",
   "items": [
+    {
+      "titre": "Sky blue is the future of LG’s RGB LED TVs",
+      "resume": "LG will show the next evolution of its RGB LED TVs at CES 2027, and it's sky blue. The 116-inch Quad Color Micro RGB AI MRGB99 TV (that's a mouthful) will include a cyan light source as part of its backlight, expanding o…",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-16",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/tech/1057184/lg-quad-color-announcement-ces-2027"
+    },
+    {
+      "titre": "Cash cow? Halter’s smart collars now have it valued at $5.3B",
+      "resume": "Investors have fled agtech for years, but they're apparently still happy to bet on the cow.",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-16",
+      "source": "TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/15/cash-cow-halters-smart-collars-now-have-it-valued-at-5-3b/"
+    },
+    {
+      "titre": "Three former Sequoia investors raise $335M to make 20 bets on Indian founders",
+      "resume": "The venture firm aims to back Indian founders with initial checks ranging from $5 million to $30 million.",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-16",
+      "source": "TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/15/three-former-sequoia-investors-raise-335m-to-make-20-bets-on-indian-founders/"
+    },
+    {
+      "titre": "Skylight’s latest smart calendars have returned to their best price of the year",
+      "resume": "Whether you&#8217;re looking for a practical last-minute gift or hoping to bring a little more order to your own life in 2027, the Skylight Calendar 2 could come in handy. Fortunately, the 15-inch model has returned to i…",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-15",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/gadgets/1056431/skylight-digital-calendar-15-inch-max-holiday-2026-sale-deal"
+    },
+    {
+      "titre": "The New York Times reaches AI licensing deal with Google",
+      "resume": "The New York Times has struck an AI content licensing deal with Google, the publisher announced on Tuesday. Under the multiyear agreement, Google can train its AI models on the NYT's articles, as well as include summarie…",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-15",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal"
+    },
+    {
+      "titre": "Gemini’s computer use is now free on Mac",
+      "resume": "Google says you can have Gemini handle tedious or repetitive tasks on your desktop now that computer use is available for free in the macOS Gemini app. It works in a background window, with a live preview you can watch f…",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-15",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free"
+    },
+    {
+      "titre": "A new kind of cyberattack is targeting coding agents",
+      "resume": "The virus works by altering a target's configuration files, which are read every time an AI agent begins a session.",
+      "categorie": "Intelligence Artificielle",
+      "importance": "Élevé",
+      "date": "2026-12-15",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/"
+    },
+    {
+      "titre": "Nvidia is latest to challenge Jev with its first open weight decision model",
+      "resume": "While much of the world is still pondering the Nvidia CEO's fall from grace, its employees remain working away, shipping products, including its first decision model.",
+      "categorie": "Intelligence Artificielle",
+      "importance": "Moyen",
+      "date": "2026-12-15",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/"
+    },
+    {
+      "titre": "Goodfire, one of OpenAI’s safety auditors,  raises $200M at $2.1B valuation",
+      "resume": "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.",
+      "categorie": "Intelligence Artificielle",
+      "importance": "Moyen",
+      "date": "2026-12-15",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/"
+    },
+    {
+      "titre": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+      "resume": "The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact.",
+      "categorie": "Intelligence Artificielle",
+      "importance": "Élevé",
+      "date": "2026-12-15",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/"
+    },
+    {
+      "titre": "Trend Micro discloses data breach after NemesIIS attacks",
+      "resume": "Cybersecurity company Trend Micro warns it suffered a data breach after threat actors exploited the widely targeted Microsoft IIS NemesIIS vulnerability to steal customer information, including partner portal credentials…",
+      "categorie": "Cybersécurité",
+      "importance": "Critique",
+      "date": "2026-12-15",
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/"
+    },
+    {
+      "titre": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks",
+      "resume": "A phishing kit called Hostile Harbor has been used to automate more than 2,800 Microsoft 365 account takeovers across 265 organizations, establishing persistent access in just 18 seconds. [...]",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-15",
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/hostile-harbor-phishing-kit-hijacks-microsoft-365-accounts-in-seconds/"
+    },
+    {
+      "titre": "AI-powered attack hijacked DEUTZ SerDia updates to push infostealer",
+      "resume": "Hundreds of organizations have been affected by a supply-chain attack that compromised the update infrastructure for SerDia, software used to diagnose DEUTZ engines, and delivered information-stealing malware. [...]",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-15",
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/"
+    },
+    {
+      "titre": "Hackers breach Redsys payment gateway, 500,000 credit cards exposed",
+      "resume": "Spanish payment processor Redsys disclosed that attackers breached part of its e-commerce payment gateway, reportedly exposing data for 500,000 payment cards. [...]",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-15",
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/"
+    },
+    {
+      "titre": "2026 Cyber Threat Trends No SOC Can Afford to Ignore in 2027",
+      "resume": "By Q4 2026, EvilTokens and Forg365 accounted for 38.8% of tracked phishing detections in ANY.RUN’s data. Loaders also overtook infostealers in the broader 2026 rankings. For SOC teams, both shifts make it more important …",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-15",
+      "source": "The Hacker News",
+      "lien": "https://thehackernews.com/2026/12/2026-cyber-threat-trends-no-soc-can.html"
+    },
+    {
+      "titre": "Apple iOS 27.3 Brings Back iCloud Private Relay Bug Exposing Real IP Addresses",
+      "resume": "Apple has reintroduced the iCloud Private Relay IP address leak bug with the latest release of iOS. The iPhone maker, on Monday, shipped iOS 27.3 with numerous security fixes, along with an improved Siri AI, a revamped H…",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-15",
+      "source": "The Hacker News",
+      "lien": "https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html"
+    },
+    {
+      "titre": "Flawed Signatures Let Researchers Recover 678 Bitcoin Taproot Private Keys That Held 103 BTC",
+      "resume": "Signatures generated by unidentified signing software carried a hidden pattern that allowed researchers to work out 678 Bitcoin Taproot private keys, according to a study dated late last week. Those keys held about 102.8…",
+      "categorie": "Cybersécurité",
+      "importance": "Moyen",
+      "date": "2026-12-15",
+      "source": "The Hacker News",
+      "lien": "https://thehackernews.com/2026/12/flawed-signatures-let-researchers.html"
+    },
+    {
+      "titre": "Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs",
+      "resume": "Cybersecurity researchers have identified a software supply chain attack targeting the \"bex-co/bex\" repository to exfiltrate secrets through GitHub Actions build logs. The malicious commits made to the repository \"plant …",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-15",
+      "source": "The Hacker News",
+      "lien": "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html"
+    },
     {
       "titre": "Fujifilm issues warning as vibe-coded firmware goes viral",
       "resume": "Custom camera firmware has exploded in popularity with the advent of accessible AI coding tools, but Fujifilm is dissuading photographers from jumping on the trend. In a statement released on Monday, Fujifilm warns that …",
