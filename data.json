@@ -1,6 +1,159 @@
 {
-  "lastUpdate": "2026-12-16T07:50:42.569894+00:00",
+  "lastUpdate": "2026-12-16T16:47:02.667713+00:00",
   "items": [
+    {
+      "titre": "The Legend of Zelda: Ocarina of Time remake is 10 percent off",
+      "resume": "Nintendo’s remake of The Ocarina of Time is stellar, and likely to be one of the most popular video game gifts during the holidays behind Grand Theft Auto VI. If you haven’t purchased it yet because you were waiting on a…",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-16",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/gadgets/1057419/ocarina-of-time-switch-2-marathon-gift-ideas-deal-sale"
+    },
+    {
+      "titre": "Photoshop and Lightroom will let you disable generative AI",
+      "resume": "After increasingly cramming generative AI into its Creative Cloud apps, Adobe is now giving users the ability to block them entirely. The company is introducing a new setting that turns off \"all generative AI features in…",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-16",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai"
+    },
+    {
+      "titre": "8BitDo’s new aluminum keyboard is a shiny tribute to the Nintendo GameCube",
+      "resume": "Following Tuesday's debut of its Riviera keyboard and mouse inspired by Buick models from the 1950s, 8BitDo announced another keyboard today that draws its inspiration from retro hardware that's not quite as old. The Ret…",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-16",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/tech/1056978/8bitdo-retro-68he-gaming-keyboard-magnetic-switch-machined-aluminum"
+    },
+    {
+      "titre": "OpenAI thinks AI agents need to get simpler",
+      "resume": "Since the hype around AI agents picked up speed, the industry has declared a loose annual theme for the tech's development: There was the year of ideation, the year of experimentation, the year of deployment, and - most …",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-16",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview"
+    },
+    {
+      "titre": "Amazon’s Echo Show 16, shipping now, doubles as an AI-powered family organizer",
+      "resume": "The $499.99 smart display combines shared calendars and tasks with conversational AI, smart home controls, and streaming entertainment.",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-16",
+      "source": "TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/16/amazons-echo-show-16-shipping-now-doubles-as-an-ai-powered-family-organizer/"
+    },
+    {
+      "titre": "North Korean hackers stole a record $7.4 billion in cryptocurrency in 2026",
+      "resume": "That can fund a lot of nuclear weapons.",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-16",
+      "source": "TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/16/north-korean-hackers-stole-a-record-7-4-billion-in-cryptocurrency-in-2026/"
+    },
+    {
+      "titre": "Adobe will let Photoshop and Lightroom users turn off generative AI",
+      "resume": "Adobe's new setting will turn off features like Generative Fill. The move follows complaints from photographers over AI editing tools and concerns about the authenticity of their images.",
+      "categorie": "Intelligence Artificielle",
+      "importance": "Moyen",
+      "date": "2026-12-16",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/"
+    },
+    {
+      "titre": "Meta adds teen safety features, including 15-minute break reminders, after $18B settlement",
+      "resume": "Meta will also limit teens to two hours of usage across Instagram and Facebook starting next year.",
+      "categorie": "Intelligence Artificielle",
+      "importance": "Moyen",
+      "date": "2026-12-16",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/"
+    },
+    {
+      "titre": "Ramp’s valuation nearly doubles in six months with $3B raise",
+      "resume": "Ramp is raising $3 billion at a $78 billion valuation, its third fundraise this year, to expand its financial operations platform and growing suite of AI tools.",
+      "categorie": "Intelligence Artificielle",
+      "importance": "Moyen",
+      "date": "2026-12-16",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/"
+    },
+    {
+      "titre": "Webinar: How browser-based attacks bypass traditional security defenses",
+      "resume": "Join BleepingComputer and Nord Security for a live webinar exploring how browser-based attacks bypass traditional EDR and SSE defenses, and how organizations can better protect their users, sessions, and credentials. [..…",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-16",
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/webinar-how-browser-based-attacks-bypass-traditional-security-defenses/"
+    },
+    {
+      "titre": "The Real Challenge Isn’t the Deadline; It’s Knowing Your Exposure",
+      "resume": "As CISA's Known Exploited Vulnerabilities catalog grows, security teams face increasing pressure to quickly determine their actual exposure. RapidFort explains how runtime visibility, continuous vulnerability intelligenc…",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-16",
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/the-real-challenge-isnt-the-deadline-its-knowing-your-exposure/"
+    },
+    {
+      "titre": "CISA warns of critical VMware vCenter Server flaw exploited in attacks",
+      "resume": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) is warning that attackers are exploiting two critical vulnerabilities in VMware vCenter Server and ONLYOFFICE Workspace to gain unauthenticated access and …",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-16",
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/"
+    },
+    {
+      "titre": "RandReaper UEFI data wiper poses as Windows CHKDSK while erasing drives",
+      "resume": "A Rust-based UEFI wiper named 'RandReaper' was deployed in a destructive attack against an Israeli company, designed to erase data on fixed and removable drives while disguising the activity as a legitimate Windows CHKDS…",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-16",
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/randreaper-uefi-data-wiper-poses-as-windows-chkdsk-while-erasing-drives/"
+    },
+    {
+      "titre": "GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images",
+      "resume": "GitLab has released security updates for Community Edition (CE) and Enterprise Edition (EE) to address a critical flaw in the Image::ExifTool library that could be exploited to execute arbitrary Perl code. The vulnerabil…",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-16",
+      "source": "The Hacker News",
+      "lien": "https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html"
+    },
+    {
+      "titre": "Rebuild the planet",
+      "resume": "For the last twelve months, I’ve worried that I was overestimating how fast this would change. Every time I looked back, I’d underestimated it. I hope I’m not making that mistake again right now. Every single person and …",
+      "categorie": "Cybersécurité",
+      "importance": "Moyen",
+      "date": "2026-12-16",
+      "source": "The Hacker News",
+      "lien": "https://thehackernews.com/2026/12/rebuild-planet.html"
+    },
+    {
+      "titre": "Two Redis Engineers' GitHub Accounts Hijacked in Attack Targeting Linux Package-Signing Key",
+      "resume": "An attacker used two Redis engineers' GitHub accounts on Monday to push secret-dumping workflows to nine of Redis's code repositories, according to two security firms. Two of those workflows reached for the part of Redis…",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-16",
+      "source": "The Hacker News",
+      "lien": "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html"
+    },
+    {
+      "titre": "New Pendlock Rust Backdoor Runs Only on Attacker-Approved Computers to Evade Detection",
+      "resume": "Cybersecurity researchers have disclosed details of a new Rust backdoor called Pendlock that executes only on machines the operator has approved. The backdoor, according to Bitdefender, has been detected in two intrusion…",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-16",
+      "source": "The Hacker News",
+      "lien": "https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html"
+    },
     {
       "titre": "Vanta lays off 16% of staff, CEO says company got more sluggish as it grew",
       "resume": "Vanta said that as the company doubled headcount, it didn't see the revenue growth it expected.",
