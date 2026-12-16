@@ -1,6 +1,123 @@
 {
-  "lastUpdate": "2026-12-16T20:08:02.874263+00:00",
+  "lastUpdate": "2026-12-16T23:18:18.104110+00:00",
   "items": [
+    {
+      "titre": "Apple Vision Pro availability has reportedly dried up at most of Apple’s stores",
+      "resume": "The Vision Pro is no longer available for pickup at nearly all of Apple's US stores, Bloomberg reports, signaling Apple may be \"scaling back\" and turning its attention to smart glasses instead. Apple was rumored to have …",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-16",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/tech/1057759/apple-vision-pro-low-supply"
+    },
+    {
+      "titre": "This compact 45W power bank with two built-in cables is down to $30",
+      "resume": "Whether you’re looking to travel light over the holidays or just slim down your everyday carry, a portable charger with built-in cables is a very useful accessory to have. Now through December 31st, the Baseus PicoGo AR1…",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-16",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/gadgets/1057643/baseus-picogo-ar11-power-bank-two-usb-c-cablesdeal-sale"
+    },
+    {
+      "titre": "Moonshots, money, and the minds behind Silicon Valley’s biggest bets: StrictlyVC at Google X",
+      "resume": "Find out which two Silicon Valley stars will be headlining our StrictlyVC event in Mountain View on February 4, 2027.",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-16",
+      "source": "TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/16/moonshots-money-and-the-minds-behind-silicon-valleys-biggest-bets-strictlyvc-at-google-x/"
+    },
+    {
+      "titre": "Tesla kicks off regulatory push to bring robotaxi service to California",
+      "resume": "Tesla has applied for a driverless testing permit, the second step in a lengthy regulatory process to launch a commercial robotaxi service in the state.",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-16",
+      "source": "TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/16/tesla-kicks-off-regulatory-push-to-bring-robotaxi-service-to-california/"
+    },
+    {
+      "titre": "Fintech VC Ribbit Capital eyes $1.5B across three new funds",
+      "resume": "Ribbit Capital has three new investment vehicles, each with a $500 million fundraising target.",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-16",
+      "source": "TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/16/fintech-vc-ribbit-capital-eyes-1-5b-across-three-new-funds/"
+    },
+    {
+      "titre": "Muse arrives on Meta AI glasses in the US",
+      "resume": "The upgrade will let wearers access Muse's connected apps and services, continue conversations across devices, and use a custom wake word.",
+      "categorie": "Intelligence Artificielle",
+      "importance": "Moyen",
+      "date": "2026-12-16",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/"
+    },
+    {
+      "titre": "The unfolding Jensen Huang scandal: a timeline",
+      "resume": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
+      "categorie": "Intelligence Artificielle",
+      "importance": "Moyen",
+      "date": "2026-12-16",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/"
+    },
+    {
+      "titre": "State AGs say they don’t need new laws to rein in frontier AI",
+      "resume": "Four state attorneys general are invoking longstanding negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation.",
+      "categorie": "Intelligence Artificielle",
+      "importance": "Moyen",
+      "date": "2026-12-16",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/"
+    },
+    {
+      "titre": "Google launches Titanium, its first dedicated frontier cyber model",
+      "resume": "Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems, the company says.",
+      "categorie": "Intelligence Artificielle",
+      "importance": "Critique",
+      "date": "2026-12-16",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/"
+    },
+    {
+      "titre": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts",
+      "resume": "Hackers are exploiting a critical Fortinet FortiWeb authentication bypass vulnerability to create backdoor administrator accounts, steal device configurations, and gain access to internal applications. [...]",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-16",
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/"
+    },
+    {
+      "titre": "Resy dining reservation service taken offline after security incident",
+      "resume": "Resy has confirmed it's investigating suspicious activity on its systems that knocked its restaurant booking service offline for more than seven hours on Wednesday. [...]",
+      "categorie": "Cybersécurité",
+      "importance": "Moyen",
+      "date": "2026-12-16",
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/"
+    },
+    {
+      "titre": "Hostelworld data breach exposes guest bookings, contact details",
+      "resume": "Online booking platform Hostelworld is notifying customers about a data breach in which attackers exploited a vulnerability in its IT systems to access guest booking information. [...]",
+      "categorie": "Cybersécurité",
+      "importance": "Critique",
+      "date": "2026-12-16",
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/"
+    },
+    {
+      "titre": "Luxury watchmaker OMEGA discloses data breach impacting customers",
+      "resume": "Luxury Swiss watchmaker OMEGA disclosed that hackers exploited a vulnerability in a third-party component to access customers' personal data. [...]",
+      "categorie": "Cybersécurité",
+      "importance": "Critique",
+      "date": "2026-12-16",
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/"
+    },
     {
       "titre": "You can talk to Muse on Meta’s AI smart glasses now",
       "resume": "Meta is starting to roll out Muse on its AI smart glasses in the US as a beta feature that lets users wake up their glasses with their Muse's name. Meta says you can use it on compatible glasses for things like setting a…",
