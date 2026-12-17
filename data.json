@@ -1,6 +1,132 @@
 {
-  "lastUpdate": "2026-12-16T23:18:18.104110+00:00",
+  "lastUpdate": "2026-12-17T12:31:35.175877+00:00",
   "items": [
+    {
+      "titre": "Google is limiting Search results for users who aren’t signed in",
+      "resume": "Google is limiting access to Search for people who aren't signed into a Google account. As reported by Search Engine Roundtable, and confirmed by our own testing, Google Search users can now only access the first three p…",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-17",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/tech/1057988/google-is-limiting-search-results-for-users-who-arent-signed-in"
+    },
+    {
+      "titre": "Tesla spent 2026 quietly quitting the car business",
+      "resume": "When Elon Musk took the stage at Tesla's annual shareholder meeting in Austin, Texas, earlier this month, he was flanked by two of the newest members of the family: the revamped Roadster and the Cybercab. One is a wedge-…",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-17",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/transportation/1056399/tesla-2026-quitting-car-business-elon-musk-robots-cybercab"
+    },
+    {
+      "titre": "Apple’s Vision Pro “feels like a dead product” to its own retail staff",
+      "resume": "Only 3 of Apple's 269 stores still bother stocking the Vision Pro.",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-17",
+      "source": "TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/16/apples-vision-pro-feels-like-a-dead-product-to-its-own-retail-staff/"
+    },
+    {
+      "titre": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+      "resume": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own…",
+      "categorie": "Intelligence Artificielle",
+      "importance": "Moyen",
+      "date": "2026-12-17",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/"
+    },
+    {
+      "titre": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+      "resume": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
+      "categorie": "Intelligence Artificielle",
+      "importance": "Moyen",
+      "date": "2026-12-17",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/"
+    },
+    {
+      "titre": "How Higgsfield built a fast-growing business around AI video",
+      "resume": "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors.",
+      "categorie": "Intelligence Artificielle",
+      "importance": "Moyen",
+      "date": "2026-12-17",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/"
+    },
+    {
+      "titre": "US Justice Department confirms cyberattack amid AI hacking wave",
+      "resume": "The U.S. Department of Justice (DOJ) is investigating a data breach after hackers compromised its emergency communications system in an AI-powered cyberattack exploiting the critical NemesIIS vulnerability. [...]",
+      "categorie": "Cybersécurité",
+      "importance": "Critique",
+      "date": "2026-12-17",
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/"
+    },
+    {
+      "titre": "New GhostBroker Android malware uses 133 exploits to root devices",
+      "resume": "A new Android malware called GhostBroker, distributed through a fraudulent investment platform, is packing more than 100 exploits to root devices. [...]",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-17",
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/"
+    },
+    {
+      "titre": "Microsoft: Windows IIS2Bleed flaw now exploited in attacks",
+      "resume": "Microsoft warned customers on Wednesday that attackers are now exploiting a high-severity flaw recently patched in the Windows HTTP.sys kernel driver. [...]",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-17",
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/"
+    },
+    {
+      "titre": "Microsoft: Users may need to reinstall Windows to fix update failures",
+      "resume": "Microsoft says users may need to reinstall Windows to resolve a known issue that causes failures when installing the December 2026 security update. [...]",
+      "categorie": "Cybersécurité",
+      "importance": "Moyen",
+      "date": "2026-12-17",
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall/"
+    },
+    {
+      "titre": "Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools",
+      "resume": "Hackers broke into a U.S. Justice Department system used to send emergency alerts to federal personnel, according to security researchers and people familiar with the incident. Files copied from the system's databases ar…",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-17",
+      "source": "The Hacker News",
+      "lien": "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html"
+    },
+    {
+      "titre": "Suspected Hack-for-Hire Group Targets Gulf Strategic Sectors With Targeted Credential Phishing",
+      "resume": "Cybersecurity researchers have disclosed details of an espionage-motivated threat cluster called TA393 that mainly singles out government, investment, and energy organizations in the United Arab Emirates and Saudi Arabia…",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-17",
+      "source": "The Hacker News",
+      "lien": "https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html"
+    },
+    {
+      "titre": "Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs",
+      "resume": "Attackers have exploited a critical flaw in Barracuda Email Security Gateway (ESG) appliances to gain root access, install persistent malicious files, and remove log entries, Barracuda said yesterday. The appliances filt…",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-17",
+      "source": "The Hacker News",
+      "lien": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html"
+    },
+    {
+      "titre": "To Me, My PHP Admins! Get Ready for a Critical Security Release Coming December 17",
+      "resume": "The maintainer of the PHP programming language issued an advisory on Wednesday announcing an upcoming critical security release. The security release, per the PHP Foundation, is scheduled for December 17, 2026, between 2…",
+      "categorie": "Cybersécurité",
+      "importance": "Moyen",
+      "date": "2026-12-17",
+      "source": "The Hacker News",
+      "lien": "https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html"
+    },
     {
       "titre": "Apple Vision Pro availability has reportedly dried up at most of Apple’s stores",
       "resume": "The Vision Pro is no longer available for pickup at nearly all of Apple's US stores, Bloomberg reports, signaling Apple may be \"scaling back\" and turning its attention to smart glasses instead. Apple was rumored to have …",
