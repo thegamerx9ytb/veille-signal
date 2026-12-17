@@ -1,6 +1,168 @@
 {
-  "lastUpdate": "2026-12-17T12:31:35.175877+00:00",
+  "lastUpdate": "2026-12-17T17:02:39.745553+00:00",
   "items": [
+    {
+      "titre": "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
+      "resume": "Today, I’m talking with Meredith Whittaker, president of the Signal Foundation, the nonprofit that oversees the encrypted messaging app Signal. Meredith is also the cofounder and chief advisor of the AI Now Institute, an…",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-17",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption"
+    },
+    {
+      "titre": "Spotify will let you stream your own uploaded music and podcast files anywhere",
+      "resume": "Spotify is rolling out a local files update on mobile and desktop for free and Premium users that lets you upload audio from your devices to the cloud so you can listen to it on other devices, like your phone, smart home…",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-17",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/entertainment/1058193/spotify-local-files-streaming-sharing"
+    },
+    {
+      "titre": "The Halide camera app is now faster at capturing photos",
+      "resume": "Lux Optics' Halide camera app for the iPhone and iPad just got a big speed boost when taking photos as part of an update to Halide Mark III released yesterday. Capturing photos using the app's Process Zero option that sk…",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-17",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/tech/1058134/slug-halide-mark-iii-update-faster-process-zero-capture-prora"
+    },
+    {
+      "titre": "The Fitbit Air and Fitbit Edge are both on sale for the first time",
+      "resume": "For anyone looking to track their fitness progress in the new year, the Fitbit Air and Fitbit Edge are now on sale for $89.99 and $149.99, respectively, marking the first discount we’ve seen on either fitness tracker. Yo…",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-17",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/gadgets/1057694/google-fitbit-air-edge-fitness-tracker-holiday-sale-2026-deals"
+    },
+    {
+      "titre": "Marathon Fusion wants to build a gold-spewing power plant, but first it plans to treat cancer",
+      "resume": "Marathon Fusion is pivoting to become a \"full-stack\" fusion startup. But to get there, it'll need a profitable market for its devices.",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-17",
+      "source": "TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/17/marathon-fusion-wants-to-build-a-gold-spewing-power-plant-but-first-it-plans-to-treat-cancer/"
+    },
+    {
+      "titre": "Readwise Books launches its all-in-one alternative to Kindle and Goodreads",
+      "resume": "The app lets book lovers track their reading across e-books, audiobooks, and physical books, while offering detailed reading stats and AI tools.",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-17",
+      "source": "TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/17/readwise-books-launches-its-all-in-one-alternative-to-kindle-and-goodreads/"
+    },
+    {
+      "titre": "Pool introduces ‘Sign in with Photos’ to give apps smarter access to your camera roll",
+      "resume": "The startup’s new developer tools let users share relevant photos and screenshots with apps without exposing their entire photo library.",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-17",
+      "source": "TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/17/pool-introduces-sign-in-with-photos-to-give-apps-smarter-access-to-your-camera-roll/"
+    },
+    {
+      "titre": "Lutnick testifies on Megaspeed delay as senators ask, ‘Who knew what and when?’",
+      "resume": "Commerce Secretary Howard Lutnick testifies before the Senate Banking Committee on the Nvidia scandal as senators press him on why Commerce delayed blacklisting Megaspeed despite four agencies urging action.",
+      "categorie": "Intelligence Artificielle",
+      "importance": "Moyen",
+      "date": "2026-12-17",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/"
+    },
+    {
+      "titre": "Frontier labs aren’t opening up AI chatbots for user safety testing",
+      "resume": "AI safety researchers say they can't determine if chatbots are safe for users' mental health without more access from frontier labs.",
+      "categorie": "Intelligence Artificielle",
+      "importance": "Moyen",
+      "date": "2026-12-17",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/"
+    },
+    {
+      "titre": "Pocket says it has sold 600k devices as it preps to launch an agent for work automation",
+      "resume": "Pocket currently has annualized, run-rate revenue of $200 million, up from $100 million earlier this year, and software counts for 30% to 40% of its revenue.",
+      "categorie": "Intelligence Artificielle",
+      "importance": "Moyen",
+      "date": "2026-12-17",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/"
+    },
+    {
+      "titre": "Hackers now exploit max-severity SAP NetWeaver flaw in attacks",
+      "resume": "Attackers are now exploiting a maximum-severity SAP NetWeaver vulnerability that lets them bypass authentication and impersonate other users. [...]",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-17",
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/"
+    },
+    {
+      "titre": "NemesIIS exploitation: From reconnaissance to ransomware",
+      "resume": "NemesIIS attacks have escalated from reconnaissance to ransomware deployment, highlighting the risks of returning compromised IIS servers to service. ThreatLocker examines how organizations can investigate potential comp…",
+      "categorie": "Cybersécurité",
+      "importance": "Critique",
+      "date": "2026-12-17",
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/"
+    },
+    {
+      "titre": "FTC seeks $1 billion Google settlement over children’s Gemini privacy",
+      "resume": "The Federal Trade Commission (FTC) is seeking a $1 billion settlement with Google over charges that it violated the Children's Online Privacy Protection Rule (COPPA) and the FTC Act. [...]",
+      "categorie": "Cybersécurité",
+      "importance": "Moyen",
+      "date": "2026-12-17",
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy/"
+    },
+    {
+      "titre": "PHP fixes two critical RCE flaws in Apache mod_php",
+      "resume": "The PHP development team has released security updates for multiple vulnerabilities, including two critical flaws that could allow unauthenticated attackers to remotely execute code on Apache web servers. [...]",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-17",
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/"
+    },
+    {
+      "titre": "Candiru-Linked WeChat Exploit Enabled Zero-Click Code Execution on Android via Friend Requests",
+      "resume": "A friend request that the recipient never accepted was enough to allow an attacker to run code inside WeChat for Android once the target later opened or switched back to the app. Researchers at the University of Toronto'…",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-17",
+      "source": "The Hacker News",
+      "lien": "https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html"
+    },
+    {
+      "titre": "AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical",
+      "resume": "A new algorithm for breaking elliptic curve cryptography, the signature math that secures Bitcoin, Ethereum, and much else online, went public this week. Its author says it is mostly the work of an AI, and that no human …",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-17",
+      "source": "The Hacker News",
+      "lien": "https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html"
+    },
+    {
+      "titre": "AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment",
+      "resume": "Cybersecurity researchers have disclosed details of a new software supply chain attack vector that enables attackers to potentially deliver malicious code into Fortune 500 companies through their artificial intelligence …",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-17",
+      "source": "The Hacker News",
+      "lien": "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html"
+    },
+    {
+      "titre": "PHP Patches 5 Critical Flaws, Including Decades-Old Command Execution Bugs in Its Apache Module",
+      "resume": "The PHP development team has fixed 15 security flaws across all supported versions of the language, five of them rated critical. Two of the five have been part of PHP's Apache module since 2003 and 2005, according to the…",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-17",
+      "source": "The Hacker News",
+      "lien": "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html"
+    },
     {
       "titre": "Google is limiting Search results for users who aren’t signed in",
       "resume": "Google is limiting access to Search for people who aren't signed into a Google account. As reported by Search Engine Roundtable, and confirmed by our own testing, Google Search users can now only access the first three p…",
