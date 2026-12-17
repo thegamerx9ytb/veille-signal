@@ -1,6 +1,132 @@
 {
-  "lastUpdate": "2026-12-17T17:02:39.745553+00:00",
+  "lastUpdate": "2026-12-17T20:53:48.211782+00:00",
   "items": [
+    {
+      "titre": "You can use Claude to dictate text in other apps and websites now",
+      "resume": "A new quick write beta feature in the Claude desktop app lets you have the AI type in text as you speak directly in other apps on Windows, Mac, and Linux, rather than copying over dictations from the Claude app. After tu…",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-17",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation"
+    },
+    {
+      "titre": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
+      "resume": "From guessing PINs and reading lips to reconstructing shredded documents and deciphering handwriting from the movement of a pen, OpenAI's latest flagship model appears to have an uncanny ability to uncover information ma…",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-17",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine"
+    },
+    {
+      "titre": "The latest MacBook Air is now as cheap as it was on Black Friday",
+      "resume": "Apple’s MacBook Neo might be tempting now that it’s on sale for $629 ($70 off), but if you need a little more power for the occasional photo or video editing project, now might be a good time to invest in the MacBook Air…",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-17",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/gadgets/1058340/apple-macbook-air-m5-neo-deal-sale"
+    },
+    {
+      "titre": "Hoto’s electric PixelDrive screwdriver is matching its lowest price to date",
+      "resume": "If you’re looking to expand your toolbox and tackle some projects over the holidays, Hoto’s rechargeable tools are discounted by up to 40 percent until December 24th. This includes the company’s excellent PixelDrive Cord…",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-17",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/gadgets/1058254/hoto-pixeldrive-electric-screwdriver-nex-playground-deal-sale"
+    },
+    {
+      "titre": "Google Finance lands on iPhone with a dedicated iOS app",
+      "resume": "The app lets users track and understand investments, create or modify portfolios, ask finance questions, and more.",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-17",
+      "source": "TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/17/google-finance-lands-on-iphone-with-a-dedicated-ios-app/"
+    },
+    {
+      "titre": "Mistral takes aim at China’s open AI dominance with two new models",
+      "resume": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
+      "categorie": "Intelligence Artificielle",
+      "importance": "Moyen",
+      "date": "2026-12-17",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/"
+    },
+    {
+      "titre": "Small pipes could be a big business—if Autofac can automate it",
+      "resume": "Venture capital&#8217;s push into industrial hardware tends to take a top-down approach: High-visbility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs dig into the nitty gr…",
+      "categorie": "Intelligence Artificielle",
+      "importance": "Moyen",
+      "date": "2026-12-17",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/"
+    },
+    {
+      "titre": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
+      "resume": "Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
+      "categorie": "Intelligence Artificielle",
+      "importance": "Moyen",
+      "date": "2026-12-17",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/"
+    },
+    {
+      "titre": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
+      "resume": "\"You realize how crazy this is,\" one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.",
+      "categorie": "Intelligence Artificielle",
+      "importance": "Moyen",
+      "date": "2026-12-17",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/"
+    },
+    {
+      "titre": "Germany sends Android device alerts to Keenadu malware victims",
+      "resume": "Germany's Federal Office for Information Security (BSI) has sinkholed the Keenadu Android backdoor communications and is using the malware itself to display pop-up warnings to users with infected devices. [...]",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-17",
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/"
+    },
+    {
+      "titre": "Redis suffers security breach exposing customer database backups",
+      "resume": "Redis has disclosed a security incident in which attackers gained unauthorized access to its development and software release infrastructure. [...]",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-17",
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/"
+    },
+    {
+      "titre": "Booking.com warns of third-party breach exposing ID verification data",
+      "resume": "Booking.com is warning about a data breach at a third-party identity verification service provider that exposed potentially sensitive personal information, including identification document data. [...]",
+      "categorie": "Cybersécurité",
+      "importance": "Critique",
+      "date": "2026-12-17",
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/"
+    },
+    {
+      "titre": "ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories",
+      "resume": "How much work does a hacker actually have to do these days? Less than you might think. Taking over an account can be a matter of seconds. Finding vulnerable servers has become a numbers game. And AI is getting rather goo…",
+      "categorie": "Cybersécurité",
+      "importance": "Moyen",
+      "date": "2026-12-17",
+      "source": "The Hacker News",
+      "lien": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html"
+    },
+    {
+      "titre": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
+      "resume": "A critical flaw in the JSON.parse() function built into Node.js 26 lets a remote attacker who can send JSON to an application crash it, no login needed. One privately reported exploit, reproduced by the Node.js project's…",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-17",
+      "source": "The Hacker News",
+      "lien": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html"
+    },
     {
       "titre": "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
       "resume": "Today, I’m talking with Meredith Whittaker, president of the Signal Foundation, the nonprofit that oversees the encrypted messaging app Signal. Meredith is also the cofounder and chief advisor of the AI Now Institute, an…",
