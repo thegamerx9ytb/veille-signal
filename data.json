@@ -1,6 +1,87 @@
 {
-  "lastUpdate": "2026-12-18T12:06:17.758723+00:00",
+  "lastUpdate": "2026-12-18T16:36:15.852430+00:00",
   "items": [
+    {
+      "titre": "The first live-action Zelda movie footage is coming next week",
+      "resume": "Nintendo has one big reveal in store for 2026. This morning the company announced that it's holding a Nintendo Direct presentation next week, and this one will be focused entirely on the live-action Legend of Zelda movie…",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-18",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/games/1059045/legend-of-zelda-movie-trailer-date"
+    },
+    {
+      "titre": "The Snap Specs are a disaster",
+      "resume": "In all my time using Snap's new augmented-reality Specs glasses, I thought I saw the future exactly once. I spent days trying to figure out why these glasses exist and why anyone would want to buy them, and got basically…",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-18",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/tech/1058099/snap-specs-review-ar-smart-glasses"
+    },
+    {
+      "titre": "007 First Light is getting a sequel",
+      "resume": "Hitman developer IO Interactive crafted a big hit with its take on James Bond, and now the game is getting a sequel. There aren't many details available yet, but the studio says it's making a follow-up to 007 First Light…",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-18",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/entertainment/1059072/007-first-light-sequel"
+    },
+    {
+      "titre": "Amazon’s latest streaming sticks are over 50 percent off right now",
+      "resume": "If your holiday plans include catching up on your favorite shows, you can pick up either of Amazon’s midrange streaming sticks for less than $30. Now through December 18th, Woot is selling the latest Fire TV Stick 4K Plu…",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-18",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/gadgets/1058639/amazon-fire-tv-stick-4k-plus-ozlo-sleepbuds-deal-sale"
+    },
+    {
+      "titre": "OpenAI adds live video chat to ChatGPT",
+      "resume": "The feature is powered by a new model called GPT-Live-1.2",
+      "categorie": "Intelligence Artificielle",
+      "importance": "Moyen",
+      "date": "2026-12-18",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/"
+    },
+    {
+      "titre": "Chatbots Are Your Frontline and Your Biggest Risk",
+      "resume": "AI chatbots can violate company policies, disclose sensitive information, and create regulatory risks even when interacting with well-intentioned users. Anaconda explains why organizations need automated security testing…",
+      "categorie": "Cybersécurité",
+      "importance": "Moyen",
+      "date": "2026-12-18",
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/"
+    },
+    {
+      "titre": "How to Prove Your AI Guardrails Stop Real Attacks",
+      "resume": "Security teams test their firewalls, EDR systems, and email gateways on a schedule, because experience has taught them that a configured control is not necessarily an effective one. The controls around AI applications ha…",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-18",
+      "source": "The Hacker News",
+      "lien": "https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html"
+    },
+    {
+      "titre": "Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors",
+      "resume": "A suspected Iranian cyber espionage campaign has leveraged fake Atlantic Council and CBS News pages to host macOS and Windows backdoors, according to new findings from Iru. It's assessed that the goal of the campaign is …",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-18",
+      "source": "The Hacker News",
+      "lien": "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html"
+    },
+    {
+      "titre": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
+      "resume": "Flaws in the LiteLLM proxy could let a caller with any valid key take full administrative control of the gateway and read the secrets it holds, including AI provider keys and its master key, the project's maintainers dis…",
+      "categorie": "Cybersécurité",
+      "importance": "Moyen",
+      "date": "2026-12-18",
+      "source": "The Hacker News",
+      "lien": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html"
+    },
     {
       "titre": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
       "resume": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby residents with higher e…",
