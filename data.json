@@ -1,6 +1,78 @@
 {
-  "lastUpdate": "2026-12-18T16:36:15.852430+00:00",
+  "lastUpdate": "2026-12-18T20:55:00.308206+00:00",
   "items": [
+    {
+      "titre": "Vampire Survivors’ new ‘time-waster’ party spinoff is free until Sunday",
+      "resume": "Vampire Survivors developer Poncle's next title is Vampire Party, a party game with a retro style where you throw rocks at your opponents. It's out now on Steam, and you can get it for free until December 18th at 11AM ET…",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-18",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/games/1059335/vampire-survivors-party-poncle"
+    },
+    {
+      "titre": "AdvancedMD takes healthcare software used by 65,000 providers offline over a ‘security concern’",
+      "resume": "The outage, now in its second day, has disrupted access to patient records, electronic prescribing, telehealth, scheduling, and billing.",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-18",
+      "source": "TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/"
+    },
+    {
+      "titre": "TechCrunch’s 2027 event calendar features Austin, Miami, NYC, and more along the road to Disrupt",
+      "resume": "In 2027, all roads will lead to Disrupt, as we gather founders, innovators, and investors across a wider range of cities than we have in years.",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-18",
+      "source": "TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/18/techcrunchs-2027-event-calendar-features-austin-miami-nyc-and-more-along-the-road-to-disrupt/"
+    },
+    {
+      "titre": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+      "resume": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
+      "categorie": "Intelligence Artificielle",
+      "importance": "Moyen",
+      "date": "2026-12-18",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/"
+    },
+    {
+      "titre": "Side-channel attack could leak 1Password vault data to any site",
+      "resume": "A vulnerability in the 1Password browser extension, in its default configuration, could leak email addresses, users' names, and credit card data to any website users visit with their password vault is unlocked. [...]",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-18",
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/"
+    },
+    {
+      "titre": "Polish energy giants hit by cyberattacks disrupting gas station sales",
+      "resume": "Two major Polish energy firms, Orlen and Tauron, have been hit by cyberattacks that disrupted operations and may have compromised data. [...]",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-18",
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/"
+    },
+    {
+      "titre": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
+      "resume": "Mitel on Thursday confirmed that threat actors are exploiting eight vulnerabilities in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI), days after it released an updated hardening script to help custom…",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-18",
+      "source": "The Hacker News",
+      "lien": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html"
+    },
+    {
+      "titre": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
+      "resume": "ClickFix social engineering lures served on compromised WordPress sites and delivered via the KongTuke traffic distribution system (TDS) are being used to deploy a new Rust-based backdoor called SUOMIRAT. \"SUOMIRAT is de…",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-18",
+      "source": "The Hacker News",
+      "lien": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html"
+    },
     {
       "titre": "The first live-action Zelda movie footage is coming next week",
       "resume": "Nintendo has one big reveal in store for 2026. This morning the company announced that it's holding a Nintendo Direct presentation next week, and this one will be focused entirely on the live-action Legend of Zelda movie…",
