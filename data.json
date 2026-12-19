@@ -1,6 +1,60 @@
 {
-  "lastUpdate": "2026-12-19T15:40:15.297043+00:00",
+  "lastUpdate": "2026-12-19T20:00:20.236471+00:00",
   "items": [
+    {
+      "titre": "The year AI got better, and the backlash got worse",
+      "resume": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to age…",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-19",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review"
+    },
+    {
+      "titre": "The Verge’s 2026 holiday gift guide for kids",
+      "resume": "Buying a great gift for a friend or loved one can be tricky, but kids can be even harder. Toy and game trends change far too often, and with so many age ranges and play styles to consider, finding a holiday gift that wil…",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-19",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/gadgets/1056926/best-gifts-for-kids-2026"
+    },
+    {
+      "titre": "These are our favorite on-sale gifts you can still grab ahead of Christmas",
+      "resume": "With Christmas around the corner and Black Friday behind us, you might think you’ve missed your chance to snag a deal on a would-be holiday gift. Fortunately, that’s not the case. Many of our favorite gifts are getting s…",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-19",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026"
+    },
+    {
+      "titre": "The best gadgets to make traveling easier this holiday season",
+      "resume": "Traveling can be stressful and exhausting, especially long-haul flights or roadtrips, but having the right gadgets and accessories can make any journey more comfortable and convenient.",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-19",
+      "source": "TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/19/the-best-gadgets-to-make-traveling-easier-this-holiday-season/"
+    },
+    {
+      "titre": "The Xteink X4 Classic is a great mini-reader, but it’s not really distraction-free",
+      "resume": "For the $59 it's selling for right now, the X4 Classic packs quite the punch, but beware the allure of its app store.",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-19",
+      "source": "TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/19/the-xteink-x4-classic-is-a-great-mini-reader-but-its-not-really-distraction-free/"
+    },
+    {
+      "titre": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
+      "resume": "Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on issues in OpenAI's Codex and Anthropic's C…",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-19",
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/"
+    },
     {
       "titre": "Our favorite Installer things of 2026",
       "resume": "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old editions at the Installer homepage.) This we…",
