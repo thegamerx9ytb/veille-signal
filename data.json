@@ -1,6 +1,42 @@
 {
-  "lastUpdate": "2026-12-20T11:43:52.651526+00:00",
+  "lastUpdate": "2026-12-20T15:56:05.490526+00:00",
   "items": [
+    {
+      "titre": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+      "resume": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of grou…",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-20",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem"
+    },
+    {
+      "titre": "The US is supercharging car dependency",
+      "resume": "This is The Stepback, a weekly newsletter breaking down one essential story from the tech world. For more on the costs of car ownership, follow Andrew J. Hawkins. The Stepback arrives in our subscribers' inboxes on Sunda…",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-20",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/column/1057494/car-dependency-trump-mass-transit"
+    },
+    {
+      "titre": "Sonos’ original Ace headphones are a great buy at $120 off",
+      "resume": "The best Sonos headphones you can buy are the $449 Ace Ultra. They feature stellar sound and improved noise cancellation, but their standout feature is Wi-Fi audio streaming. Their ability to pull audio over Wi-Fi from m…",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-20",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/gadgets/1059387/sonos-ace-noise-canceling-headphones-holiday-2026-deal-sale"
+    },
+    {
+      "titre": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
+      "resume": "A hacker has been sentenced to 100 months in prison for working with a Russian state-sponsored attack group to breach and disrupt systems at oil and gas infrastructure facilities in the United States. [...]",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-20",
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/"
+    },
     {
       "titre": "Kathy Hochul’s veto looks like good news for NYC surveillance pricing ban",
       "resume": "NYC passed a separate ban on December 12.",
