@@ -1,6 +1,150 @@
 {
-  "lastUpdate": "2026-12-21T14:27:57.270053+00:00",
+  "lastUpdate": "2026-12-21T20:02:28.743851+00:00",
   "items": [
+    {
+      "titre": "More Xbox Elite 3 controller leaks reveal customizable faceplates",
+      "resume": "New leaks of Microsoft's upcoming Xbox Elite 3 controller reveal an easy way to customize the gamepad. Three renders of the Elite 3 shared to Windows Central by \"verified sources unauthorized to share Microsoft's plans\" …",
+      "categorie": "Technologie",
+      "importance": "Élevé",
+      "date": "2026-12-21",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/tech/1060167/microsoft-xbox-elite-3-controller-gamepad-leak-customizable-faceplate"
+    },
+    {
+      "titre": "Coinbase customers’ identity verification data was exposed in a data breach",
+      "resume": "Hackers accessed Coinbase customers' personal data stored by a third-party identity verification provider, including names, birth dates, and government ID numbers, and the company is warning that the exposed data could b…",
+      "categorie": "Technologie",
+      "importance": "Critique",
+      "date": "2026-12-21",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/tech/1060239/coinbase-data-breach-au10tix"
+    },
+    {
+      "titre": "The Kindle Paperwhite is still on sale for an all-time low ahead of Christmas",
+      "resume": "With Christmas just days away, it’s getting harder to find gifts on sale that’ll actually arrive by Friday, December 25th. Thankfully, some of our favorite gadgets are still on sale, including Amazon’s newest Kindle Pape…",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-21",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/gadgets/1060237/amazon-kindle-paperwhite-13th-gen-holiday-2026-deal-sale"
+    },
+    {
+      "titre": "Anthropic debuts new models with controversial restrictions on AI research",
+      "resume": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\" But the biggest news about the model releases was…",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-21",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions"
+    },
+    {
+      "titre": "Proton takes on Google Translate with a privacy-focused translation service",
+      "resume": "The AI-powered service translates text, images, and documents across 75 languages without retaining users' content or using it to train AI models.",
+      "categorie": "Intelligence Artificielle",
+      "importance": "Moyen",
+      "date": "2026-12-21",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/"
+    },
+    {
+      "titre": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+      "resume": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test.",
+      "categorie": "Intelligence Artificielle",
+      "importance": "Moyen",
+      "date": "2026-12-21",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/"
+    },
+    {
+      "titre": "Another AI employee leaves Google over frontier pacing concerns",
+      "resume": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mechanisms risk becoming …",
+      "categorie": "Intelligence Artificielle",
+      "importance": "Moyen",
+      "date": "2026-12-21",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/"
+    },
+    {
+      "titre": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+      "resume": "Pricing will remain the same for both models.",
+      "categorie": "Intelligence Artificielle",
+      "importance": "Moyen",
+      "date": "2026-12-21",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/"
+    },
+    {
+      "titre": "Why Infostealer-Stolen Passwords Outlive the Infection",
+      "resume": "Passwords stolen by infostealers can remain usable for months or even years after the original infection has been remediated. Specops Software examines why these credentials pose a lasting threat and how organizations ca…",
+      "categorie": "Cybersécurité",
+      "importance": "Moyen",
+      "date": "2026-12-21",
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/why-infostealer-stolen-passwords-outlive-the-infection/"
+    },
+    {
+      "titre": "Coinbase discloses vendor data breach exposing KYC verification info",
+      "resume": "Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers who hacked identity verification service provider AU10TIX stole some of its customers' KYC (Know Your Customer) verification information.…",
+      "categorie": "Cybersécurité",
+      "importance": "Critique",
+      "date": "2026-12-21",
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/"
+    },
+    {
+      "titre": "LastPass warns of new phishing attacks targeting master passwords",
+      "resume": "LastPass is warning users about a phishing campaign that targets master passwords and multi-factor authentication (MFA) codes through messages posing as security notifications. [...]",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-21",
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/"
+    },
+    {
+      "titre": "AI-powered ARTEX attacks target US chipmakers, federal agencies",
+      "resume": "An operation believed to serve China's interests is using the ARTEX offensive framework to target U.S. semiconductor makers, federal organizations, and media entities. [...]",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-21",
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/"
+    },
+    {
+      "titre": "Suspected Silver Fox Hackers Target Belarus With ValleyRAT in Telegram Phishing Attacks",
+      "resume": "A threat actor known for primarily attacking Asian countries and Russia has been observed targeting Belarus, suggesting a possible expansion of the group's victimology footprint. The activity, observed by Russian securit…",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-21",
+      "source": "The Hacker News",
+      "lien": "https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html"
+    },
+    {
+      "titre": "Researcher Chains RCS Attachment Flaw to Zero-Click Code Execution in Google Messages",
+      "resume": "A flaw in Google Messages could let an attacker run code inside the app on an Android phone through RCS messages, without the phone's owner tapping or opening anything, security researcher Gabriele Digregorio has shown. …",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-21",
+      "source": "The Hacker News",
+      "lien": "https://thehackernews.com/2026/12/researcher-chains-rcs-attachment-flaw.html"
+    },
+    {
+      "titre": "ShinyHunters Suspect Accused of Plotting to Kill Former Google Researcher and Ex-Group Member",
+      "resume": "A suspected ShinyHunters hacker tried to have two people killed, Dutch prosecutors said in court today: a researcher who investigated the data theft group at Google, and one of the group's own former members. They named …",
+      "categorie": "Cybersécurité",
+      "importance": "Moyen",
+      "date": "2026-12-21",
+      "source": "The Hacker News",
+      "lien": "https://thehackernews.com/2026/12/shinyhunters-suspect-accused-of.html"
+    },
+    {
+      "titre": "Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365",
+      "resume": "Ivanti has suspended its cloud-hosted IT Service Management (ITSM) service after attackers accessed a database of credentials that customers shared with the platform, the company said in a customer advisory. Credentials …",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-21",
+      "source": "The Hacker News",
+      "lien": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html"
+    },
     {
       "titre": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
       "resume": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was \"miscon…",
