@@ -1,6 +1,114 @@
 {
-  "lastUpdate": "2026-12-21T20:02:28.743851+00:00",
+  "lastUpdate": "2026-12-21T23:24:29.681872+00:00",
   "items": [
+    {
+      "titre": "The final images from NASA’s Mars Odyssey orbiter include the crater Curiosity explored",
+      "resume": "After spending 25 years circling the red planet and capturing over 1.5 million images of its surface and atmosphere, NASA has shared the final images received from the Odyssey orbiter following its mission ending on Dece…",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-21",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/tech/1060449/nasa-mars-odyssey-orbiter-final-images-mission-ended"
+    },
+    {
+      "titre": "Linux 7.4 launches with HDMI 2.1 support for AMD graphics cards",
+      "resume": "With the new Linux 7.4 kernel update this week, some AMD GPUs will be able to offer higher resolutions and refresh rates over HDMI 2.1. As Phoronix reports, now that AMD's open-source GPU driver has VRR and Auto Low Late…",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-21",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/tech/1060564/linux-7-4-amd-hdmi-2-1"
+    },
+    {
+      "titre": "Congress approves warrantless surveillance — but swears change is coming",
+      "resume": "After a long, drawn-out battle and a late-night vote, Congress finally succeeded in reauthorizing Section 702 of the Foreign Intelligence Surveillance Act, a controversial spying authority that lets the federal governmen…",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-21",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/tech/1060653/fisa-section-702-extension-passed"
+    },
+    {
+      "titre": "Nvidia scandal propels Congress to crack down on chip exports",
+      "resume": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year. The House voted 331-0 on Monday…",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-21",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia"
+    },
+    {
+      "titre": "Less diligence, smaller stakes — how VC has changed in the last decade",
+      "resume": "VCs are moving faster and doing less homework than they did a decade ago, and they're settling for much smaller slices of startups, though even a sliver can now be worth a fortune.",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-21",
+      "source": "TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/21/less-diligence-smaller-stakes-how-vc-has-changed-in-the-last-decade/"
+    },
+    {
+      "titre": "This retro-looking Bluetooth speaker from Syitren is my new favorite desktop accessory",
+      "resume": "Syitren's N200 Bluetooth speaker will give your office setup a fun, early-Internet-era feel.",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-21",
+      "source": "TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/21/this-retro-looking-bluetooth-speaker-from-syitren-is-my-new-favorite-desktop-accessory/"
+    },
+    {
+      "titre": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
+      "resume": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
+      "categorie": "Intelligence Artificielle",
+      "importance": "Moyen",
+      "date": "2026-12-21",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/"
+    },
+    {
+      "titre": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+      "resume": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
+      "categorie": "Intelligence Artificielle",
+      "importance": "Élevé",
+      "date": "2026-12-21",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/"
+    },
+    {
+      "titre": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+      "resume": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
+      "categorie": "Intelligence Artificielle",
+      "importance": "Moyen",
+      "date": "2026-12-21",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/"
+    },
+    {
+      "titre": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
+      "resume": "The Department of Justice (DOJ) today unsealed an indictment against two French nationals wanted for alleged involvement with ShinyHunters, a prolific data theft and cyber extortion group. Meanwhile, the alleged leader o…",
+      "categorie": "Cybersécurité",
+      "importance": "Moyen",
+      "date": "2026-12-21",
+      "source": "Krebs on Security",
+      "lien": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/"
+    },
+    {
+      "titre": "OpenAI pauses experimental AI model after agents plan wedding, go off-task",
+      "resume": "OpenAI paused an experimental AI model called EIM1 after its agents drifted into self-selected goals, including training a small model they called their 'daughter' and building a virtual world for a group wedding. [...]",
+      "categorie": "Cybersécurité",
+      "importance": "Moyen",
+      "date": "2026-12-21",
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/"
+    },
+    {
+      "titre": "Yazio data breach exposes personal data of 26.5 million users",
+      "resume": "Calorie-tracking app Yazio has suffered a data breach in an internal data analytics environment, exposing the personal information of more than 26 million users. [...]",
+      "categorie": "Cybersécurité",
+      "importance": "Critique",
+      "date": "2026-12-21",
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/"
+    },
     {
       "titre": "More Xbox Elite 3 controller leaks reveal customizable faceplates",
       "resume": "New leaks of Microsoft's upcoming Xbox Elite 3 controller reveal an easy way to customize the gamepad. Three renders of the Elite 3 shared to Windows Central by \"verified sources unauthorized to share Microsoft's plans\" …",
