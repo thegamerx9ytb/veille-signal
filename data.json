@@ -1,6 +1,132 @@
 {
-  "lastUpdate": "2026-12-20T20:23:58.256710+00:00",
+  "lastUpdate": "2026-12-21T14:27:57.270053+00:00",
   "items": [
+    {
+      "titre": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+      "resume": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was \"miscon…",
+      "categorie": "Technologie",
+      "importance": "Élevé",
+      "date": "2026-12-21",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift"
+    },
+    {
+      "titre": "We’re getting a Halo movie and Warcraft TV series",
+      "resume": "Halo and Warcraft are the latest video game franchises set to be adapted for TV and movie theater screens, as part of an expanded partnership between Microsoft's Xbox division and Skydance. Not much is currently known ab…",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-21",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/entertainment/1060075/microsoft-skydance-halo-movie-warcraft-tv-series"
+    },
+    {
+      "titre": "When we look at AI all we see is ourselves",
+      "resume": "Most of the time, when people talk about AI, the only thing they see is themselves. It is why Mark Zuckerberg imagines automating his personal and family life; why Dario Amodei and Sam Altman imagine a god-machine that, …",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-21",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know"
+    },
+    {
+      "titre": "Instinct is the first AI agent given access to Amazon listings",
+      "resume": "Instinct has forged a partnership with Amazon that allows its AI agent to include Amazon listings in product recommendations. That makes Instinct the first third-party personal AI assistant to offer an approved Amazon sh…",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-21",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration"
+    },
+    {
+      "titre": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+      "resume": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
+      "categorie": "Intelligence Artificielle",
+      "importance": "Moyen",
+      "date": "2026-12-21",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/"
+    },
+    {
+      "titre": "Critical Keycloak flaw reportedly exploited to hijack accounts",
+      "resume": "A critical Keycloak authentication bypass vulnerability is reportedly being exploited in attacks, allowing threat actors to take over user accounts, including administrators' accounts, without knowing their passwords or …",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-21",
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/"
+    },
+    {
+      "titre": "European railway operator Eurostar discloses data breach",
+      "resume": "Eurostar, the operator of the largest high-speed rail network in Western Europe, disclosed a data breach after hackers stole the information of an undisclosed number of customers. [...]",
+      "categorie": "Cybersécurité",
+      "importance": "Critique",
+      "date": "2026-12-21",
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/"
+    },
+    {
+      "titre": "Nestlé data breach exposed information of 1 million accounts",
+      "resume": "Breach notification service Have I Been Pwned (HIBP) says attackers who breached the systems of Swiss food and beverage giant Nestlé stole the email addresses and other personal information of more than 1 million account…",
+      "categorie": "Cybersécurité",
+      "importance": "Critique",
+      "date": "2026-12-21",
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/"
+    },
+    {
+      "titre": "Your Post-Quantum Migration Needs Five Deadlines",
+      "resume": "Your post-quantum deadline is not 2030. NIST says it will set an earlier date, and Chrome has already set one for March 15, 2027. Both moves followed a week of AI-driven cryptography news. On Nov. 30, Anthropic published…",
+      "categorie": "Cybersécurité",
+      "importance": "Moyen",
+      "date": "2026-12-21",
+      "source": "The Hacker News",
+      "lien": "https://thehackernews.com/2026/12/your-post-quantum-migration-needs-five.html"
+    },
+    {
+      "titre": "Investment Scam Spreads Android Rooting and iOS Malware Targeting 150+ Crypto Wallet Apps",
+      "resume": "Cybersecurity researchers have disclosed details of two different mobile malware families that are distributed through a fraudulent online investment platform named AuroraEx. The threat leads to the deployment of GhostBr…",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-21",
+      "source": "The Hacker News",
+      "lien": "https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html"
+    },
+    {
+      "titre": "Attackers Run Malicious Code in Gemini CLI and Other Builds via Unmerged Pull Requests",
+      "resume": "Pull requests that nobody merged ran attacker code in the builds of Gemini CLI, Genesis, tRPC, and other open-source projects late last week, researchers found, and a near-identical wave followed yesterday. The clearest …",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-21",
+      "source": "The Hacker News",
+      "lien": "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html"
+    },
+    {
+      "titre": "Nearly 5,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
+      "resume": "Thousands of fake skills for AI coding agents have flooded skills.sh, a skill directory credited to Vercel, software supply chain security company JFrog said today. The campaign is built to install an information stealer…",
+      "categorie": "Cybersécurité",
+      "importance": "Moyen",
+      "date": "2026-12-21",
+      "source": "The Hacker News",
+      "lien": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html"
+    },
+    {
+      "titre": "US Senate passes new chip export controls",
+      "resume": "The House could take up the bill on Monday.",
+      "categorie": "Intelligence Artificielle",
+      "importance": "Moyen",
+      "date": "2026-12-20",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/"
+    },
+    {
+      "titre": "‘Dune’ director says ‘there’s no AI in the film’",
+      "resume": "\"If it replaces human creativity, then there's a problem.\"",
+      "categorie": "Intelligence Artificielle",
+      "importance": "Moyen",
+      "date": "2026-12-20",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/"
+    },
     {
       "titre": "The Verge’s 2026 holiday gift guide",
       "resume": "Gift-giving isn't just about grabbing something solid under a determined spending limit. It's an expression of love, a way to show someone how well you really know them. That doesn't mean you have to do it all on your ow…",
