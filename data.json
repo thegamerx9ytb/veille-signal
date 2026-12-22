@@ -1,6 +1,123 @@
 {
-  "lastUpdate": "2026-12-21T23:24:29.681872+00:00",
+  "lastUpdate": "2026-12-22T13:36:46.522214+00:00",
   "items": [
+    {
+      "titre": "The danger in Surprise",
+      "resume": "Cali Overs was on a school bus when she learned a detention center was coming to town. Overs, then a senior at Dysart High School, and her classmates in Surprise, Arizona, were on their way to a statewide student council…",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-22",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/policy/1060194/surprise-arizona-ice-detention-center-warehouse"
+    },
+    {
+      "titre": "The Arc browser is dead. It’s also everywhere",
+      "resume": "There are two important things to understand about Arc, the web browser that is officially going out of service this week after more than five years in development. First, it was a beloved browser with a dedicated group …",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-22",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/tech/1060746/arc-browser-shutdown-alternatives-legacy"
+    },
+    {
+      "titre": "Xbox is down, stopping users from signing in and playing games",
+      "resume": "Xbox Live is currently experiencing a \"major\" outage that's leaving players unable to sign into their accounts and play games. The issue was first reported at around 5:30AM ET according to the Xbox support page, with rep…",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-22",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/games/1060896/xbox-live-down-outage-sign-in-issues"
+    },
+    {
+      "titre": "Google admits AI search is making ‘far fewer people’ visit websites",
+      "resume": "Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they're sourcing information from. In a now-deleted Google Cloud blog post, published on December 15th and spot…",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-22",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites"
+    },
+    {
+      "titre": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
+      "resume": "Meta’s Muse faces an antitrust challenge in India just days after its debut.",
+      "categorie": "Intelligence Artificielle",
+      "importance": "Moyen",
+      "date": "2026-12-22",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/"
+    },
+    {
+      "titre": "US charges ShinyHunters members with operating BreachForums hacker forum",
+      "resume": "The US Department of Justice announced charges against two French nationals for their involvement in the ShinyHunters extortion group and for operating the BreachForums cybercrime forum. [...]",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-22",
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/"
+    },
+    {
+      "titre": "Apple patches MobileBackup zero-day flaw exploited in attacks",
+      "resume": "Apple has released security updates to fix a high-severity zero-day flaw exploited in \"extremely sophisticated\" targeted attacks against iOS devices. [...]",
+      "categorie": "Cybersécurité",
+      "importance": "Critique",
+      "date": "2026-12-22",
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/"
+    },
+    {
+      "titre": "Ivanti shuts down ITSM cloud services after AI-driven cyberattack",
+      "resume": "Ivanti suspended all IT Service Management (ITSM) cloud environments on Monday to respond to an AI-powered cyberattack that first affected the Washington (WAZ) data center region. [...]",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-22",
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/"
+    },
+    {
+      "titre": "Archetyp dark web marketplace admin gets nine years in prison",
+      "resume": "The founder of Archetyp Market, the world's largest dark web drug marketplace before its shutdown in June 2025, was sentenced to nine years in prison in Germany on Thursday. [...]",
+      "categorie": "Cybersécurité",
+      "importance": "Moyen",
+      "date": "2026-12-22",
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/archetyp-dark-web-marketplace-admin-gets-nine-years-in-prison/"
+    },
+    {
+      "titre": "U.S. Unseals ShinyHunters Indictment Over Alleged Hacks of More Than 60 Companies",
+      "resume": "The U.S. Department of Justice (DoJ) on Monday unsealed an indictment revealing the identities of two members of the notorious ShinyHunters hacking and extortion group. The indictment, originally returned in December 202…",
+      "categorie": "Cybersécurité",
+      "importance": "Moyen",
+      "date": "2026-12-22",
+      "source": "The Hacker News",
+      "lien": "https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html"
+    },
+    {
+      "titre": "OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access",
+      "resume": "OpenWrt released version 25.12.7 this week to fix a critical flaw that lets anyone able to reach a router's web interface run commands as root without logging in, the project said. The flaw is in uhttpd, the web server e…",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-22",
+      "source": "The Hacker News",
+      "lien": "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html"
+    },
+    {
+      "titre": "Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym",
+      "resume": "Shanghai-based cybersecurity and AI security firm Tophant Technology has detailed the technical architecture and dual-use safeguards behind MopMonk-DS-1.0-Preview—a domain-specific large language model developed by its M…",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-22",
+      "source": "The Hacker News",
+      "lien": "https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html"
+    },
+    {
+      "titre": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities",
+      "resume": "Anthropic and OpenAI unveiled new artificial intelligence (AI) models with strong cybersecurity capabilities, days after Google released Gemini Titanium, its new frontier cybersecurity model. Anthropic, which unveiled Cl…",
+      "categorie": "Cybersécurité",
+      "importance": "Moyen",
+      "date": "2026-12-22",
+      "source": "The Hacker News",
+      "lien": "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html"
+    },
     {
       "titre": "The final images from NASA’s Mars Odyssey orbiter include the crater Curiosity explored",
       "resume": "After spending 25 years circling the red planet and capturing over 1.5 million images of its surface and atmosphere, NASA has shared the final images received from the Odyssey orbiter following its mission ending on Dece…",
