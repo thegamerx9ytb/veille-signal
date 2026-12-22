@@ -1,6 +1,114 @@
 {
-  "lastUpdate": "2026-12-22T13:36:46.522214+00:00",
+  "lastUpdate": "2026-12-22T17:49:25.006137+00:00",
   "items": [
+    {
+      "titre": "Hyrule comes to life in the first Legend of Zelda movie trailer",
+      "resume": "Nintendo is capping off The Legend of Zelda's 40th anniversary in a big way: Today, the company released the very first trailer for the upcoming live-action film. The trailer included sweeping looks at the realm of Hyrul…",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-22",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/entertainment/1060930/the-legend-of-zelda-movie-trailer"
+    },
+    {
+      "titre": "Cheap stuff that doesn’t suck, take 4",
+      "resume": "We live in a world where there’s no shortage of inexpensive goods. Much of it is bad, but some of it isn’t. In fact, some of it is just fantastic. While we don’t deliberately seek out cheap stuff here at The Verge, it of…",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-22",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/gadgets/1059105/cheap-gadgets-tech-under-50-controllers-chargers-bluetooth-trackers"
+    },
+    {
+      "titre": "FTC sues Roblox for allegedly misleading parents about child safety",
+      "resume": "The FTC filed a lawsuit with Pennsylvania and Utah on Monday against Roblox and its CEO, David Baszucki, for allegedly engaging in deceptive trade practices, deceiving parents about its safety features, and failing to pr…",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-22",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/policy/1060985/roblox-ftc-child-safety-lawsuit"
+    },
+    {
+      "titre": "Amazon is now knocking more than 80 percent off select streaming services",
+      "resume": "Whether you’re in the mood for a cheesy Christmas movie marathon or need to keep the kids entertained over winter break, Amazon’s Digital Deals Week event has you covered. Now through January 2nd, Amazon is taking up to …",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-22",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/gadgets/1059690/amazon-prime-video-digital-deals-week-2026-amc-crunchyroll-starz-deal-sale"
+    },
+    {
+      "titre": "FTC sues Roblox for allegedly deceiving parents about child safety",
+      "resume": "The lawsuit, filed in Utah federal court on Monday, alleges that Roblox misled parents about their ability to prevent their children from connecting with adults and sexual predators.",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-22",
+      "source": "TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/22/ftc-sues-roblox-for-allegedly-deceiving-parents-about-child-safety/"
+    },
+    {
+      "titre": "Uber and WeRide expand self-driving vehicle partnership to London",
+      "resume": "WeRide is expected to bring its GXR autonomous vehicles to London in the coming weeks.",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-22",
+      "source": "TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/22/uber-and-weride-expand-self-driving-vehicle-partnership-to-london/"
+    },
+    {
+      "titre": "Are we in the middle of the next crypto war?",
+      "resume": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a longstanding fight over who controls encryption.",
+      "categorie": "Intelligence Artificielle",
+      "importance": "Moyen",
+      "date": "2026-12-22",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/"
+    },
+    {
+      "titre": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
+      "resume": "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family.",
+      "categorie": "Intelligence Artificielle",
+      "importance": "Moyen",
+      "date": "2026-12-22",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/"
+    },
+    {
+      "titre": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+      "resume": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
+      "categorie": "Intelligence Artificielle",
+      "importance": "Moyen",
+      "date": "2026-12-22",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/"
+    },
+    {
+      "titre": "USPS confirms cyberattack after 'The Cabal' claims data theft",
+      "resume": "The United States Postal Service (USPS) has confirmed a cybersecurity incident after a data theft extortion group known as The Cabal claimed to have stolen customer, employee, and financial data from the agency. [...]",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-22",
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/"
+    },
+    {
+      "titre": "Vercel removes 9,100 malicious AI skills stealing Windows credentials",
+      "resume": "Threat actors flooded the top of Vercel's skills.sh rankings with thousands of malicious AI agent skills designed to deliver Windows malware that steals browser data, cryptocurrency wallets, and Steam and Roblox sessions…",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-22",
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/"
+    },
+    {
+      "titre": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
+      "resume": "Cybersecurity researchers have disclosed a software supply chain attack targeting PyMilvus, the official Python SDK for Zilliz's open-source Milvus vector database.&nbsp; According to reports from Aikido, Endor Labs, JFr…",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-22",
+      "source": "The Hacker News",
+      "lien": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html"
+    },
     {
       "titre": "The danger in Surprise",
       "resume": "Cali Overs was on a school bus when she learned a detention center was coming to town. Overs, then a senior at Dysart High School, and her classmates in Surprise, Arizona, were on their way to a statewide student council…",
