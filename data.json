@@ -1,6 +1,96 @@
 {
-  "lastUpdate": "2026-12-23T17:42:46.950628+00:00",
+  "lastUpdate": "2026-12-23T21:47:28.808639+00:00",
   "items": [
+    {
+      "titre": "The Kobo Libra Colour is a great Kindle alternative that’s $30 off today",
+      "resume": "Whether you’re looking for something to keep you entertained on a long flight or you’re resolved to read more in the new year, the Kobo Libra Colour is one of the more versatile e-readers you can buy. Right now, the exce…",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-23",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/gadgets/1062176/kobo-libra-colour-e-reader-holiday-2026-deal-sale"
+    },
+    {
+      "titre": "Tesla delivers first steering-wheel-less Cybercab to private buyer",
+      "resume": "A Tesla Cybercab drove itself to real estate agent Matt Holm's home in Austin, Texas today, in what the company is calling the first delivery of a fully driverless vehicle to a private buyer. By driving itself from the G…",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-23",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet"
+    },
+    {
+      "titre": "SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse’",
+      "resume": "Without providing answers about whether it was Elon Musk, who tweeted that \"Truth is the first casualty in war,\" or Donald Trump who made the call to change how Starlink worked in Ukraine, SpaceX has provided some clarif…",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-23",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown"
+    },
+    {
+      "titre": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+      "resume": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
+      "categorie": "Technologie",
+      "importance": "Élevé",
+      "date": "2026-12-23",
+      "source": "TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/"
+    },
+    {
+      "titre": "Tesla delivers its first Cybercab to a private customer",
+      "resume": "The delivery marks the company's first sale of its two-seater robotaxi that lacks a steering wheel or pedals to a private customer, despite an ongoing federal investigation into whether the vehicle meets safety standards…",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-23",
+      "source": "TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/"
+    },
+    {
+      "titre": "Inside Anthropic, AI agents run the show and humans try to catch up",
+      "resume": "Anthropic, the first publicly-traded AI company is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the fr…",
+      "categorie": "Intelligence Artificielle",
+      "importance": "Moyen",
+      "date": "2026-12-23",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/"
+    },
+    {
+      "titre": "W3C resets all account passwords after hackers breach its systems",
+      "resume": "The World Wide Web Consortium (W3C) disclosed a security breach that exposed account credentials, internal databases, emails, confidential documents, and source code. [...]",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-23",
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/"
+    },
+    {
+      "titre": "Australian agencies pause online services over holidays to thwart hackers",
+      "resume": "Several Australian federal agencies are taking some online services offline over the Christmas and New Year holidays as a cybersecurity precaution. [...]",
+      "categorie": "Cybersécurité",
+      "importance": "Moyen",
+      "date": "2026-12-23",
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/"
+    },
+    {
+      "titre": "Casio says Yotpo breach exposed 1.35 million customer records",
+      "resume": "Casio confirmed that a data breach at its third-party service provider Yotpo exposed information belonging to its customers. [...]",
+      "categorie": "Cybersécurité",
+      "importance": "Critique",
+      "date": "2026-12-23",
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/"
+    },
+    {
+      "titre": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
+      "resume": "Anthropic on Tuesday released an updated version of its OSS Scanner tool, stating open-source maintainers fixed 21,337 vulnerabilities reported using the opt-in vulnerability scanner since it was launched in October 2026…",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-23",
+      "source": "The Hacker News",
+      "lien": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html"
+    },
     {
       "titre": "Pikmin 4 is one of Nintendo’s best Switch games, and it’s $20 off today",
       "resume": "Nintendo franchises like Zelda, Mario, Donkey Kong, and Metroid get plenty of well-deserved praise, but they&#8217;re not the only ones worth checking out. To this day, Pikmin 4 stands out as one of the best Nintendo Swi…",
