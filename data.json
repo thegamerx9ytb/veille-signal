@@ -1,6 +1,123 @@
 {
-  "lastUpdate": "2026-12-23T13:13:29.251149+00:00",
+  "lastUpdate": "2026-12-23T17:42:46.950628+00:00",
   "items": [
+    {
+      "titre": "Pikmin 4 is one of Nintendo’s best Switch games, and it’s $20 off today",
+      "resume": "Nintendo franchises like Zelda, Mario, Donkey Kong, and Metroid get plenty of well-deserved praise, but they&#8217;re not the only ones worth checking out. To this day, Pikmin 4 stands out as one of the best Nintendo Swi…",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-23",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/gadgets/1061429/pikmin-4-nintendo-switch-2-airpods-pro-3-deal-sale"
+    },
+    {
+      "titre": "2026, shipped",
+      "resume": "I have to admit, I&#8217;m a sucker for a good year-end wrap. I have a soft spot for reflection and nostalgia, and it will come as a surprise to absolutely no one that I, a product manager, love a good retrospective. So …",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-23",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/verge-product-updates/1060629/2026-shipped"
+    },
+    {
+      "titre": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
+      "resume": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught. That's according to a new pair of reports from the nonprofit AI safety resear…",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-23",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards"
+    },
+    {
+      "titre": "Samsung’s new stove will watch your pot so it doesn’t boil over",
+      "resume": "Ahead of CES 2027 getting underway in about two weeks, Samsung has teased some of the announcements it plans to make at the show. In addition to a teaser for the \"next era of TV\" it shared earlier this week, Samsung anno…",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-23",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/tech/1062091/samsung-induction-cooktop-ces-boiling-alert-sensor-vibration"
+    },
+    {
+      "titre": "Inside Lucid’s factory, where luxury EVs and robotaxis are born side by side",
+      "resume": "The EV maker has shipped its first batch of commercial-ready robotaxis to California, less than 18 months after announcing its partnership with Uber and Nuro.",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-23",
+      "source": "TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/23/inside-lucids-race-to-mass-produce-robotaxis-for-uber/"
+    },
+    {
+      "titre": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+      "resume": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
+      "categorie": "Intelligence Artificielle",
+      "importance": "Élevé",
+      "date": "2026-12-23",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/"
+    },
+    {
+      "titre": "Game marketplace itch.io discloses data breach affecting early users",
+      "resume": "Indie game marketplace itch.io disclosed a data breach after hackers stole information on accounts registered before April 2015 and website source code from an older server. [...]",
+      "categorie": "Cybersécurité",
+      "importance": "Critique",
+      "date": "2026-12-23",
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/"
+    },
+    {
+      "titre": "InfraTrust warns of exploited network device flaws, AI-powered attacks",
+      "resume": "Eclypsium's December InfraTrust report warns of attacks targeting network appliances from Fortinet, F5, Cisco, and Palo Alto Networks, as threat actors increasingly use AI agents to exploit vulnerabilities. [...]",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-23",
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/"
+    },
+    {
+      "titre": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
+      "resume": "Hackers compromised third-party scripts used by companies including DigiCert and Barnes & Noble, planting malicious code that stole payment card data from DigiCert's checkout page. [...]",
+      "categorie": "Cybersécurité",
+      "importance": "Moyen",
+      "date": "2026-12-23",
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/"
+    },
+    {
+      "titre": "Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware",
+      "resume": "Cybersecurity researchers have disclosed details of a campaign in which a Russian-language operator used an artificial intelligence (AI)-powered penetration testing tool to compromise five gaming and software download we…",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-23",
+      "source": "The Hacker News",
+      "lien": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html"
+    },
+    {
+      "titre": "Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code",
+      "resume": "Grafana Labs has patched a critical vulnerability in Grafana, its monitoring and dashboard software, that could crash a server and \"could be used to execute arbitrary code as the Grafana process,\" the company said in an …",
+      "categorie": "Cybersécurité",
+      "importance": "Critique",
+      "date": "2026-12-23",
+      "source": "The Hacker News",
+      "lien": "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html"
+    },
+    {
+      "titre": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords",
+      "resume": "A critical flaw in MongoDB Ops Manager lets an attacker without a login set the password of another local user account, including the Global Owner, the management console's most privileged account. MongoDB disclosed the …",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-23",
+      "source": "The Hacker News",
+      "lien": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html"
+    },
+    {
+      "titre": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
+      "resume": "Cybersecurity researchers have disclosed details of a large WhatsApp account-theft operation targeting small and medium businesses in the Asia-Pacific region, particularly in Southeast Asia. \"Via a single corrupted agent…",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-23",
+      "source": "The Hacker News",
+      "lien": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html"
+    },
     {
       "titre": "This $99 phone has a vibe-codable OS",
       "resume": "Using AI to code your own custom apps is slowly taking off, and now there's a phone that lets you vibe-code almost all of its software. The $99 Violet Phone from Immortal Protocols is designed to offer an alternative to …",
