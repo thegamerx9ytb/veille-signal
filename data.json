@@ -1,6 +1,114 @@
 {
-  "lastUpdate": "2026-12-22T21:47:27.018863+00:00",
+  "lastUpdate": "2026-12-23T13:13:29.251149+00:00",
   "items": [
+    {
+      "titre": "This $99 phone has a vibe-codable OS",
+      "resume": "Using AI to code your own custom apps is slowly taking off, and now there's a phone that lets you vibe-code almost all of its software. The $99 Violet Phone from Immortal Protocols is designed to offer an alternative to …",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-23",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os"
+    },
+    {
+      "titre": "No human in the loop",
+      "resume": "Timeback is \"the single best product I've ever built, in four decades, by far.\" - Joe Liemandt, August 2025 interview with Colossus Imagine you are a newly enrolled elementary grade student at Alpha School, a school so a…",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-23",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/features/1055139/no-human-in-the-loop"
+    },
+    {
+      "titre": "Meta is glasslighting me on smart glasses privacy",
+      "resume": "Last month, I got a strange email from Meta. A spokesperson, Thomas Richards, reached out to tell me the company for years had included a unique privacy feature on its smart glasses - one that should've eased fears from …",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-23",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses"
+    },
+    {
+      "titre": "The year wearables got creepy",
+      "resume": "Meta's Ray-Ban glasses entered 2026 with momentum. There were new models, boasted-of sales figures, and more style options than you could count. But that momentum seemed to hit a halt just two months into the year, when …",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-23",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/tech/1060464/2026-wearables-surveillance-meta-smart-glasses-apple-watch-siri-recap"
+    },
+    {
+      "titre": "Man pleads guilty to laundering crypto stolen in $190 million heist",
+      "resume": "A dual Israeli-Russian citizen has pleaded guilty to laundering nearly $3 million he stole in August 2022 in the Nomad Bridge cryptocurrency heist, one of the largest hacks in DeFi (decentralized finance) history. [...]",
+      "categorie": "Cybersécurité",
+      "importance": "Moyen",
+      "date": "2026-12-23",
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-heist/"
+    },
+    {
+      "titre": "ServiceNow warns of AI Platform zero-day exploited in attacks",
+      "resume": "ServiceNow warned customers to patch a critical-severity zero-day vulnerability in its AI Platform that threat actors have been exploiting in the wild. [...]",
+      "categorie": "Cybersécurité",
+      "importance": "Critique",
+      "date": "2026-12-23",
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/"
+    },
+    {
+      "titre": "Financial services giant Voya discloses data breach affecting advisors",
+      "resume": "American financial services company Voya Financial disclosed a data breach after attackers breached its online portals and stole the personal information of thousands of financial advisors. [...]",
+      "categorie": "Cybersécurité",
+      "importance": "Critique",
+      "date": "2026-12-23",
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/"
+    },
+    {
+      "titre": "Why Helpdesk Verification Has to Work Both Ways",
+      "resume": "A Teams message arrives from \"IT Service Desk.\" Teams marks the sender as external, but the request sounds routine. There's a problem with the employee's mailbox, and IT needs a quick remote session to fix it. Could they…",
+      "categorie": "Cybersécurité",
+      "importance": "Moyen",
+      "date": "2026-12-23",
+      "source": "The Hacker News",
+      "lien": "https://thehackernews.com/2026/12/why-helpdesk-verification-has-to-work.html"
+    },
+    {
+      "titre": "Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach",
+      "resume": "Credentials exposed in last week's breach of Redis's development systems have been used to gain unauthorized access, the company said yesterday. It has restricted the access it found, is still seeing attempts to use the …",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-23",
+      "source": "The Hacker News",
+      "lien": "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html"
+    },
+    {
+      "titre": "548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability",
+      "resume": "The Linux kernel project announced 548 CVEs in a single day yesterday, 71% more than in the previous two weeks combined. Among them is a 14-year-old flaw in the TUN network driver that allows an unprivileged local user t…",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-23",
+      "source": "The Hacker News",
+      "lien": "https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html"
+    },
+    {
+      "titre": "DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers",
+      "resume": "A flaw in DNSSEC validation allowed three widely used DNS resolvers, BIND, Knot Resolver, and PowerDNS Recursor, to return forged addresses for nonexistent names and mark the answers as authenticated. An attacker needed …",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-23",
+      "source": "The Hacker News",
+      "lien": "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html"
+    },
+    {
+      "titre": "Insurance giant Sompo warns of breach exposing 27.6 million records",
+      "resume": "Sompo Japan Insurance said a cybersecurity incident disclosed earlier this month may have exposed up to 27.57 million customer data records. [...]",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-22",
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/"
+    },
     {
       "titre": "Steam’s Winter Sale is a great chance to grab some of our favorite games of 2026",
       "resume": "Like clockwork, Steam’s annual Winter Sale has returned. The ongoing promotion — which kicked off last week and runs through 10AM PT on January 4th — is a great opportunity for PC gamers to save on a variety of great tit…",
