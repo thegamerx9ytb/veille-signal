@@ -1,6 +1,87 @@
 {
-  "lastUpdate": "2026-12-24T13:23:11.653360+00:00",
+  "lastUpdate": "2026-12-24T17:31:00.872361+00:00",
   "items": [
+    {
+      "titre": "Aqara’s feature-rich smart thermostat is 25 percent off for today only",
+      "resume": "If your heating bills are already climbing this winter, a smart thermostat is one way to potentially keep energy costs in check without sacrificing comfort. Aqara’s Thermostat Hub W200 is a particularly feature-packed op…",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-24",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/gadgets/1062381/aqara-thermostat-hub-w200-lego-plum-blossom-deal-sale"
+    },
+    {
+      "titre": "Roblox to pay $75M to settle Texas child safety lawsuit",
+      "resume": "Under the terms of the settlement, Roblox must implement changes to protect children from sexual predators, inappropriate content, and other online harms.",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-24",
+      "source": "TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/"
+    },
+    {
+      "titre": "Maven Pet tracks your dog’s vitals so you can chew them over with AI",
+      "resume": "Maven Pet turns your pet's collar into a Fitbit with a chatbot.",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-24",
+      "source": "TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/"
+    },
+    {
+      "titre": "Popular to-do app Things now works with ChatGPT and Claude",
+      "resume": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
+      "categorie": "Intelligence Artificielle",
+      "importance": "Moyen",
+      "date": "2026-12-24",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/"
+    },
+    {
+      "titre": "Why tech made us feel insane this year",
+      "resume": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
+      "categorie": "Intelligence Artificielle",
+      "importance": "Moyen",
+      "date": "2026-12-24",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/"
+    },
+    {
+      "titre": "KFC Japan warns of data breach affecting up to 17.45 million customers",
+      "resume": "KFC Japan disclosed that hackers breached a third-party cloud-based data analytics service used by the company, exposing personal information belonging to KFC app users. [...]",
+      "categorie": "Cybersécurité",
+      "importance": "Critique",
+      "date": "2026-12-24",
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/"
+    },
+    {
+      "titre": "ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories",
+      "resume": "A few government websites in Australia are getting Christmas off. Some even have a date and time to be back at work. The people suspected of hijacking a newsroom's confidential tip line seem to have kept regular office h…",
+      "categorie": "Cybersécurité",
+      "importance": "Moyen",
+      "date": "2026-12-24",
+      "source": "The Hacker News",
+      "lien": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html"
+    },
+    {
+      "titre": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
+      "resume": "The card stealer that was discovered last month on dozens of U.S. newspaper checkout pages has been identified as a single deployment that's part of a much broader operation that spans more than 300 payment pages in eigh…",
+      "categorie": "Cybersécurité",
+      "importance": "Moyen",
+      "date": "2026-12-24",
+      "source": "The Hacker News",
+      "lien": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html"
+    },
+    {
+      "titre": "PaperCut Warns of AI-Generated Attacks Targeting Internet-Facing NG/MF Servers",
+      "resume": "PaperCut has issued an advance warning that threat actors are using artificial intelligence (AI) tools to devise sophisticated attacks against internet-exposed PaperCut NG/MF servers. The software company said it has bee…",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-24",
+      "source": "The Hacker News",
+      "lien": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html"
+    },
     {
       "titre": "The night sky is not your server farm",
       "resume": "Everyone hates data centers. Or at least everyone hates having data centers near them. But we all apparently want more and more compute power, so what's the solution? Why not just blast the data centers where no one is l…",
