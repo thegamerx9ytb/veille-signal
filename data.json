@@ -1,6 +1,33 @@
 {
-  "lastUpdate": "2026-12-24T17:31:00.872361+00:00",
+  "lastUpdate": "2026-12-24T21:46:47.904437+00:00",
   "items": [
+    {
+      "titre": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+      "resume": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arriv…",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-24",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update"
+    },
+    {
+      "titre": "Singapore healthcare data breach impacts 1.1 million people",
+      "resume": "Singapore's NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country's health minister indicating that threat actors may have used AI tools in the attack. [...]",
+      "categorie": "Cybersécurité",
+      "importance": "Critique",
+      "date": "2026-12-24",
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/"
+    },
+    {
+      "titre": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
+      "resume": "PaperCut has warned that threat actors are actively exploiting multiple zero-day vulnerabilities in internet-facing instances of its NG/MF print management software through what it describes as artificial intelligence (A…",
+      "categorie": "Cybersécurité",
+      "importance": "Critique",
+      "date": "2026-12-24",
+      "source": "The Hacker News",
+      "lien": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html"
+    },
     {
       "titre": "Aqara’s feature-rich smart thermostat is 25 percent off for today only",
       "resume": "If your heating bills are already climbing this winter, a smart thermostat is one way to potentially keep energy costs in check without sacrificing comfort. Aqara’s Thermostat Hub W200 is a particularly feature-packed op…",
