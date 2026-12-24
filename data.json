@@ -1,6 +1,114 @@
 {
-  "lastUpdate": "2026-12-23T21:47:28.808639+00:00",
+  "lastUpdate": "2026-12-24T13:23:11.653360+00:00",
   "items": [
+    {
+      "titre": "The night sky is not your server farm",
+      "resume": "Everyone hates data centers. Or at least everyone hates having data centers near them. But we all apparently want more and more compute power, so what's the solution? Why not just blast the data centers where no one is l…",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-24",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky"
+    },
+    {
+      "titre": "Meta ordered to stop selling smart glasses in the Netherlands",
+      "resume": "A Dutch court today ordered Meta to halt sales of its smart glasses across the country. The judge found that Meta failed to implement safeguards that would protect the privacy of other people, and that it violates Europe…",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-24",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands"
+    },
+    {
+      "titre": "Here are 25 thoughtful digital gifts you can still pick up before Christmas",
+      "resume": "The window for getting gifts delivered in time for Christmas is rapidly closing, but not every present needs to be physically placed under the tree. The internet offers plenty of ways to give something thoughtful without…",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-24",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/gadgets/1057836/best-digital-gift-ideas-online-cards-subscriptions-2026"
+    },
+    {
+      "titre": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+      "resume": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that …",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-24",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes"
+    },
+    {
+      "titre": "MongoDB warns of critical flaw enabling admin password resets",
+      "resume": "MongoDB warned of a critical Ops Manager vulnerability that could let attackers reset the Global Owner account password and gain full admin privileges. [...]",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-24",
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/"
+    },
+    {
+      "titre": "Microsoft shares mitigations for unpatched Windows SMB flaw",
+      "resume": "Microsoft warned customers of an unpatched flaw in the Server Message Block (SMB) network file-sharing protocol that can let attackers read, modify, or delete shared files without valid credentials. [...]",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-24",
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/"
+    },
+    {
+      "titre": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
+      "resume": "Printing software company PaperCut is warning that hackers are using AI tools to exploit complex chains of vulnerabilities in internet-facing NG and MF servers. [...]",
+      "categorie": "Cybersécurité",
+      "importance": "Critique",
+      "date": "2026-12-24",
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/"
+    },
+    {
+      "titre": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
+      "resume": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added four vulnerabilities impacting Six Apart Movable Type and Quantum CatDV Server to its Known Exploited Vulnerabilities (KEV) catalog, cit…",
+      "categorie": "Cybersécurité",
+      "importance": "Critique",
+      "date": "2026-12-24",
+      "source": "The Hacker News",
+      "lien": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html"
+    },
+    {
+      "titre": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
+      "resume": "Windows 11 and Windows Server carry an unpatched flaw in SMB signing, the protection meant to stop file-sharing traffic from being tampered with in transit, Microsoft warned yesterday. An attacker who can intercept a ses…",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-24",
+      "source": "The Hacker News",
+      "lien": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html"
+    },
+    {
+      "titre": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
+      "resume": "Multiple security vulnerabilities impacting Trellix HX appliances have come under active exploitation, European cybersecurity agencies have warned. The three critical-severity security flaws are listed below - CVE-2026-1…",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-24",
+      "source": "The Hacker News",
+      "lien": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html"
+    },
+    {
+      "titre": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
+      "resume": "Cybersecurity researchers have disclosed details of a coordinated campaign that's abusing Hugging Face repositories to devise various ways to target artificial intelligence (AI) model infrastructure. According to JFrog, …",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-24",
+      "source": "The Hacker News",
+      "lien": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html"
+    },
+    {
+      "titre": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+      "resume": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
+      "categorie": "Intelligence Artificielle",
+      "importance": "Moyen",
+      "date": "2026-12-23",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"
+    },
     {
       "titre": "The Kobo Libra Colour is a great Kindle alternative that’s $30 off today",
       "resume": "Whether you’re looking for something to keep you entertained on a long flight or you’re resolved to read more in the new year, the Kobo Libra Colour is one of the more versatile e-readers you can buy. Right now, the exce…",
