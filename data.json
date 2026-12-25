@@ -1,6 +1,78 @@
 {
-  "lastUpdate": "2026-12-24T21:46:47.904437+00:00",
+  "lastUpdate": "2026-12-25T13:11:37.312431+00:00",
   "items": [
+    {
+      "titre": "Volkswagen is the canary in China’s automotive coal mine",
+      "resume": "Volkswagen Group is in crisis right now. The German auto giant is reeling from a $6.5 billion quarterly loss - and facing an existential threat that money alone can't fix. Some have even questioned whether it will live t…",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-25",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/transportation/1058612/vw-china-ev-crisis-western-automakers-warning"
+    },
+    {
+      "titre": "Jensen Huang and the dark side of the founder myth",
+      "resume": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about…",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-25",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth"
+    },
+    {
+      "titre": "I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good",
+      "resume": "I was tapping idly through Instagram stories earlier this year when a Negroni recipe stopped me in my tracks. Adam Mosseri, Meta's head of Instagram, was the author of the post. He and his friends, it said, had been work…",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-25",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni"
+    },
+    {
+      "titre": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
+      "resume": "A bot account belonging to Eclipse Adoptium pointed the marketplace download link for a Linux build of Eclipse Temurin 17, the project's widely used free Java development kit, at an outside web host for just over four mi…",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-25",
+      "source": "The Hacker News",
+      "lien": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html"
+    },
+    {
+      "titre": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
+      "resume": "A certificate flaw in iOS let a nearby attacker pose as an iPhone's owner via AirDrop and push a file that opened without a tap, even on phones set to receive only from contacts, security firm Calif reported yesterday. A…",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-25",
+      "source": "The Hacker News",
+      "lien": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html"
+    },
+    {
+      "titre": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
+      "resume": "An nginx server that rejected a client's certificate accepted the same client's next request, because the failed first attempt had changed which certificate authorities the server trusted. The result, disclosed this week…",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-25",
+      "source": "The Hacker News",
+      "lien": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html"
+    },
+    {
+      "titre": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
+      "resume": "Cybersecurity researchers have identified a new generation of a backdoor called BLINDINGCAN that has been put to use by the North Korea-linked Lazarus Group (aka Hidden Cobra), targeting a machine in Japan in November 20…",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-25",
+      "source": "The Hacker News",
+      "lien": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html"
+    },
+    {
+      "titre": "In defense of OpenAI’s anti-capitalist poet AI agents",
+      "resume": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
+      "categorie": "Intelligence Artificielle",
+      "importance": "Moyen",
+      "date": "2026-12-24",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/"
+    },
     {
       "titre": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
       "resume": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arriv…",
