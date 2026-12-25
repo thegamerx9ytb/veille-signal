@@ -1,6 +1,24 @@
 {
-  "lastUpdate": "2026-12-25T13:11:37.312431+00:00",
+  "lastUpdate": "2026-12-25T17:28:49.872996+00:00",
   "items": [
+    {
+      "titre": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
+      "resume": "Google security researchers discovered a backdoor planted a year ago in Debian's Anacron packages that could let threat actors with limited access to a Linux system elevate their privileges to root. [...]",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-25",
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/"
+    },
+    {
+      "titre": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
+      "resume": "Adminer has released version 6.3.4 to close a critical flaw that allowed a visitor without an account to run code on the web server via the login page. The attack goes through the database management tool's PostgreSQL co…",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-25",
+      "source": "The Hacker News",
+      "lien": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html"
+    },
     {
       "titre": "Volkswagen is the canary in China’s automotive coal mine",
       "resume": "Volkswagen Group is in crisis right now. The German auto giant is reeling from a $6.5 billion quarterly loss - and facing an existential threat that money alone can't fix. Some have even questioned whether it will live t…",
