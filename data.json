@@ -1,6 +1,24 @@
 {
-  "lastUpdate": "2026-12-25T17:28:49.872996+00:00",
+  "lastUpdate": "2026-12-25T21:47:42.974268+00:00",
   "items": [
+    {
+      "titre": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
+      "resume": "Attackers exploited a bug in Coinbase's deposit processing today to steal the cryptocurrency exchange's own money, the company said. It called the loss \"a small amount\" of corporate cash and said the bug has been patched…",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-25",
+      "source": "The Hacker News",
+      "lien": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html"
+    },
+    {
+      "titre": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
+      "resume": "Cybersecurity researchers have disclosed details of a large-scale campaign in which a threat actor used a firewall belonging to an Indonesian university's network as attack infrastructure to target WordPress websites. \"T…",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-25",
+      "source": "The Hacker News",
+      "lien": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html"
+    },
     {
       "titre": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
       "resume": "Google security researchers discovered a backdoor planted a year ago in Debian's Anacron packages that could let threat actors with limited access to a Linux system elevate their privileges to root. [...]",
