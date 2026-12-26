@@ -1,6 +1,51 @@
 {
-  "lastUpdate": "2026-12-26T12:33:46.377844+00:00",
+  "lastUpdate": "2026-12-26T16:45:17.144852+00:00",
   "items": [
+    {
+      "titre": "One company says Congress just gave it a green light for deep-sea mining",
+      "resume": "The Trump administration just certified one company's plans to mine the deep sea, the latest step in a contentious saga over what rules would govern such an endeavor. Democrats and lawmakers from other countries have cri…",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-26",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit"
+    },
+    {
+      "titre": "The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield",
+      "resume": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here are the best startups in the food/agtech and clean energy categories.",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-26",
+      "source": "TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/26/the-18-top-ag-food-energy-and-clean-tech-startups-from-disrupt-startup-battlefield/"
+    },
+    {
+      "titre": "The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield",
+      "resume": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the auto/transportation and space Startup Battlefield 200 selectees, along with a note on what makes them…",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-26",
+      "source": "TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield/"
+    },
+    {
+      "titre": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
+      "resume": "Kali Linux released version 2026.4, its final update of the year, introducing five new hacking tools, the GNOME 51 desktop environment, numerous security updates, and improved Kali NetHunter support for smartwatches. [..…",
+      "categorie": "Cybersécurité",
+      "importance": "Moyen",
+      "date": "2026-12-26",
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/"
+    },
+    {
+      "titre": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
+      "resume": "Cryptocurrency exchange Coinbase has confirmed that threat actors exploited a vulnerability in its platform on Christmas Day to steal corporate funds, following reports of over $86 million in suspicious cryptocurrency wi…",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-26",
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/"
+    },
     {
       "titre": "Europe finally builds world-class EVs — but will Americans pay the price?",
       "resume": "Driven gently, the 2027 BMW iX3 50 xDrive can range for a class-whipping 430 miles in the real world, about 130 more than a Tesla Model Y Performance - enough for useful extra hours on the road before you recharge, espec…",
