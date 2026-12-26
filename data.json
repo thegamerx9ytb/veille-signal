@@ -1,6 +1,60 @@
 {
-  "lastUpdate": "2026-12-25T21:47:42.974268+00:00",
+  "lastUpdate": "2026-12-26T12:33:46.377844+00:00",
   "items": [
+    {
+      "titre": "Europe finally builds world-class EVs — but will Americans pay the price?",
+      "resume": "Driven gently, the 2027 BMW iX3 50 xDrive can range for a class-whipping 430 miles in the real world, about 130 more than a Tesla Model Y Performance - enough for useful extra hours on the road before you recharge, espec…",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-26",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs"
+    },
+    {
+      "titre": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
+      "resume": "Australian fashion retailer Supré has disclosed that more than 32,000 customers may have had their credit card information stolen by threat actors as part of a skimming attack that recently came to light. According to AB…",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-26",
+      "source": "The Hacker News",
+      "lien": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html"
+    },
+    {
+      "titre": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
+      "resume": "Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment transaction data from a \"limited number\" of customers. The incident, whic…",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-26",
+      "source": "The Hacker News",
+      "lien": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html"
+    },
+    {
+      "titre": "A look back at the European unicorns of 2026",
+      "resume": "57 new unicorns were born out of Europe in 2026 — more than one a week.",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-25",
+      "source": "TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/"
+    },
+    {
+      "titre": "2026 was the year AI pace-quitting became a thing",
+      "resume": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+      "categorie": "Intelligence Artificielle",
+      "importance": "Moyen",
+      "date": "2026-12-25",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/"
+    },
+    {
+      "titre": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
+      "resume": "A global law enforcement operation has led to the identification of 5,760 suspects and the seizure of about $142 million in assets as part of ongoing efforts to tackle cyber-enabled financial crime. The five-month-long e…",
+      "categorie": "Cybersécurité",
+      "importance": "Moyen",
+      "date": "2026-12-25",
+      "source": "The Hacker News",
+      "lien": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html"
+    },
     {
       "titre": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
       "resume": "Attackers exploited a bug in Coinbase's deposit processing today to steal the cryptocurrency exchange's own money, the company said. It called the loss \"a small amount\" of corporate cash and said the bug has been patched…",
