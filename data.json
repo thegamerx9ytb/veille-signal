@@ -1,6 +1,33 @@
 {
-  "lastUpdate": "2026-12-27T17:15:23.659595+00:00",
+  "lastUpdate": "2026-12-27T21:13:36.338080+00:00",
   "items": [
+    {
+      "titre": "Vodafone says cyberattack affected ‘limited information about some customers’",
+      "resume": "Mobile carrier Vodafone announced that a cyberattack on December 22 compromised “limited information about some customers.\"",
+      "categorie": "Technologie",
+      "importance": "Élevé",
+      "date": "2026-12-27",
+      "source": "TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/"
+    },
+    {
+      "titre": "Elizabeth Holmes has a new legal team",
+      "resume": "Elizabeth Holmes’ longtime law firm says it's withdrawing as the Theranos founder’s legal counsel.",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-27",
+      "source": "TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/27/elizabeth-holmes-has-a-new-legal-team/"
+    },
+    {
+      "titre": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+      "resume": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+      "categorie": "Intelligence Artificielle",
+      "importance": "Moyen",
+      "date": "2026-12-27",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/"
+    },
     {
       "titre": "The latest Yoto Mini is my kid’s favorite (and only) gadget",
       "resume": "The Yoto Mini is one of those devices I wanted to have an excuse to try before I had a kid. I mean, just look at it. Well, I now have an almost-three-year-old who loves music. My son has been spending a lot of time with …",
