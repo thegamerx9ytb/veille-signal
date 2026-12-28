@@ -1,6 +1,150 @@
 {
-  "lastUpdate": "2026-12-27T21:13:36.338080+00:00",
+  "lastUpdate": "2026-12-28T15:44:49.314690+00:00",
   "items": [
+    {
+      "titre": "The year AI broke our faith in the written world",
+      "resume": "AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers, in small literary journals you've never heard of, and magazines you have. Publishers are pulling books whose authors have been c…",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-28",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026"
+    },
+    {
+      "titre": "I’m ready to hand my inbox over to AI",
+      "resume": "I never want to look directly into my email inbox ever again. I delete the emails, then they come right back the next day. I unsubscribe from a list, and then somehow I'm signed right back up. Managing an inbox is a chor…",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-28",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents"
+    },
+    {
+      "titre": "With the Echo Show 16, Amazon finally put a computer in my kitchen",
+      "resume": "Amazon's new Echo Show 16 shows just what you can do with a family computer in your kitchen. The newest smart display is better at helping keep my family organized, serving as a smart home control panel, showing my photo…",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-28",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/tech/1062769/echo-show-16-review-amazon-alexa-plus-smart-display"
+    },
+    {
+      "titre": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+      "resume": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes …",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-28",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act"
+    },
+    {
+      "titre": "Energy storage had a big 2026. Its future looks even brighter.",
+      "resume": "Lithium-ion batteries have rewritten the rules of the grid, but a fresh crop of energy storage technologies could take the changes even further.",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-28",
+      "source": "TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/28/energy-storage-had-a-big-2026-its-future-looks-even-brighter/"
+    },
+    {
+      "titre": "The 20 top cybersecurity, government, legal, and regulatory startups from Disrupt Startup Battlefield",
+      "resume": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the cybersecurity, legal, and regulatory Startup Battlefield 200 selectees, along with a note on what mak…",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-28",
+      "source": "TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/28/the-20-top-cybersecurity-government-legal-and-regulatory-startups-from-disrupt-startup-battlefield/"
+    },
+    {
+      "titre": "Academic publishing giant Springer Nature hit by cyberattack",
+      "resume": "Academic publishing giant Springer Nature has taken some systems and digital platforms offline while investigating a cyberattack detected on Christmas Eve. [...]",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-28",
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/"
+    },
+    {
+      "titre": "Microsoft Teams now lets admins block custom file extensions",
+      "resume": "Microsoft Teams now lets administrators modify the list of file extensions commonly associated with security threats to meet their company's security requirements. [...]",
+      "categorie": "Cybersécurité",
+      "importance": "Moyen",
+      "date": "2026-12-28",
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-now-lets-admins-block-custom-file-extensions/"
+    },
+    {
+      "titre": "Microsoft to disable Exchange Online basic auth by default in January",
+      "resume": "Microsoft warned customers that it will start turning off SMTP basic authentication for Exchange Online by default in late January 2027. [...]",
+      "categorie": "Cybersécurité",
+      "importance": "Moyen",
+      "date": "2026-12-28",
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/"
+    },
+    {
+      "titre": "Anthropic removes Claude app system scanner after privacy backlash",
+      "resume": "Anthropic has disabled a device-fingerprinting mechanism in Claude Desktop for Windows and macOS after a researcher uncovered an extensive data-collection module called Umber Finch. [...]",
+      "categorie": "Cybersécurité",
+      "importance": "Moyen",
+      "date": "2026-12-28",
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/"
+    },
+    {
+      "titre": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public",
+      "resume": "Attackers can run code on HaloPSA servers without signing in by using an exploit chain published yesterday that includes working proof-of-concept code, according to the researcher who developed it and the security compan…",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-28",
+      "source": "The Hacker News",
+      "lien": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html"
+    },
+    {
+      "titre": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
+      "resume": "A critical flaw in the Apache ActiveMQ Classic message broker can allow an attacker to run code without logging in on any installation that keeps a WebSocket connector enabled and reachable. The fixed releases, 5.19.13 a…",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-28",
+      "source": "The Hacker News",
+      "lien": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html"
+    },
+    {
+      "titre": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
+      "resume": "An unidentified intruder accessed a limited number of Vibe sandboxes in early November, the French company Mistral AI told affected customers in an email last week. The sandboxes are temporary cloud workspaces where its …",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-28",
+      "source": "The Hacker News",
+      "lien": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html"
+    },
+    {
+      "titre": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
+      "resume": "A critical flaw in the Cacti network monitoring tool lets someone with no login create a permanent administrator account, a researcher has found. The bypass works only where nginx hands requests to PHP-FPM without first …",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-28",
+      "source": "The Hacker News",
+      "lien": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html"
+    },
+    {
+      "titre": "Tired of doomscrolling? Try these apps instead",
+      "resume": "It's hard to break the cycle of doomscrolling, but there are plenty of apps that can help you spend more time on content that’s engaging and productive.",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-27",
+      "source": "TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/27/apps-to-distract-you-from-the-endless-cycle-of-doomscrolling/"
+    },
+    {
+      "titre": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+      "resume": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
+      "categorie": "Intelligence Artificielle",
+      "importance": "Élevé",
+      "date": "2026-12-27",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/"
+    },
     {
       "titre": "Vodafone says cyberattack affected ‘limited information about some customers’",
       "resume": "Mobile carrier Vodafone announced that a cyberattack on December 22 compromised “limited information about some customers.\"",
