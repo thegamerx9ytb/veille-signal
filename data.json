@@ -1,6 +1,114 @@
 {
-  "lastUpdate": "2026-12-29T00:50:15.594924+00:00",
+  "lastUpdate": "2026-12-29T14:39:18.575343+00:00",
   "items": [
+    {
+      "titre": "Claude’s office suite is a logical step toward workplace slopification",
+      "resume": "Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable documents right alongside the chatbot? But…",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-29",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop"
+    },
+    {
+      "titre": "PlayStation has been training AI on your personal data for months",
+      "resume": "Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months despite informing users of the change only last week. According to a notification…",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-29",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training"
+    },
+    {
+      "titre": "A new app tries to redefine your relationship with phone calls",
+      "resume": "Every new app or startup says they'll improve your life in some way; Catch is the rare service that sounds like it actually might. It's a phone dialer app from one of the cofounders of Clicks, and it's designed to help y…",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-29",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/tech/1062735/catch-app-phone-calls-clicks"
+    },
+    {
+      "titre": "The Aeon Pro is an elite controller for the gamer who has everything else",
+      "resume": "SteelSeries has spent the last few years focused on high-end gaming audio, so the Aeon Pro came as a bit of a surprise when it was announced in September. The controller nails the fundamentals, though, especially for a c…",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-29",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/tech/1059344/steelseries-aeon-pro-xbox-pc-controller-review"
+    },
+    {
+      "titre": "Citrix discloses breach, urges customers to rotate credentials",
+      "resume": "Citrix warned customers that attackers who breached its Endpoint Management cloud service on Christmas Eve stole sensitive data, including credentials and API keys. [...]",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-29",
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/"
+    },
+    {
+      "titre": "CISA confirms SonicWall auth bypass now exploited in attacks",
+      "resume": "The US Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that a recently patched SonicWall authentication bypass flaw is now being exploited in attacks and ordered federal agencies to secure their sys…",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-29",
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/"
+    },
+    {
+      "titre": "Microsoft Defender fails to block malicious sites on iPhones",
+      "resume": "Microsoft says iPhone users who updated to iOS 27 can still open malicious websites that IT teams have blocked using Microsoft Defender for Endpoint Web Protection. [...]",
+      "categorie": "Cybersécurité",
+      "importance": "Moyen",
+      "date": "2026-12-29",
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/microsoft/microsoft-defender-fails-to-block-malicious-sites-on-iphones/"
+    },
+    {
+      "titre": "Red Hat takes Ansible Galaxy offline following security breach",
+      "resume": "Red Hat has taken its Ansible Galaxy community hub offline while it investigates a security breach that cybersecurity firm Lava reported over the weekend. [...]",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-29",
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/"
+    },
+    {
+      "titre": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type and Rocket Software Flaws",
+      "resume": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added three security flaws impacting Six Apart Movable Type, SonicWall Secure Mobile Access 1000 (SMA 1000) series appliances, and Rocket Softwar…",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-29",
+      "source": "The Hacker News",
+      "lien": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html"
+    },
+    {
+      "titre": "A Defensive Framework to Mitigate Agentic Attacks",
+      "resume": "The intrusion attack no longer needs a person Attackers now hand the whole intrusion to software. Agentic offensive frameworks give AI agents a goal and a set of ordinary hacking tools. The agents scan, try, read the res…",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-29",
+      "source": "The Hacker News",
+      "lien": "https://thehackernews.com/2026/12/a-defensive-framework-to-mitigate.html"
+    },
+    {
+      "titre": "Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code",
+      "resume": "Livewire, a full-stack framework for Laravel, has released patches for a critical security flaw that, if successfully exploited, could result in remote code execution. The vulnerability, which does not have a CVE identif…",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-29",
+      "source": "The Hacker News",
+      "lien": "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html"
+    },
+    {
+      "titre": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
+      "resume": "A flaw in the Linux kernel can let traffic from the public IPv6 internet reach an SSH service that the server's own firewall blocks, researchers at Ikotas Labs, a security research firm, demonstrated yesterday. The flaw,…",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-29",
+      "source": "The Hacker News",
+      "lien": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html"
+    },
     {
       "titre": "Megaspeed now faces criminal charges in Singapore",
       "resume": "Singapore has charged Megaspeed, the company tied to the Nvidia scandal, over the alleged illegal transfer of about $162 million in servers containing Nvidia chips. The case is separate from the U.S. export investigation…",
