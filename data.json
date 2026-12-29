@@ -1,6 +1,42 @@
 {
-  "lastUpdate": "2026-12-28T21:19:56.886144+00:00",
+  "lastUpdate": "2026-12-29T00:50:15.594924+00:00",
   "items": [
+    {
+      "titre": "Megaspeed now faces criminal charges in Singapore",
+      "resume": "Singapore has charged Megaspeed, the company tied to the Nvidia scandal, over the alleged illegal transfer of about $162 million in servers containing Nvidia chips. The case is separate from the U.S. export investigation…",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-28",
+      "source": "TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/"
+    },
+    {
+      "titre": "AI’s gift to workers in 2027 could be more security holes to patch",
+      "resume": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
+      "categorie": "Intelligence Artificielle",
+      "importance": "Élevé",
+      "date": "2026-12-28",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/"
+    },
+    {
+      "titre": "Blackboard confirms security breach behind global LMS outage",
+      "resume": "Blackboard has confirmed that it took its Learning Management System (LMS) service offline after a security breach that impacted some customer environments. [...]",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-28",
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/"
+    },
+    {
+      "titre": "Japan suspends some online services after My Number Portal breach",
+      "resume": "Japan's Digital Agency has disclosed a cybersecurity incident involving unauthorized access to government application systems that has potentially exposed the data of 300,000 people. [...]",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-28",
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/"
+    },
     {
       "titre": "Springer Nature’s websites have been offline for days after a cyberattack",
       "resume": "Nature, BioMed Central, and other websites from Springer Nature have been unavailable for three days after the publisher detected a cyberattack on December 24th, Bleeping Computer reports. Springer Nature said in a Linke…",
