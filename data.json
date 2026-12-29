@@ -1,6 +1,42 @@
 {
-  "lastUpdate": "2026-12-29T18:29:16.417995+00:00",
+  "lastUpdate": "2026-12-29T22:33:22.797302+00:00",
   "items": [
+    {
+      "titre": "SpaceX made Future Ventures’ investors a lot of money. Now they want more.",
+      "resume": "Steve Jurvetson and Maryanna Saenko have made their Future Ventures investors a lot of money, largely thanks to SpaceX. And although plenty more people now want in, the two are keeping their new fund small and pouring it…",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-29",
+      "source": "TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/29/spacex-made-future-ventures-investors-a-lot-of-money-now-they-want-more/"
+    },
+    {
+      "titre": "XPeng CEO says humanoid robots could become more profitable than its cars",
+      "resume": "XPeng founder and CEO Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
+      "categorie": "Intelligence Artificielle",
+      "importance": "Moyen",
+      "date": "2026-12-29",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/"
+    },
+    {
+      "titre": "Hackers exploit critical RCE flaw in ByteDance AI agent",
+      "resume": "A critical vulnerability (CVE-2026-81735) in UI-TARS, ByteDance's open-source AI agent project, is being exploited in attacks to execute commands without authentication. [...]",
+      "categorie": "Cybersécurité",
+      "importance": "Critique",
+      "date": "2026-12-29",
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/"
+    },
+    {
+      "titre": "PaperCut patches seven flaws exploited in zero-day attacks",
+      "resume": "PaperCut has released emergency security updates for its NG and MF print management software, addressing seven flaws, some of them exploited in attacks against internet-exposed servers. [...]",
+      "categorie": "Cybersécurité",
+      "importance": "Critique",
+      "date": "2026-12-29",
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/"
+    },
     {
       "titre": "Wooting’s 100HE is its next full-size keyboard, coming in 2027",
       "resume": "Wooting is returning to full-size keyboards with the 100HE, the successor to the Wooting Two HE it launched nearly six years ago. The 100HE is slated to launch in Q3 2027, but Wooting hasn't announced how much it will co…",
