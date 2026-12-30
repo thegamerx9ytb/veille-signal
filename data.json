@@ -1,6 +1,24 @@
 {
-  "lastUpdate": "2026-12-30T18:14:30.431913+00:00",
+  "lastUpdate": "2026-12-30T22:38:13.510446+00:00",
   "items": [
+    {
+      "titre": "Trump signs ban on prediction market gambling involving war and death",
+      "resume": "On Tuesday night, the White House announced that the president has signed new legislation widening the bans on what contracts Commodity Futures Trading Commission (CFTC)-registered prediction markets like Kalshi and Poly…",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-30",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/news/1063637/death-bets-prediction-market-law"
+    },
+    {
+      "titre": "Is Kalshi stacked against the little guy?",
+      "resume": "Kalshi says everyone gets a fair shake, but a Wall Street Journal investigation suggests some players have a big edge.",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-30",
+      "source": "TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/30/is-kalshi-stacked-against-the-little-guy/"
+    },
     {
       "titre": "SwitchBot’s new AI Art Frame made me rethink color E Ink",
       "resume": "Ihave never been a big fan of color E Ink displays. I love artwork and photographs with rich, vibrant colors, and E Ink's muted palette has never appealed to me. But after spending some time with SwitchBot's second-gener…",
