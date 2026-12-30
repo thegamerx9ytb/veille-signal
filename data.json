@@ -1,6 +1,141 @@
 {
-  "lastUpdate": "2026-12-29T22:33:22.797302+00:00",
+  "lastUpdate": "2026-12-30T13:46:05.249864+00:00",
   "items": [
+    {
+      "titre": "Google pulls yet another Pixel AI feature that it hyped at launch",
+      "resume": "After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better photos. In an email sent to Pixel users, Google says Camera Coach will be automat…",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-30",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature"
+    },
+    {
+      "titre": "The year AI hacked it all",
+      "resume": "2026 was the year of fibermaxxing, Robert Pattinson's omnipresence, and the Knicks' historic championship run. It was also, undoubtedly, the year of AI security disasters - and the people trying to stop them. Starting in…",
+      "categorie": "Technologie",
+      "importance": "Élevé",
+      "date": "2026-12-30",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic"
+    },
+    {
+      "titre": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+      "resume": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The industry was built with a great deal of support from Nvidia. The ch…",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-30",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing"
+    },
+    {
+      "titre": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+      "resume": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
+      "categorie": "Intelligence Artificielle",
+      "importance": "Moyen",
+      "date": "2026-12-30",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/"
+    },
+    {
+      "titre": "New BunkerBuster Linux kernel flaw lets attackers bypass firewalls",
+      "resume": "A 12-year-old Linux kernel security flaw (dubbed BunkerBuster) can let remote attackers bypass host-based IPv6 firewall rules and reach internal or restricted network services like SSH, even when the firewall explicitly …",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-30",
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/"
+    },
+    {
+      "titre": "Coinbase says Christmas Day hack didn't affect customer funds",
+      "resume": "Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers behind a crypto theft incident on Christmas Day didn't steal any customer funds. [...]",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-30",
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/"
+    },
+    {
+      "titre": "26-year-old Linux glibc flaw gives hackers root on most distros",
+      "resume": "A 26-year-old local privilege escalation flaw in the GNU C Library (glibc) allows unprivileged local attackers to gain root on default installations of major Linux distributions. [...]",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-30",
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/"
+    },
+    {
+      "titre": "Webinar: Why protecting passwords is no longer enough",
+      "resume": "Attackers don't always need to steal passwords to compromise corporate accounts. Join BleepingComputer and Nord Security for a live webinar exploring browser-based attacks and the security blind spots they expose. [...]",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-30",
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/webinar-why-protecting-passwords-is-no-longer-enough/"
+    },
+    {
+      "titre": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
+      "resume": "An intruder gained access to some of the Apache Software Foundation's internal systems, backups, and the credentials stored there, the foundation said in a security notice posted last week. The way in was a public demo o…",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-30",
+      "source": "The Hacker News",
+      "lien": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html"
+    },
+    {
+      "titre": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
+      "resume": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday placed four vulnerabilities affecting Teclib GLPI, pluginsGLPI, CAREL boss supervisors, and Nu.Validator to its Known Exploited Vulnerabilities …",
+      "categorie": "Cybersécurité",
+      "importance": "Critique",
+      "date": "2026-12-30",
+      "source": "The Hacker News",
+      "lien": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html"
+    },
+    {
+      "titre": "Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos",
+      "resume": "An active campaign has been observed using stolen images of well-known logos to conceal the command-and-control (C2) servers of a data stealer that has infected thousands of iPhones across more than 90 countries and terr…",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-30",
+      "source": "The Hacker News",
+      "lien": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html"
+    },
+    {
+      "titre": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
+      "resume": "Cybersecurity researchers have disclosed a new macOS information stealer named RPG Stealer that masquerades as a Google Chrome updater and can harvest a wide range of data from compromised Macs. According to Jamf Threat …",
+      "categorie": "Cybersécurité",
+      "importance": "Moyen",
+      "date": "2026-12-30",
+      "source": "The Hacker News",
+      "lien": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html"
+    },
+    {
+      "titre": "Trump’s strikes on Cuba put key energy shipping routes at risk",
+      "resume": "The Trump administration's attacks on Cuban military facilities this week suddenly thrust the security of major oil and gas shipping lanes into question. The US is the world's biggest exporter of liquefied natural gas (L…",
+      "categorie": "Technologie",
+      "importance": "Élevé",
+      "date": "2026-12-29",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/news/1063453/cuba-us-strikes-energy-gas-shipping-costs"
+    },
+    {
+      "titre": "We dug, we pestered, we published: our favorite scoops of 2026",
+      "resume": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
+      "categorie": "Intelligence Artificielle",
+      "importance": "Moyen",
+      "date": "2026-12-29",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/"
+    },
+    {
+      "titre": "Happy 17th Birthday to KrebsOnSecurity.com",
+      "resume": "KrebsOnSecurity celebrates its 17th anniversary today! Congratulations on making it through a rather tumultuous year that ceaselessly tested us on nearly everything we've learned about security. Despite featuring far few…",
+      "categorie": "Cybersécurité",
+      "importance": "Moyen",
+      "date": "2026-12-29",
+      "source": "Krebs on Security",
+      "lien": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/"
+    },
     {
       "titre": "SpaceX made Future Ventures’ investors a lot of money. Now they want more.",
       "resume": "Steve Jurvetson and Maryanna Saenko have made their Future Ventures investors a lot of money, largely thanks to SpaceX. And although plenty more people now want in, the two are keeping their new fund small and pouring it…",
