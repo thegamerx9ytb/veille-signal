@@ -1,6 +1,114 @@
 {
-  "lastUpdate": "2026-12-30T13:46:05.249864+00:00",
+  "lastUpdate": "2026-12-30T18:14:30.431913+00:00",
   "items": [
+    {
+      "titre": "SwitchBot’s new AI Art Frame made me rethink color E Ink",
+      "resume": "Ihave never been a big fan of color E Ink displays. I love artwork and photographs with rich, vibrant colors, and E Ink's muted palette has never appealed to me. But after spending some time with SwitchBot's second-gener…",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-30",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/tech/1056125/switchbot-e-ink-ai-art-frame-2-hands-on"
+    },
+    {
+      "titre": "Google’s Gemini AI code breach is being investigated by the FBI",
+      "resume": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports t…",
+      "categorie": "Technologie",
+      "importance": "Élevé",
+      "date": "2026-12-30",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi"
+    },
+    {
+      "titre": "Snapchat will add a 90-minute time limit for teens as part of child safety settlement",
+      "resume": "Snapchat has agreed to implement a 90-minute daily time limit for teens, nighttime restrictions, and new controls over its algorithmic feed as part of the child safety settlement it reached with states across the US. In …",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-30",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement"
+    },
+    {
+      "titre": "Treating yourself after the holidays? How Oura Ring 5 and RingConn Gen 3 compare",
+      "resume": "While both have plenty to offer, there are differences that could make one a better fit than the other for you.",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-30",
+      "source": "TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/30/treating-yourself-after-the-holidays-how-oura-ring-5-and-ringconn-gen-3-compare/"
+    },
+    {
+      "titre": "Geothermal promises to start reshaping the grid in 2027",
+      "resume": "Geothermal power made big strides in the past year, setting it up for a big 2027.",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-30",
+      "source": "TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/30/geothermal-promises-to-start-reshaping-the-grid-in-2027/"
+    },
+    {
+      "titre": "The worst hacks, breaches, and cyberattacks of 2026",
+      "resume": "From the massive DOGE data breach and the compromise of critical infrastructure to the hack of federal agencies, here are the most damaging security incidents and data breaches of 2026.",
+      "categorie": "Technologie",
+      "importance": "Critique",
+      "date": "2026-12-30",
+      "source": "TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/30/the-worst-hacks-breaches-and-cyberattacks-of-2026/"
+    },
+    {
+      "titre": "How to get the AI pop-ups in your Google Docs to go away",
+      "resume": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
+      "categorie": "Intelligence Artificielle",
+      "importance": "Moyen",
+      "date": "2026-12-30",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/"
+    },
+    {
+      "titre": "Apache Software Foundation discloses breach, resets credentials",
+      "resume": "The Apache Software Foundation (ASF) disclosed a security breach after attackers gained access to internal systems and backups in an early December incident. [...]",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-30",
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/"
+    },
+    {
+      "titre": "Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes",
+      "resume": "An attacker using variants of the SynkLoader malware in fake IT support campaigns exfiltrated more than 43GB of data from a single organization in about 80 minutes. [...]",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-30",
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/"
+    },
+    {
+      "titre": "Princess Cruises phishing emails use real customer booking data",
+      "resume": "Princess Cruises customers are being targeted in a phishing campaign that uses legitimate reservation information and company emails to trick recipients into sharing their credit card information. [...]",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-30",
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/"
+    },
+    {
+      "titre": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls",
+      "resume": "UniFi has released security updates to address 10 security flaws in UniFi OS, including critical bugs that could be exploited to expose sensitive information and bypass authentication. The list of critical- and high-seve…",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-30",
+      "source": "The Hacker News",
+      "lien": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html"
+    },
+    {
+      "titre": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
+      "resume": "A mass exploitation campaign has targeted thousands of Citrix NetScaler endpoints using a now-patched authentication bypass vulnerability, according to new findings from SOCRadar. The activity, which took place on Decemb…",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-30",
+      "source": "The Hacker News",
+      "lien": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html"
+    },
     {
       "titre": "Google pulls yet another Pixel AI feature that it hyped at launch",
       "resume": "After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better photos. In an email sent to Pixel users, Google says Camera Coach will be automat…",
