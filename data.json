@@ -1,6 +1,51 @@
 {
-  "lastUpdate": "2026-12-31T18:22:28.764845+00:00",
+  "lastUpdate": "2026-12-31T22:27:06.881758+00:00",
   "items": [
+    {
+      "titre": "What made California storms bad enough to postpone the Rose Parade",
+      "resume": "California is reeling from unrelenting rain with a series of storms battering the state through New Years' Day. With the National Weather Service (NWS) forecasting \"extreme rainfall amounts potentially bring[ing] life-th…",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-31",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year"
+    },
+    {
+      "titre": "The next wave of fusion power startups promises to do it cheaper and faster",
+      "resume": "AI promises to enable a new wave of fusion startups to make rapid progress on their plans to make commercial power plants.",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-31",
+      "source": "TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/31/the-next-wave-of-fusion-power-startups-promise-to-do-it-cheaper-and-faster/"
+    },
+    {
+      "titre": "The AI graveyard: a running list of projects and startups that didn’t make it",
+      "resume": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+      "categorie": "Intelligence Artificielle",
+      "importance": "Moyen",
+      "date": "2026-12-31",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/"
+    },
+    {
+      "titre": "AI is coming up with math that even experts find strange",
+      "resume": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
+      "categorie": "Intelligence Artificielle",
+      "importance": "Moyen",
+      "date": "2026-12-31",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/"
+    },
+    {
+      "titre": "Virginia declares state of emergency over escalating AI cyberattacks",
+      "resume": "Virginia Governor Abigail Spanberger declared a state of emergency on Thursday in response to escalating cyber threats and ongoing cyberattacks targeting state agencies, fueled by artificial intelligence. [...]",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-31",
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/"
+    },
     {
       "titre": "Nearly 190 new unicorns were minted in 2026 — here they are",
       "resume": "In 2026, AI ignited an investor frenzy, with more startups achieving unicorn status every month. Here's the full list of startups that were minted as unicorns this year.",
