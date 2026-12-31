@@ -1,6 +1,69 @@
 {
-  "lastUpdate": "2026-12-31T13:58:40.541077+00:00",
+  "lastUpdate": "2026-12-31T18:22:28.764845+00:00",
   "items": [
+    {
+      "titre": "Nearly 190 new unicorns were minted in 2026 — here they are",
+      "resume": "In 2026, AI ignited an investor frenzy, with more startups achieving unicorn status every month. Here's the full list of startups that were minted as unicorns this year.",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-31",
+      "source": "TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/31/nearly-190-new-unicorns-were-minted-in-2026-here-they-are/"
+    },
+    {
+      "titre": "The next wave of fusion power startups promise to do it cheaper and faster",
+      "resume": "AI promises to enable a new wave of fusion startups to make rapid progress on their plans to make commercial power plants.",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-31",
+      "source": "TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/31/the-next-wave-of-fusion-power-startups-promise-to-do-it-cheaper-and-faster/"
+    },
+    {
+      "titre": "Elizabeth Holmes heads into 2027 still fighting her conviction",
+      "resume": "Elizabeth Holmes wants a do-over, but she'll have to wait until the new year to find out if she gets one.",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-31",
+      "source": "TechCrunch",
+      "lien": "https://techcrunch.com/2026/12/31/elizabeth-holmes-heads-into-2027-still-fighting-her-conviction/"
+    },
+    {
+      "titre": "Zoho confirms data breach after hackers compromise employee accounts",
+      "resume": "Zoho has disclosed a data breach after hackers compromised the work accounts of two employees through a social engineering attack. [...]",
+      "categorie": "Cybersécurité",
+      "importance": "Critique",
+      "date": "2026-12-31",
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/"
+    },
+    {
+      "titre": "Vail Resorts data breach exposed personal info of 8.9 million guests",
+      "resume": "Nearly 9 million email addresses from Vail Resorts' systems have been leaked after the Inception extortion gang published stolen data. [...]",
+      "categorie": "Cybersécurité",
+      "importance": "Critique",
+      "date": "2026-12-31",
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/"
+    },
+    {
+      "titre": "Anthropic confirms failed cyberattacks amid Google AI breach",
+      "resume": "Anthropic has confirmed that it was targeted in unsuccessful cyberattacks around the same time hackers breached Google and stole code from two of its Gemini AI models. [...]",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-31",
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/"
+    },
+    {
+      "titre": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
+      "resume": "ZeroTier has disclosed details of a breach that involved unauthorized access to its systems by leveraging a suspected zero-day vulnerability in its Legacy Central platform. According to the virtual networking solutions p…",
+      "categorie": "Cybersécurité",
+      "importance": "Critique",
+      "date": "2026-12-31",
+      "source": "The Hacker News",
+      "lien": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html"
+    },
     {
       "titre": "Mercedes-AMG GT 55 sounds like a V8, shifts like a supercar, and burns zero gas",
       "resume": "At Formula 1's Circuit of the Americas track in Austin, Texas, the 2027 Mercedes-AMG GT 55 4-Door Coupe throbs with the unmistakable menace of AMG's famous 4.0-liter V8. Dialed into its rear-wheel-drive Drift Mode, the M…",
