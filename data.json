@@ -1,6 +1,96 @@
 {
-  "lastUpdate": "2026-12-30T22:38:13.510446+00:00",
+  "lastUpdate": "2026-12-31T13:58:40.541077+00:00",
   "items": [
+    {
+      "titre": "Mercedes-AMG GT 55 sounds like a V8, shifts like a supercar, and burns zero gas",
+      "resume": "At Formula 1's Circuit of the Americas track in Austin, Texas, the 2027 Mercedes-AMG GT 55 4-Door Coupe throbs with the unmistakable menace of AMG's famous 4.0-liter V8. Dialed into its rear-wheel-drive Drift Mode, the M…",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-31",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/transportation/1062000/mercedes-amg-gt-55-sounds-like-a-v8-shifts-like-a-supercar-and-burns-zero-gas"
+    },
+    {
+      "titre": "2026’s biggest power play",
+      "resume": "At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses. Local utility Entergy intended to build three ne…",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-31",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids"
+    },
+    {
+      "titre": "2026: a year in art on The Verge",
+      "resume": "2026 has been the year of the great data center backlash, the 50th anniversary of Apple, pervert glasses, Mayor Mamdani, and seemingly new AI shake-ups and nonsense every day. We collaborated across The Verge to create a…",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-31",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/tech/1063368/art-2026-best"
+    },
+    {
+      "titre": "New Vim flaw allows Linux, macOS command execution when opening files",
+      "resume": "A vulnerability in the terminal-based Vim text editor for Linux and other Unix-like systems allows attackers to execute arbitrary operating system commands when users open specially crafted text files. [...]",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-31",
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/"
+    },
+    {
+      "titre": "Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices",
+      "resume": "Google has announced that it's upgrading Android's network stack to be quantum-resistant to combat the threat posed by the advent of a future quantum computer. To that end, the tech giant said it's rolling out hybrid pos…",
+      "categorie": "Cybersécurité",
+      "importance": "Moyen",
+      "date": "2026-12-31",
+      "source": "The Hacker News",
+      "lien": "https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html"
+    },
+    {
+      "titre": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
+      "resume": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added eight security flaws impacting Trellix HX Console, Broadcom VMware vCenter, and PaperCut NG and MF to its Known Exploited Vulnerabilitie…",
+      "categorie": "Cybersécurité",
+      "importance": "Critique",
+      "date": "2026-12-31",
+      "source": "The Hacker News",
+      "lien": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html"
+    },
+    {
+      "titre": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
+      "resume": "Artificial intelligence (AI) company Anthropic was unsuccessfully targeted by a cyber attack similar to a recent incident disclosed by Google this week. The AI behemoth detected and successfully blocked attempts to breac…",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2026-12-31",
+      "source": "The Hacker News",
+      "lien": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html"
+    },
+    {
+      "titre": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
+      "resume": "GitHub on Wednesday disclosed that it took immediate action to address a potential security issue that could have allowed a threat actor to compromise some Actions workflows. \"Last night we became aware of a potential se…",
+      "categorie": "Cybersécurité",
+      "importance": "Moyen",
+      "date": "2026-12-31",
+      "source": "The Hacker News",
+      "lien": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html"
+    },
+    {
+      "titre": "The EPA won’t pull the plug on its online archive just yet",
+      "resume": "After initially setting a December 31st deadline to shutter its searchable web archive , the Environmental Protection Agency (EPA) now says it's going to keep the repository of tens of thousands of historical records ali…",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2026-12-30",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/policy/1063798/epa-web-archive-delay"
+    },
+    {
+      "titre": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
+      "resume": "The US government is warning that mathematical discoveries made by AI labs put some widely used encryption algorithms at risk, including elliptic curve cryptography that helps secure web traffic, software, and remote log…",
+      "categorie": "Cybersécurité",
+      "importance": "Moyen",
+      "date": "2026-12-30",
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/"
+    },
     {
       "titre": "Trump signs ban on prediction market gambling involving war and death",
       "resume": "On Tuesday night, the White House announced that the president has signed new legislation widening the bans on what contracts Commodity Futures Trading Commission (CFTC)-registered prediction markets like Kalshi and Poly…",
