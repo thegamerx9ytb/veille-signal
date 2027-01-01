@@ -1,6 +1,15 @@
 {
-  "lastUpdate": "2027-01-01T18:42:19.399967+00:00",
+  "lastUpdate": "2027-01-01T22:30:44.920757+00:00",
   "items": [
+    {
+      "titre": "Plaud says a hacker may have accessed your private recordings and conversations",
+      "resume": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach, one where…",
+      "categorie": "Technologie",
+      "importance": "Critique",
+      "date": "2027-01-01",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder"
+    },
     {
       "titre": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
       "resume": "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday, Anthropic wrote that \"Sift doesn't need a…",
