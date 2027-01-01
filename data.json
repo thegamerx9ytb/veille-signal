@@ -1,6 +1,42 @@
 {
-  "lastUpdate": "2027-01-01T14:37:32.661535+00:00",
+  "lastUpdate": "2027-01-01T18:42:19.399967+00:00",
   "items": [
+    {
+      "titre": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+      "resume": "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday, Anthropic wrote that \"Sift doesn't need a…",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2027-01-01",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift"
+    },
+    {
+      "titre": "Google raises Pixel 11 prices by up to $350",
+      "resume": "Google has raised prices across its Pixel 11 lineup, with the 512GB model going from $1,019 to $1,099, as spotted earlier by Tom's Guide and Droid Life. The price increases impact the Pixel 11 Pro models the most, as the…",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2027-01-01",
+      "source": "The Verge",
+      "lien": "https://www.theverge.com/tech/1063999/google-pixel-11-price-hike"
+    },
+    {
+      "titre": "SPACs are back, and robot makers are lining up to use them",
+      "resume": "Mergers with special purpose acquisition companies were a favored route to the public markets in 2026.",
+      "categorie": "Technologie",
+      "importance": "Moyen",
+      "date": "2027-01-01",
+      "source": "TechCrunch",
+      "lien": "https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them/"
+    },
+    {
+      "titre": "How to regain control of your feed if you’re sticking with social media",
+      "resume": "Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you again.",
+      "categorie": "Intelligence Artificielle",
+      "importance": "Moyen",
+      "date": "2027-01-01",
+      "source": "AI News & Artificial Intelligence | TechCrunch",
+      "lien": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/"
+    },
     {
       "titre": "What to expect at CES 2027",
       "resume": "The biggest tech show of the year gets rolling next week, bringing the main players in the industry to Las Vegas. We'll be on-site to catch the best product demos, the most unique new gadgets, and the most confounding fl…",
