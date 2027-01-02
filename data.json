@@ -1,6 +1,33 @@
 {
-  "lastUpdate": "2027-01-02T13:09:34.964629+00:00",
+  "lastUpdate": "2027-01-02T17:14:42.045746+00:00",
   "items": [
+    {
+      "titre": "The biggest cybersecurity and cyberattack stories of 2026",
+      "resume": "2026 marked a transformation in cybersecurity, with the emergence of autonomous AI-powered cyberattacks, widespread software supply-chain attacks, data breaches, and an unprecedented increase in discovered security vulne…",
+      "categorie": "Cybersécurité",
+      "importance": "Critique",
+      "date": "2027-01-02",
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/the-biggest-cybersecurity-and-cyberattack-stories-of-2026/"
+    },
+    {
+      "titre": "Roblox warns of malicious games that can hack players' Windows PCs",
+      "resume": "Roblox is warning players that attackers exploited remote code execution (RCE) vulnerabilities in malicious games to execute code on Windows computers, potentially stealing login credentials and installing malware. [...]",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2027-01-02",
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/roblox-warns-of-malicious-games-that-can-hack-players-windows-pcs/"
+    },
+    {
+      "titre": "Foxit Breach May Have Exposed Identity Provider Credentials for Up to 5,000 Organizations",
+      "resume": "Foxit is recommending that users change their Foxit Account password immediately, as an ongoing investigation has identified unauthorized activity involving a number of its products, including Foxit eSign, Foxit Account,…",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2027-01-02",
+      "source": "The Hacker News",
+      "lien": "https://thehackernews.com/2027/01/foxit-breach-may-have-exposed-identity.html"
+    },
     {
       "titre": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction",
       "resume": "The first known exploit chain targeting iOS 27 has emerged and threat actors are actively using it to infect targets via Apple's Safari web browser, according to new findings from iVerify and Report URI. The exploit code…",
