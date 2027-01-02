@@ -1,6 +1,42 @@
 {
-  "lastUpdate": "2027-01-01T22:30:44.920757+00:00",
+  "lastUpdate": "2027-01-02T13:09:34.964629+00:00",
   "items": [
+    {
+      "titre": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction",
+      "resume": "The first known exploit chain targeting iOS 27 has emerged and threat actors are actively using it to infect targets via Apple's Safari web browser, according to new findings from iVerify and Report URI. The exploit code…",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2027-01-02",
+      "source": "The Hacker News",
+      "lien": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html"
+    },
+    {
+      "titre": "Hackers Breach AlmaLinux Bug Tracker via Suspected Zero-Day in MantisBT Software",
+      "resume": "AlmaLinux has reset the passwords of every account that has ever signed in to its public bug tracker, after attackers compromised the site by exploiting a flaw in MantisBT, the software the tracker runs on, the community…",
+      "categorie": "Cybersécurité",
+      "importance": "Critique",
+      "date": "2027-01-02",
+      "source": "The Hacker News",
+      "lien": "https://thehackernews.com/2027/01/hackers-breach-almalinux-bug-tracker.html"
+    },
+    {
+      "titre": "Hackers Harvest 23,900+ WhatsApp Business Tokens to Text Customers as Real Businesses",
+      "resume": "Attackers could send WhatsApp messages from the real numbers of banks, stores, and government agencies, using credentials collected in an ongoing campaign against the providers that send messages for businesses, cybersec…",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2027-01-02",
+      "source": "The Hacker News",
+      "lien": "https://thehackernews.com/2027/01/hackers-harvest-23900-whatsapp-business.html"
+    },
+    {
+      "titre": "Alby Confirms Bitcoin Theft From Cloud Wallets, Tells Linked Self-Hosted Hubs to Shut Down",
+      "resume": "Attackers have broken into the systems of Alby, the company behind the self-custodial Alby Hub bitcoin Lightning wallet, and \"funds have been drained\" from some customers of its Alby Cloud hosting service, it said today.…",
+      "categorie": "Cybersécurité",
+      "importance": "Élevé",
+      "date": "2027-01-02",
+      "source": "The Hacker News",
+      "lien": "https://thehackernews.com/2027/01/alby-confirms-bitcoin-theft-from-cloud.html"
+    },
     {
       "titre": "Plaud says a hacker may have accessed your private recordings and conversations",
       "resume": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach, one where…",
